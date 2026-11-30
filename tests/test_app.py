@@ -754,3 +754,19 @@ def test_leclerc_http_blocked_returns_empty_and_logs(ns, monkeypatch):
     lines = []
     assert lc._scrape_leclerc_http("vins-rouges", lines.append) == []
     assert any("HTTP 403" in l for l in lines)
+
+
+def test_price_is_the_sale_price_not_the_per_litre_price(ns):
+    html = """<article><h3><a href="/fp/les-charmilles-2023-cairanne-aop-rouge-75-cl-3217661024147">Les Charmilles</a></h3>
+      <div class="price"><span>8 €</span><span>,</span><span>97</span></div><div class="unit-price">11,96 € / L</div>
+      <div>Bouteille de 0,75 L</div></article>
+      <article><h3><a href="/fp/autre-vin-rouge-75-cl-3000000000011">Autre</a></h3>
+      <span class="unit-price">13,33 € / L</span><span>10,00 €</span></article>"""
+    wines, _ = ns["parse_page"](html)
+    assert {w["ean"]: w["price"] for w in wines} == {"3217661024147": 8.97, "3000000000011": 10.0}
+
+
+def test_store_cookies_follow_the_new_site_format(ns):
+    c = ns["store_cookies"]()
+    assert c["default_pickup"] == "signCode=1431" and "storeName=BLAGNAC" in c["selected_pickup"]
+    assert c["store_priority"] == "default"
