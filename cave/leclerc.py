@@ -3,8 +3,8 @@ import re
 import time
 from bs4 import BeautifulSoup
 # AUTO-IMPORTS
-from .vivino import _CARD_VINTAGE_RE, _EAN_OFFER_RE, _EAN_URL_RE, _PAGE_NUM_RE, _PRICE_CSS1_RE, _PRICE_CSS2_RE, _PRICE_FALLBACK_RE, extract_grapes_from_name, extract_volume_cl
 from .config import CACHE_DIR, MAX_PAGES, STORE_CODE
+from .vivino import _CARD_VINTAGE_RE, _EAN_OFFER_RE, _EAN_URL_RE, _PAGE_NUM_RE, _PRICE_CSS1_RE, _PRICE_CSS2_RE, _PRICE_FALLBACK_RE, extract_grapes_from_name, extract_volume_cl
 from .browser import make_driver
 from .storage import update_price_history
 # END-AUTO
@@ -410,8 +410,12 @@ def _scrape_leclerc_http(slug: str, log=None) -> list:
     return []
 
 
+_NOPRICE_DUMPED: list = []      # une seule page de diagnostic par lancement
+
+
 def _http_pages(sess, slug: str, label: str, log=None) -> list:
     cards, seen = [], set()
+    _NOPRICE_DUMPED.clear()
     for p in range(1, MAX_PAGES + 1):
         url = leclerc_url(slug, p).split("#")[0]
         try:
@@ -438,6 +442,9 @@ def _http_pages(sess, slug: str, label: str, log=None) -> list:
                 if log: log(f"  ⚠️ [{label}] aucun vin dans le HTML : " + _diagnose_text(r.text))
             return cards
         no_price = sum(1 for c in new if not c.get("price"))
+        if no_price and not _NOPRICE_DUMPED:
+            _NOPRICE_DUMPED.append(p)
+            _dump_debug("debug_leclerc_http_noprice.html", html)      # 1re page contenant des vins sans prix
         if log: log(f"  📄 [{label}] page {p} : +{len(new)} vins (total {len(cards) + len(new)})"
                     + (f" · ⚠️ {no_price} sans prix" if no_price else ""))
         cards.extend(new)
