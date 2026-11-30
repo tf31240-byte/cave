@@ -713,8 +713,8 @@ def _fake_requests(monkeypatch, pages):
 def test_leclerc_http_reads_products_without_browser(ns, monkeypatch):
     import cave.leclerc as lc
     monkeypatch.setattr(lc.time, "sleep", lambda *_: None)
-    _fake_requests(monkeypatch, lambda url: type("R", (), {"status_code": 200, "text": _SSR_PAGE if "page=1" in url else "<html></html>",
-                                                          "content": b"x" * 10})())
+    _fake_requests(monkeypatch, lambda url: type("R", (), {"status_code": 200, "text": "",
+                                                          "content": (_SSR_PAGE if "page=1" in url else "<html></html>").encode()})())
     lines = []
     cards = lc._scrape_leclerc_http("vins-rouges", lines.append)
     assert [c["ean"] for c in cards] == ["3217661024147", "3000000000011"]
@@ -739,7 +739,7 @@ def test_leclerc_http_tries_other_identities(ns, monkeypatch):
         def get(self, url, timeout=0):
             ua = self.headers.get("User-Agent", "")
             ok = "Googlebot" in ua and "page=1" in url
-            return type("R", (), {"status_code": 200, "text": _SSR_PAGE if ok else "<html></html>", "content": b"x"})()
+            return type("R", (), {"status_code": 200, "text": "", "content": (_SSR_PAGE if ok else "<html></html>").encode()})()
     monkeypatch.setattr(requests, "Session", _S)
     lines = []
     cards = lc._scrape_leclerc_http("vins-rouges", lines.append)
@@ -782,3 +782,26 @@ def test_store_cookie_matches_the_real_browser_value(ns):
     enc = quote(ns["store_cookies"]()["store"], safe="")
     assert enc == ("id%3D1431t101t1_name%3DBLAGNAC_slug%3Dblagnac_urlStore%3Dhttps%3A%2F%2Fwww.e.leclerc%2Fmag%2F"
                    "e-leclerc-blagnac_postCode%3D31715_signCode%3D1431")
+
+
+def test_mojibake_names_are_repaired(ns):
+    f = ns["_fix_mojibake"]
+    assert f("ChÃ¢teau des 2 rocs BIO, 2022 - Languedoc CabriÃ¨res") == "Château des 2 rocs BIO, 2022 - Languedoc Cabrières"
+    assert f("Château correct") == "Château correct" and f("") == ""
+
+
+def test_http_decodes_utf8_even_without_charset(ns, monkeypatch):
+    import cave.leclerc as lc
+    monkeypatch.setattr(lc.time, "sleep", lambda *_: None)
+    page = _SSR_PAGE.replace("Château Test", "Château Évêque")
+    _fake_requests(monkeypatch, lambda url: type("R", (), {"status_code": 200, "content": (page if "page=1" in url else "<html></html>").encode("utf-8"),
+                                                          "text": (page if "page=1" in url else "<html></html>").encode("utf-8").decode("latin-1")})())
+    names = [c["name"] for c in lc._scrape_leclerc_http("vins-rouges")]
+    assert any("Château Évêque" in n for n in names)
+
+
+def test_check_availability_repairs_cached_mojibake_names(ns, monkeypatch):
+    cached = [dict(_card("ChÃ¢teau Test", "1", 10.0), available=True)]
+    _fake_leclerc(monkeypatch, [_card("Château Test", "1", 10.0)])
+    out = ns["check_availability"]("vins-rouges", cached, log=lambda m: None, report={})
+    assert [w["name"] for w in out] == ["Château Test"]

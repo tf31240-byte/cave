@@ -375,6 +375,17 @@ _HTTP_VARIANTS = [
 ]
 
 
+def _fix_mojibake(text: str) -> str:
+    """Répare « ChÃ¢teau » → « Château » (UTF-8 lu à tort en latin-1) ; ne touche pas un texte déjà correct."""
+    if not text or ("Ã" not in text and "â€" not in text):
+        return text
+    try:
+        fixed = text.encode("latin-1").decode("utf-8")
+        return fixed if "Ã" not in fixed else text
+    except Exception:
+        return text
+
+
 def _scrape_leclerc_http(slug: str, log=None) -> list:
     """Lecture du rayon SANS navigateur, en essayant plusieurs identités HTTP (voir _HTTP_VARIANTS).
     Retourne [] si aucune ne renvoie de vins : on retombe alors sur Selenium."""
@@ -412,7 +423,10 @@ def _http_pages(sess, slug: str, label: str, log=None) -> list:
             if log: log(f"  ⚠️ [{label}] page {p} : HTTP {r.status_code} ({len(r.content)//1000} ko)")
             if p == 1: _dump_debug(f"debug_leclerc_http_{label.lower().replace(' ', '_')}.html", r.text)
             return cards
-        page_cards, nb = parse_page(r.text)
+        html = r.content.decode("utf-8", "replace")      # le serveur n'indique pas le charset : ne pas laisser requests deviner
+        page_cards, nb = parse_page(html)
+        if p == 1 and page_cards:
+            _dump_debug("debug_leclerc_http_ok.html", html)
         new = []
         for c in page_cards:
             k = c.get("ean") or c.get("name")
@@ -423,7 +437,9 @@ def _http_pages(sess, slug: str, label: str, log=None) -> list:
                 _dump_debug(f"debug_leclerc_http_{label.lower().replace(' ', '_')}.html", r.text)
                 if log: log(f"  ⚠️ [{label}] aucun vin dans le HTML : " + _diagnose_text(r.text))
             return cards
-        if log: log(f"  📄 [{label}] page {p} : +{len(new)} vins (total {len(cards) + len(new)})")
+        no_price = sum(1 for c in new if not c.get("price"))
+        if log: log(f"  📄 [{label}] page {p} : +{len(new)} vins (total {len(cards) + len(new)})"
+                    + (f" · ⚠️ {no_price} sans prix" if no_price else ""))
         cards.extend(new)
         if p >= nb and nb > 1:
             break
@@ -577,6 +593,7 @@ def check_availability(slug: str, cached_wines: list, log=None, report: dict | N
     known_eans, known_names = set(), set()
     for w in cached_wines:
         w2 = dict(w)
+        w2["name"] = _fix_mojibake(w2["name"])     # noms abîmés par un ancien décodage (« ChÃ¢teau »)
         was_available = w2.get("available", True)
         if w2.get("ean"):
             known_eans.add(w2["ean"])
