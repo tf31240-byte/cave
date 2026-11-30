@@ -4,9 +4,9 @@ import time
 from bs4 import BeautifulSoup
 # AUTO-IMPORTS
 from .vivino import _CARD_VINTAGE_RE, _EAN_OFFER_RE, _EAN_URL_RE, _PAGE_NUM_RE, _PRICE_CSS1_RE, _PRICE_CSS2_RE, _PRICE_FALLBACK_RE, extract_grapes_from_name, extract_volume_cl
-from .browser import make_driver
 from .config import CACHE_DIR, LECLERC_PAGE_SIZE, MAX_PAGES, STORE_CODE
 from .storage import update_price_history
+from .browser import make_driver
 # END-AUTO
 
 # ═══════════════════════════════════════════════════════════════════════════
@@ -14,7 +14,12 @@ from .storage import update_price_history
 # ═══════════════════════════════════════════════════════════════════════════
 
 def leclerc_url(slug: str, page: int = 1) -> str:
-    return f"https://www.e.leclerc/cat/{slug}?pageSize={LECLERC_PAGE_SIZE}&page={page}#oaf-sign-code={STORE_CODE}"
+    # Le magasin se passe en paramètre de requête (c'est ce que fait le bouton « Disponible en rayon » du site) :
+    # l'ancien fragment « #oaf-sign-code= » n'est jamais envoyé au serveur.
+    return f"https://www.e.leclerc/cat/{slug}?oaf-sign-code={STORE_CODE}&pageSize={LECLERC_PAGE_SIZE}&page={page}"
+
+_PER_UNIT_RE = re.compile(r"^\s*(?:€\s*)?/\s*(?:L|l|kg|KG|100\s*g)(?![a-z])|/\s*(?:L|kg)(?![a-z])")
+
 
 def _parse_price(card) -> float:
     """
@@ -43,10 +48,19 @@ def _parse_price(card) -> float:
             return float(str(val).replace(",", ".").replace("€", "").strip())
         except ValueError: pass
 
+    # Pattern 4b : prix éclaté « 8 € , 95 » (euros, symbole et centimes dans des éléments séparés)
+    m = re.search(r"(?<![\d,.])(\d{1,3})\s*€\s*[,.]\s*(\d{2})(?!\d)", card.get_text(" "))
+    if m:
+        val = float(f"{m.group(1)}.{m.group(2)}")
+        if 1.0 <= val <= 999.0:
+            return val
+
     # Pattern 4 : tout élément dont la classe contient "price" ou "prix"
     for el in card.find_all(class_=lambda c: c and any(
             p in " ".join(c.split()).lower() for p in ("price", "prix", "amount"))):
         txt = el.get_text(strip=True)
+        if _PER_UNIT_RE.search(txt):      # « 11,96 € / L » : prix au litre, pas le prix de vente
+            continue
         m = _PRICE_CSS2_RE.search(txt)
         if m:
             try:
@@ -55,16 +69,12 @@ def _parse_price(card) -> float:
                     return val
             except ValueError: pass
 
-    # Pattern 4b : prix éclaté « 8 € , 95 » (euros, symbole et centimes dans des éléments séparés)
-    m = re.search(r"(?<![\d,.])(\d{1,3})\s*€\s*[,.]\s*(\d{2})(?!\d)", card.get_text(" "))
-    if m:
-        val = float(f"{m.group(1)}.{m.group(2)}")
-        if 1.0 <= val <= 999.0:
-            return val
-
     # Pattern 5 (fallback ultime) : regex XX,XX € n'importe où dans le HTML de la carte
     # Robuste à tout changement CSS — on cherche le premier montant plausible
-    for m in _PRICE_FALLBACK_RE.finditer(card.get_text()):
+    _txt = card.get_text()
+    for m in _PRICE_FALLBACK_RE.finditer(_txt):
+        if _PER_UNIT_RE.match(_txt[m.end():m.end() + 8]):
+            continue
         try:
             val = float(f"{m.group(1)}.{m.group(2)}")
             if 1.0 <= val <= 999.0:
@@ -165,6 +175,19 @@ def get_nb_pages(html: str) -> int:
 
 
 
+def store_cookies() -> dict:
+    """Cookies que le nouveau site e.leclerc lit pour connaître le magasin (relevés sur un navigateur réel)."""
+    return {
+        "default_pickup": f"signCode={STORE_CODE}",
+        "selected_pickup": f"signCode={STORE_CODE}_pickupId=FR97524_storeName=BLAGNAC",
+        "store": (f"id={STORE_CODE}_name=BLAGNAC_slug=blagnac_urlStore="
+                  "https://www.e.leclerc/mag/e-leclerc-blagnac"),
+        "store_priority": "default",
+        "oafSignCode": STORE_CODE,
+        "oaf-sign-code": STORE_CODE,
+    }
+
+
 def _set_store_cookie(driver) -> None:
     """
     Injecte le cookie de sélection de magasin avant de scraper.
@@ -175,18 +198,13 @@ def _set_store_cookie(driver) -> None:
         # Naviguer sur la page d'accueil pour établir le domaine
         driver.get("https://www.e.leclerc/")  # domaine cookie — catégorie indépendante
         # Injecter le cookie AVANT de recharger la vraie page
-        driver.add_cookie({
-            "name":   "oafSignCode",
-            "value":  STORE_CODE,
-            "domain": ".e.leclerc",
-            "path":   "/",
-        })
-        driver.add_cookie({
-            "name":   "oaf-sign-code",
-            "value":  STORE_CODE,
-            "domain": ".e.leclerc",
-            "path":   "/",
-        })
+        from urllib.parse import quote
+        for _n, _v in store_cookies().items():
+            try:
+                driver.add_cookie({"name": _n, "value": quote(_v, safe="") if _n in ("store", "selected_pickup", "default_pickup") else _v,
+                                   "domain": ".e.leclerc", "path": "/", "secure": True})
+            except Exception:
+                pass
     except Exception:
         pass   # non-bloquant : l'app fonctionne même sans cookie
 
@@ -356,8 +374,12 @@ def _scrape_leclerc_http(slug: str, log=None) -> list:
     except Exception:
         return []
     if log: log("🌐 Lecture directe du rayon Leclerc (sans navigateur)…")
+    from urllib.parse import quote
     for label, extra in _HTTP_VARIANTS:
         sess = requests.Session()
+        for _n, _v in store_cookies().items():
+            sess.cookies.set(_n, quote(_v, safe="") if _n in ("store", "selected_pickup", "default_pickup") else _v,
+                             domain=".e.leclerc", path="/")
         sess.headers.update({"Accept-Language": "fr-FR,fr;q=0.9",
                              "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"})
         sess.headers.update(extra)
@@ -433,11 +455,11 @@ def _scrape_all_leclerc_pages(driver, slug: str, log=None) -> list:
         if log: log(f"  📄 Page {p}/{nb_pages}…")
         cards, nb = [], nb_pages
         for attempt in range(1, 4 if p == 1 else 2):
-            if attempt == 2:      # 2e essai « propre » : sans cookies ni fragment #oaf-sign-code
+            if attempt == 2:      # 2e essai « propre » : sans cookies
                 try: driver.delete_all_cookies()
                 except Exception: pass
-                if log: log("  🧼 Nouvel essai sans cookies ni fragment d'URL")
-            driver.get(leclerc_url(slug, p).split("#")[0] if attempt == 2 else leclerc_url(slug, p))
+                if log: log("  🧼 Nouvel essai sans cookies")
+            driver.get(leclerc_url(slug, p))
             waited = False
             try:
                 WebDriverWait(driver, 18 if attempt == 1 else 30).until(
