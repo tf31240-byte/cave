@@ -14,7 +14,9 @@ from .browser import make_driver
 # ═══════════════════════════════════════════════════════════════════════════
 
 def leclerc_url(slug: str, page: int = 1) -> str:
-    return f"https://www.e.leclerc/cat/{slug}?pageSize={LECLERC_PAGE_SIZE}&page={page}#oaf-sign-code={STORE_CODE}"
+    # Le magasin se passe en paramètre de requête (c'est ce que fait le bouton « Disponible en rayon » du site) :
+    # l'ancien fragment « #oaf-sign-code= » n'est jamais envoyé au serveur.
+    return f"https://www.e.leclerc/cat/{slug}?oaf-sign-code={STORE_CODE}&pageSize={LECLERC_PAGE_SIZE}&page={page}"
 
 _PER_UNIT_RE = re.compile(r"^\s*(?:€\s*)?/\s*(?:L|l|kg|KG|100\s*g)(?![a-z])|/\s*(?:L|kg)(?![a-z])")
 
@@ -453,11 +455,11 @@ def _scrape_all_leclerc_pages(driver, slug: str, log=None) -> list:
         if log: log(f"  📄 Page {p}/{nb_pages}…")
         cards, nb = [], nb_pages
         for attempt in range(1, 4 if p == 1 else 2):
-            if attempt == 2:      # 2e essai « propre » : sans cookies ni fragment #oaf-sign-code
+            if attempt == 2:      # 2e essai « propre » : sans cookies
                 try: driver.delete_all_cookies()
                 except Exception: pass
-                if log: log("  🧼 Nouvel essai sans cookies ni fragment d'URL")
-            driver.get(leclerc_url(slug, p).split("#")[0] if attempt == 2 else leclerc_url(slug, p))
+                if log: log("  🧼 Nouvel essai sans cookies")
+            driver.get(leclerc_url(slug, p))
             waited = False
             try:
                 WebDriverWait(driver, 18 if attempt == 1 else 30).until(

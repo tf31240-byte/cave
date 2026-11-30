@@ -770,3 +770,8 @@ def test_store_cookies_follow_the_new_site_format(ns):
     c = ns["store_cookies"]()
     assert c["default_pickup"] == "signCode=1431" and "storeName=BLAGNAC" in c["selected_pickup"]
     assert c["store_priority"] == "default"
+
+
+def test_leclerc_url_passes_the_store_as_a_query_parameter(ns):
+    url = ns["leclerc_url"]("vins-rouges", 3)
+    assert "?oaf-sign-code=1431&" in url and "page=3" in url and "#" not in url
