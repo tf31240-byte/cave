@@ -774,4 +774,11 @@ def test_store_cookies_follow_the_new_site_format(ns):
 
 def test_leclerc_url_passes_the_store_as_a_query_parameter(ns):
     url = ns["leclerc_url"]("vins-rouges", 3)
-    assert "?oaf-sign-code=1431&" in url and "page=3" in url and "#" not in url
+    assert url.endswith("?oaf-sign-code=1431&page=3") and "#" not in url
+
+
+def test_store_cookie_matches_the_real_browser_value(ns):
+    from urllib.parse import quote
+    enc = quote(ns["store_cookies"]()["store"], safe="")
+    assert enc == ("id%3D1431t101t1_name%3DBLAGNAC_slug%3Dblagnac_urlStore%3Dhttps%3A%2F%2Fwww.e.leclerc%2Fmag%2F"
+                   "e-leclerc-blagnac_postCode%3D31715_signCode%3D1431")

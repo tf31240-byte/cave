@@ -4,9 +4,9 @@ import time
 from bs4 import BeautifulSoup
 # AUTO-IMPORTS
 from .vivino import _CARD_VINTAGE_RE, _EAN_OFFER_RE, _EAN_URL_RE, _PAGE_NUM_RE, _PRICE_CSS1_RE, _PRICE_CSS2_RE, _PRICE_FALLBACK_RE, extract_grapes_from_name, extract_volume_cl
-from .config import CACHE_DIR, LECLERC_PAGE_SIZE, MAX_PAGES, STORE_CODE
-from .storage import update_price_history
+from .config import CACHE_DIR, MAX_PAGES, STORE_CODE
 from .browser import make_driver
+from .storage import update_price_history
 # END-AUTO
 
 # ═══════════════════════════════════════════════════════════════════════════
@@ -16,7 +16,7 @@ from .browser import make_driver
 def leclerc_url(slug: str, page: int = 1) -> str:
     # Le magasin se passe en paramètre de requête (c'est ce que fait le bouton « Disponible en rayon » du site) :
     # l'ancien fragment « #oaf-sign-code= » n'est jamais envoyé au serveur.
-    return f"https://www.e.leclerc/cat/{slug}?oaf-sign-code={STORE_CODE}&pageSize={LECLERC_PAGE_SIZE}&page={page}"
+    return f"https://www.e.leclerc/cat/{slug}?oaf-sign-code={STORE_CODE}&page={page}"
 
 _PER_UNIT_RE = re.compile(r"^\s*(?:€\s*)?/\s*(?:L|l|kg|KG|100\s*g)(?![a-z])|/\s*(?:L|kg)(?![a-z])")
 
@@ -180,8 +180,9 @@ def store_cookies() -> dict:
     return {
         "default_pickup": f"signCode={STORE_CODE}",
         "selected_pickup": f"signCode={STORE_CODE}_pickupId=FR97524_storeName=BLAGNAC",
-        "store": (f"id={STORE_CODE}_name=BLAGNAC_slug=blagnac_urlStore="
-                  "https://www.e.leclerc/mag/e-leclerc-blagnac"),
+        # valeur exacte relevée sur un navigateur réel (magasin de Blagnac)
+        "store": (f"id={STORE_CODE}t101t1_name=BLAGNAC_slug=blagnac_urlStore="
+                  f"https://www.e.leclerc/mag/e-leclerc-blagnac_postCode=31715_signCode={STORE_CODE}"),
         "store_priority": "default",
         "oafSignCode": STORE_CODE,
         "oaf-sign-code": STORE_CODE,
@@ -356,13 +357,21 @@ _HTTP_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML
 
 # Le HTML « navigateur » de Leclerc ne contient plus les vins (îlots JS) ; certains sites servent pourtant une
 # version complète aux robots d'indexation / agents. On essaie donc plusieurs identités et on garde la première qui marche.
+_BROWSER_HEADERS = {
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+    "Accept-Encoding": "gzip, deflate", "Cache-Control": "no-cache", "Pragma": "no-cache",
+    "Sec-Fetch-Dest": "document", "Sec-Fetch-Mode": "navigate", "Sec-Fetch-Site": "same-origin",
+    "Sec-Fetch-User": "?1", "Upgrade-Insecure-Requests": "1",
+    "sec-ch-ua": '"Chromium";v="124", "Not.A/Brand";v="24", "Google Chrome";v="124"',
+    "sec-ch-ua-mobile": "?0", "sec-ch-ua-platform": '"Windows"',
+}
 _HTTP_VARIANTS = [
-    ("Chrome", {"User-Agent": _HTTP_UA}),
+    ("Chrome", {"User-Agent": _HTTP_UA, **_BROWSER_HEADERS}),
     ("Googlebot", {"User-Agent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"}),
     ("Bingbot", {"User-Agent": "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)"}),
-    ("Chrome mobile", {"User-Agent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) "
+    ("Chrome mobile", {**{k: v for k, v in _BROWSER_HEADERS.items() if k != "sec-ch-ua-platform"}, "User-Agent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) "
                                       "Chrome/124.0.0.0 Mobile Safari/537.36"}),
-    ("Markdown", {"User-Agent": _HTTP_UA, "Accept": "text/markdown, text/html;q=0.8"}),
+    ("Sans cookies", {"User-Agent": _HTTP_UA, **_BROWSER_HEADERS, "_no_cookies": "1"}),
 ]
 
 
@@ -377,12 +386,12 @@ def _scrape_leclerc_http(slug: str, log=None) -> list:
     from urllib.parse import quote
     for label, extra in _HTTP_VARIANTS:
         sess = requests.Session()
-        for _n, _v in store_cookies().items():
-            sess.cookies.set(_n, quote(_v, safe="") if _n in ("store", "selected_pickup", "default_pickup") else _v,
-                             domain=".e.leclerc", path="/")
-        sess.headers.update({"Accept-Language": "fr-FR,fr;q=0.9",
-                             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"})
-        sess.headers.update(extra)
+        if "_no_cookies" not in extra:
+            for _n, _v in store_cookies().items():
+                sess.cookies.set(_n, quote(_v, safe="") if _n in ("store", "selected_pickup", "default_pickup") else _v,
+                                 domain=".e.leclerc", path="/")
+        sess.headers.update({"Accept-Language": "fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7"})
+        sess.headers.update({k: v for k, v in extra.items() if k != "_no_cookies"})
         cards = _http_pages(sess, slug, label, log)
         if cards:
             if log: log(f"  ✅ Lecture directe réussie avec l'identité « {label} » : {len(cards)} vins")
