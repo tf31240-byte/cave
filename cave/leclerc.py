@@ -3,10 +3,10 @@ import re
 import time
 from bs4 import BeautifulSoup
 # AUTO-IMPORTS
-from .config import CACHE_DIR, MAX_PAGES, STORE_CODE
 from .vivino import _CARD_VINTAGE_RE, _EAN_OFFER_RE, _EAN_URL_RE, _PAGE_NUM_RE, _PRICE_CSS1_RE, _PRICE_CSS2_RE, _PRICE_FALLBACK_RE, extract_grapes_from_name, extract_volume_cl
-from .browser import make_driver
+from .config import CACHE_DIR, MAX_PAGES, STORE_CODE
 from .storage import update_price_history
+from .browser import make_driver
 # END-AUTO
 
 # ═══════════════════════════════════════════════════════════════════════════
@@ -463,7 +463,7 @@ def _diagnose_text(html: str) -> str:
             f"{low.count('/fp/')} liens produit" + (f" · 🚫 {', '.join(hints)}" if hints else ""))
 
 
-def _scrape_all_leclerc_pages(driver, slug: str, log=None) -> list:
+def _scrape_all_leclerc_pages(driver, slug: str, log=None, use_http: bool = True) -> list:
     """
     Itère toutes les pages Leclerc et retourne la liste brute de toutes les cartes.
     Facteur commun de scrape_leclerc_full, check_availability, repair_zero_prices.
@@ -475,10 +475,11 @@ def _scrape_all_leclerc_pages(driver, slug: str, log=None) -> list:
     from selenium.webdriver.common.by import By
     from selenium.webdriver.support.ui import WebDriverWait
     from selenium.webdriver.support import expected_conditions as EC
-    cards_http = _scrape_leclerc_http(slug, log)
-    if cards_http:
-        return cards_http
-    if log: log("  ↪️ Lecture directe sans résultat : bascule sur le navigateur…")
+    if use_http:
+        cards_http = _scrape_leclerc_http(slug, log)
+        if cards_http:
+            return cards_http
+        if log: log("  ↪️ Lecture directe sans résultat : bascule sur le navigateur…")
     _CARD_CSS = "app-product-card, a[href*='/fp/']"
     all_cards, seen_keys = [], set()
     store_tried = False
@@ -541,18 +542,28 @@ def _scrape_all_leclerc_pages(driver, slug: str, log=None) -> list:
             break
     return all_cards
 
-def scrape_leclerc_full(slug: str, log=None) -> list:
-    """Scrape complet Leclerc via _scrape_all_leclerc_pages."""
+def fetch_catalogue_cards(slug: str, log=None) -> list:
+    """Cartes brutes du rayon. Lecture directe d'abord (aucun navigateur : léger en mémoire) ;
+    Chromium n'est lancé qu'en dernier recours, car il consomme l'essentiel de la mémoire de l'hébergeur."""
+    cards = _scrape_leclerc_http(slug, log)
+    if cards:
+        return cards
+    if log: log("  ↪️ Lecture directe sans résultat : bascule sur le navigateur…")
     driver = None
     try:
         driver = make_driver()
         _set_store_cookie(driver)
-        if log: log(f"🌐 Scrape complet Leclerc ({slug})…")
-        wines = _scrape_all_leclerc_pages(driver, slug, log)
+        return _scrape_all_leclerc_pages(driver, slug, log, use_http=False)
     finally:
         if driver is not None:
             try: driver.quit()
             except Exception: pass
+
+
+def scrape_leclerc_full(slug: str, log=None) -> list:
+    """Scrape complet Leclerc via _scrape_all_leclerc_pages."""
+    if log: log(f"🌐 Scrape complet Leclerc ({slug})…")
+    wines = fetch_catalogue_cards(slug, log)
     if log: log(f"✅ {len(wines)} vins récupérés")
     update_price_history(wines)
     return wines
@@ -570,19 +581,12 @@ def check_availability(slug: str, cached_wines: list, log=None, report: dict | N
     Les notes Vivino ne sont pas touchées. Si `report` est fourni, il reçoit le détail des
     changements (new, removed, back, price_changes) pour l'affichage.
     """
-    driver = None
     fresh_cards: list[dict] = []
     try:
-        driver = make_driver()
-        _set_store_cookie(driver)
         if log: log(f"🌐 Lecture du rayon Leclerc ({slug})…")
-        fresh_cards = _scrape_all_leclerc_pages(driver, slug, log)
+        fresh_cards = fetch_catalogue_cards(slug, log)
     except Exception as e:
         if log: log(f"❌ Lecture du catalogue échouée : {e}")
-    finally:
-        if driver is not None:
-            try: driver.quit()
-            except Exception: pass
 
     current_eans: set[str]        = {c["ean"] for c in fresh_cards if c.get("ean")}
     fresh_by_ean: dict[str, dict] = {c["ean"]: c for c in fresh_cards if c.get("ean")}

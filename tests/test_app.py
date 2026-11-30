@@ -503,7 +503,8 @@ def _fake_leclerc(monkeypatch, cards):
         def quit(self): pass
     monkeypatch.setattr(lc, "make_driver", lambda *a, **k: _D())
     monkeypatch.setattr(lc, "_set_store_cookie", lambda d: None)
-    monkeypatch.setattr(lc, "_scrape_all_leclerc_pages", lambda d, slug, log: cards)
+    monkeypatch.setattr(lc, "_scrape_leclerc_http", lambda slug, log=None: [])      # lecture directe indisponible
+    monkeypatch.setattr(lc, "_scrape_all_leclerc_pages", lambda d, slug, log=None, **k: cards)
 
 
 def test_check_availability_reports_new_removed_back_and_prices(ns, monkeypatch):
@@ -805,3 +806,16 @@ def test_check_availability_repairs_cached_mojibake_names(ns, monkeypatch):
     _fake_leclerc(monkeypatch, [_card("Château Test", "1", 10.0)])
     out = ns["check_availability"]("vins-rouges", cached, log=lambda m: None, report={})
     assert [w["name"] for w in out] == ["Château Test"]
+
+
+def test_chromium_is_not_started_when_direct_reading_works(ns, monkeypatch):
+    """Mémoire : l'hébergeur coupe l'app si Chromium tourne en plus ; il ne doit servir qu'en secours."""
+    import cave.leclerc as lc
+    monkeypatch.setattr(lc, "_scrape_leclerc_http", lambda slug, log=None: [_card("Vin A", "1", 10.0)])
+
+    def _boom(*a, **k): raise AssertionError("Chromium lancé inutilement")
+    monkeypatch.setattr(lc, "make_driver", _boom)
+    rep = {}
+    out = ns["check_availability"]("vins-rouges", [], log=lambda m: None, report=rep)
+    assert [w["name"] for w in out] == ["Vin A"] and rep["ok"] is True
+    assert [c["ean"] for c in lc.fetch_catalogue_cards("vins-rouges")] == ["1"]

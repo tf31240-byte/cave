@@ -3,8 +3,8 @@ import time
 import math
 # AUTO-IMPORTS
 from .storage import price_trend
-from .regions import extract_region
 from .vivino import build_query
+from .regions import extract_region
 # END-AUTO
 
 # ═══════════════════════════════════════════════════════════════════════════
