@@ -1,0 +1,253 @@
+info  catalogue [01/12 22:42:10] ▶️ Début : catalogue Leclerc (vins-rouges)
+info  catalogue [01/12 22:42:10] 📦 Catalogue en cache : 605 vins (il y a 23 h)
+info  catalogue [01/12 22:42:10] 🌐 Lecture du rayon Leclerc (vins-rouges)…
+info  catalogue [01/12 22:42:10] 🌐 Lecture directe du rayon Leclerc (sans navigateur)…
+info  catalogue [01/12 22:42:12] 📄 [Chrome] page 1 : +37 vins (total 37)
+info  catalogue [01/12 22:42:14] 📄 [Chrome] page 2 : +37 vins (total 74)
+info  catalogue [01/12 22:42:17] 📄 [Chrome] page 3 : +40 vins (total 114)
+info  catalogue [01/12 22:42:20] 📄 [Chrome] page 4 : +25 vins (total 139)
+info  catalogue [01/12 22:42:22] 📄 [Chrome] page 5 : +27 vins (total 166)
+info  catalogue [01/12 22:42:25] 📄 [Chrome] page 6 : +28 vins (total 194)
+info  catalogue [01/12 22:42:27] 📄 [Chrome] page 7 : +26 vins (total 220)
+info  catalogue [01/12 22:42:30] 📄 [Chrome] page 8 : +14 vins (total 234)
+ok    catalogue [01/12 22:42:32] ✅ Lecture directe réussie avec l'identité « Chrome » : 234 vins
+info  catalogue [01/12 22:42:32] 📦 234 fiches lues sur le site (234 avec code-barres)
+ok    catalogue [01/12 22:42:32] ➕ Nouveau : Le Carron, Patrick Hudelot, 2025 - Gevrey-Chambe — 31,00 €
+ok    catalogue [01/12 22:42:32] ➕ Nouveau : Bouchard aine & fils, 2024 - Vin de France - Rou — 3,93 €
+ok    catalogue [01/12 22:42:32] ➕ Nouveau : Petit Smith Haut Lafitte, 2022 - Pessac-Léognan  — 34,00 €
+ok    catalogue [01/12 22:42:32] ➕ Nouveau : Domaine Brunely, 2023 - Gigondas AOP - Rouge - 7 — 17,80 €
+ok    catalogue [01/12 22:42:32] ➕ Nouveau : Château Ormes de Pez, 2022 - Saint-Estèphe AOP - — 32,00 €
+ok    catalogue [01/12 22:42:32] ➕ Nouveau : Domaine brunely, 2022 - Cairanne AOP - Rouge - 7 — 9,60 €
+ok    catalogue [01/12 22:42:32] ➕ Nouveau : Mouton Cadet Sélection, 2022 - Graves AOP - Roug — 12,39 €
+ok    catalogue [01/12 22:42:32] ➕ Nouveau : Château Latour Martillac, 2023 - Pessac-Léognan  — 26,90 €
+ok    catalogue [01/12 22:42:32] ➕ Nouveau : David givaudan, 2024 - Côtes du Rhône AOP - Roug — 14,90 €
+info  catalogue [01/12 22:42:32] ➖ Plus en rayon : Château Graulet, 2025 - Côtes de Bordeaux AOP -
+info  catalogue [01/12 22:42:32] ➖ Plus en rayon : Château Millegrand, 2023 - Minervois AOP - Rouge
+info  catalogue [01/12 22:42:32] ➖ Plus en rayon : Apéro'nautes 2024 - Madiran AOP - Rouge - 75 cl
+info  catalogue [01/12 22:42:32] ➖ Plus en rayon : La vicomte, 2025 - Pays d'Oc IGP - Rouge - 75 cl
+info  catalogue [01/12 22:42:32] ➖ Plus en rayon : Next Génération, 2023 - Bordeaux AOP - Rouge - 7
+info  catalogue [01/12 22:42:32] ➖ Plus en rayon : Château Malescot Saint-Exupéry, 2022 - Margaux A
+info  catalogue [01/12 22:42:32] ➖ Plus en rayon : Gérard bertrand, 2024 - Minervois la Livinière A
+info  catalogue [01/12 22:42:32] ➖ Plus en rayon : Château Gruaud Larose BIO, 2022 - Saint-Julien A
+info  catalogue [01/12 22:42:32] ➖ Plus en rayon : Cave de Roquebrun Les Grandes Saint-Martin, 2022
+info  catalogue [01/12 22:42:32] ➖ Plus en rayon : Château des 2 rocs BIO, 2022 - Languedoc Cabrièr
+info  catalogue [01/12 22:42:32] 🔄 De retour en rayon : Giscours, 2023 - Margaux AOP - Rouge - 75 cl
+info  catalogue [01/12 22:42:32] 📈 Prix : Château La Sauvageonne Gérard Bertrand B 10,95 € → 11,55 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château L'Hospitalet BIO, 2023 - La Clap 10,90 € → 10,95 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Château Tour La Vérité, 2024 - Bordeaux  3,50 € → 3,19 €
+info  catalogue [01/12 22:42:32] 📈 Prix : La Part Des Biches, 2023 - Cahors AOP -  6,21 € → 6,25 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Romain Duvernay, 2023 - Côtes du Rhône V 0,00 € → 7,01 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Le Grand Méchant Loup, 2022 - Pic-Saint- 0,00 € → 22,90 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Château Petit Boyer La Passion, 2023 - B 6,30 € → 5,60 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château les Estanilles La Chapelle BIO,  0,00 € → 6,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Gérard Bertrand L'Indomptable de Cigalus 15,50 € → 15,80 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Domaine Tessellae Vieilles Vignes, 2023  5,57 € → 4,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Les Clos de Paulilles  Cuvée Jules Pams, 10,50 € → 11,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : La Bonne Ambiance, Domaine Uma, 2024 - P 7,90 € → 11,88 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine du Bois Noel, 2023 - Savigny-lès 0,00 € → 20,71 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Arnaud aucoeur, 2024 - Morgon AOP - Roug 8,50 € → 7,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine des Damoiselles BIO, 2024 - Saum 0,00 € → 6,80 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Cantelaudette, 2023 - Graves de vayres A 7,10 € → 6,95 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Château Moulin de Reysson, 2019 - Haut-M 8,04 € → 7,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine Desprat Saint Verny Vignoble Vol 0,00 € → 6,99 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Gérard Bertrand Réserve, 2022 - Corbière 7,30 € → 8,84 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Haut-Bergey BIO, 2023 - Pessac-Léognan A 21,75 € → 20,75 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Brunely, 2023 - Vacqueyras AOP - 0,00 € → 8,70 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Minervois Château Remaury , 2023 - Miner 0,00 € → 5,02 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Chenaie du Tilh, 2019 - Madiran AOP - Ro 7,99 € → 8,62 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Romain Duvernay, 2023 - Rasteau AOP - Ro 9,50 € → 9,32 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine La Différence La Racine Carrée,  0,00 € → 9,95 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Château Barreyres, 2023 - Haut-Médoc AOP 11,96 € → 11,51 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Arsac, 2023 - Margaux AOP - Rouge - 75 c 16,95 € → 19,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Clos Maginiai BIO, 2024 - Pic-Saint-Loup 9,85 € → 9,95 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Puy Castéra, 2023 - Saint-Estèphe AOP -  12,98 € → 9,95 €
+info  catalogue [01/12 22:42:32] 📉 Prix : La Terrasse de La Garde, 2022 - Pessac-L 15,02 € → 14,15 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Little fuck, 2023 - Cahors AOP - Rouge - 0,00 € → 9,01 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Cote des Roses, 2023 - Pays d'Oc IGP - R 7,42 € → 7,15 €
+info  catalogue [01/12 22:42:32] 📈 Prix : M. Chapoutier, 2024 - Costières de Nîmes 5,35 € → 5,80 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Marquis de Seillan, 2019 - Saint-Mont AO 0,00 € → 3,73 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Connétable Talbot, 2022 - Saint-Julien A 38,30 € → 26,90 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Baron Philippe De Rothschild, 2022 - Hau 16,21 € → 11,12 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Georges Duboeuf, 2025 - Beaujolais Nouve 7,50 € → 7,45 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Bousquet, 2022 - Côtes de Bourg AOP - Ro 8,25 € → 8,39 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Giscours, 2023 - Margaux AOP - Rouge - 7 26,50 € → 26,95 €
+info  catalogue [01/12 22:42:32] 📉 Prix : M. Chapoutier BIO, 2023 - Crozes-Hermita 15,95 € → 15,39 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Chantalouette - Pomerol AOP - Ro 21,95 € → 23,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château La Croix de Puybarbe, 2023 - Côt 0,00 € → 4,50 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Château Giscours, 2023 - Margaux AOP - R 57,95 € → 55,00 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Chateau tour prignac, 2023 - Médoc AOP - 8,95 € → 8,69 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Plaimont Les vieilles vignes, 2023 - Sai 7,95 € → 6,90 €
+info  catalogue [01/12 22:42:32] 📉 Prix : Les Fiefs de Lagrange, 2023 - Saint-Juli 21,95 € → 20,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Terre Métissée, 2024 - Vin de France - R 0,00 € → 6,22 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Nous Cinq, 2024 - Vin de France - Rouge  0,00 € → 5,99 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château La Voulte-Gasparets, 2023 - Corb 0,00 € → 9,35 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Famille Espérandieu Secret de Vignerons, 0,00 € → 4,75 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château de Cruzeau, 2023 - Pessac-Léogna 0,00 € → 10,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Mouton Cadet, 2024 - Bordeaux AOP - Roug 0,00 € → 7,04 €
+info  catalogue [01/12 22:42:32] 📈 Prix : La Vieille Ferme, 2025 - Vin de France - 0,00 € → 4,67 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine De La Morandiere, 2025 - Chinon  0,00 € → 7,60 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Bertin Cuvée Prestige, 2025 - Sa 0,00 € → 8,99 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Jean Claude Mas Les Schistes, 2024 - Pay 0,00 € → 5,40 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine Barreau, 2025 - Gaillac AOP - Ro 0,00 € → 6,20 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Les Tribordais De Loire, 2025 - Chinon A 0,00 € → 5,25 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Moulin Du Château La Lagune BIO, 2024 -  0,00 € → 9,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine Des Champs Fleuris, 2025 - Saumu 0,00 € → 8,91 €
+info  catalogue [01/12 22:42:32] 📈 Prix : diam. by Terre de Vignerons sans sulfite 0,00 € → 6,56 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Etre Et Renaitre, 2024 - Corbières-Boute 0,00 € → 7,85 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Grand Vin De Reignac, 2024 - Bordeaux Su 0,00 € → 17,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Perle de schistes, 2025 - Crozes-Hermita 0,00 € → 9,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Chateau courac, 2024 - Côtes du Rhône Vi 0,00 € → 7,25 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Closerie Des Pointeaux, 2025 - Bourgogne 0,00 € → 10,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Portal, 2024 - Haut-Médoc AOC -  0,00 € → 3,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Les Hauts de Castelmaure, 2023 - Corbièr 0,00 € → 7,20 €
+info  catalogue [01/12 22:42:32] 📈 Prix : L'Angelot de Seguin, 2024 - Pessac-Léogn 0,00 € → 13,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Vinescence, 2025 - Brouilly AOP - Rouge  0,00 € → 7,20 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château des trois tours, 2025 - Bordeaux 0,00 € → 3,60 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Patrick Hudelot, 2025 - Côte de Nuits Vi 0,00 € → 17,06 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Vignoble Olivier Decelle, 2025 - Saint-J 0,00 € → 15,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : La Bonne Ambiance, 2025 - Pic-Saint-Loup 0,00 € → 7,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Chateau champs de lalande, 2025 - Laland 0,00 € → 9,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château La Louvière, 2024 - Pessac-Léogn 0,00 € → 22,60 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Le Pioch, Jean Claude Mas, 2025 - Pays d 0,00 € → 4,40 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Aurèle Leduc, 2025 - Bourgogne Hautes-Cô 0,00 € → 9,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Le Prince Château de la Rivière, 2024 -  0,00 € → 6,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Chateau De Ruth, 2025 - Côtes du Rhône V 0,00 € → 6,94 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Vermont Reserve, 2025 - Bordeaux Supérie 0,00 € → 5,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Chemin du nonce, 2025 - Châteauneuf-du-P 0,00 € → 14,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Chateau gloria BIO, 2024 - Saint-Julien  0,00 € → 26,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Vaugelas, 2023 - Corbières AOP - 0,00 € → 5,66 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Gérard Bertrand Heresie, 2022 - Corbière 0,00 € → 7,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Citran, 2023 - Haut-Médoc AOP -  0,00 € → 16,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Les charmes, 2025 - Morgon AOP - Rouge - 0,00 € → 8,75 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Gérard Bertrand Réserve, 2022 - Minervoi 0,00 € → 8,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château roc de montpezat, 2025 - Côtes d 0,00 € → 3,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château De Fieuzal, 2024 - Pessac-Léogna 0,00 € → 24,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Piccini Chianti, 2022, Italie - Rouge -  0,00 € → 5,43 €
+info  catalogue [01/12 22:42:32] 📈 Prix : L'Enclos de Carbonnieux, 2024 - Pessac-L 0,00 € → 16,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Gérard Bertrand Réserve, 2024 - Fitou AO 0,00 € → 8,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Dourthe La Grande Cuvée, 2023 - Bordeaux 0,00 € → 6,84 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Ch poujeaux, 2024 - Moulis ou Moulis-en- 0,00 € → 19,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine Le Peage, 2025 - Gigondas AOP -  0,00 € → 13,45 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Arnaud aucoeur, 2025 - Juliénas AOP - Ro 0,00 € → 7,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Bellevue la Forêt Caprice, 2024  0,00 € → 5,38 €
+info  catalogue [01/12 22:42:32] 📈 Prix : La Croix de Cantereau, 2024 - Pomerol AO 0,00 € → 16,80 €
+info  catalogue [01/12 22:42:32] 📈 Prix : André Brunel Cuvée Orion, 2025 - Côtes d 0,00 € → 4,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Gérard Bertrand Réserve, 2024 - Pic-Sain 0,00 € → 10,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Maison petitclot, 2025 - Bourgogne Pinot 0,00 € → 8,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Monsieur de Cyrano, 2025 - Bergerac AOP  0,00 € → 4,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : ChÃ¢teau Cambon La PelouseÂ , 2023 - Hau 0,00 € → 16,60 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Brunel De La Gardine, 2024 - Lirac AOP - 0,00 € → 7,80 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine des raynières, 2025 - Saumur-Cha 0,00 € → 5,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Mr Pinot, 2025 - Vin de France - Rouge - 0,00 € → 4,20 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine caslot pontonnier BIO, 2025 - Bo 0,00 € → 5,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : VIGNOBLE OLIVIER DECELLE, 2024 - Saint-J 0,00 € → 15,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château De Pressac, 2024 - Saint-Emilion 0,00 € → 27,52 €
+info  catalogue [01/12 22:42:32] 📈 Prix : La vieille eglise reserve, 2023 - Côtes  0,00 € → 4,48 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Maucaillou, 2024 - Moulis ou Mou 0,00 € → 18,80 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Moillard, 2026 - Beaujolais Nouveau AOP  0,00 € → 5,30 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château d’Arsac, 2024 - Margaux AOP - Ro 0,00 € → 16,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Mandagot, 2025 - Terrasses du La 0,00 € → 7,14 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Aetos Reserva Privada Carmenere, 2024, C 0,00 € → 5,85 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Marc Rougeot Dupin, 2023 - Aloxe Corton  0,00 € → 28,80 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château La Lagune BIO, 2024 - Haut-Médoc 0,00 € → 28,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château reignac de tizac, 2025 - Bordeau 0,00 € → 4,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Heritages, 2025 - Côtes du Rhône AOP - R 0,00 € → 6,49 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Chateau Lacroix martillac , 2024 AOP, FR 0,00 € → 15,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Magnum Mouton Cadet, 2024 - Bordeaux AOP 0,00 € → 19,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Magnum Castelmaure, 2024 - Corbières AOP 0,00 € → 12,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Chateau haut baraillot, 2023 - Entre-Deu 0,00 € → 8,45 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Patrick Hudelot, 2025 - Nuits Saint Geor 0,00 € → 28,65 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Les Amants de Septembre, 2025 - Vin de F 0,00 € → 4,75 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Gérard Bertrand, 2024 - Terrasses du Lar 0,00 € → 9,89 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Vinescence, 2025 - Chiroubles AOP - Roug 0,00 € → 6,25 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Camplazens Bacchus, 2022 - La Cl 0,00 € → 11,81 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château marion d'audren, 2025 - Lussac-S 0,00 € → 5,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Haut Marbuzet, 2024 - Saint-Estè 0,00 € → 29,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Alp'vin, 2025 - Savoie AOP - Rouge - 75  0,00 € → 5,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Clare, 2025 - Graves AOP - Rouge - 75 cl 0,00 € → 6,80 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château lansade, 2025 - Bordeaux Supérie 0,00 € → 5,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Guillaume manin vigneron, 2025 - Fleurie 0,00 € → 7,20 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château franc gueyrot, 2025 - Saint-Emil 0,00 € → 7,20 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château de Crouseilles Carte d'Or, 2019  0,00 € → 3,20 €
+info  catalogue [01/12 22:42:32] 📈 Prix : La croix mazarin, 2023 - Moulis ou Mouli 0,00 € → 5,75 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Gérard Bertrand, 2022 - Côtes-du-Roussil 0,00 € → 19,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Chevalier chastellon, 2024 - Côte-Rotie  0,00 € → 38,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Clos Marsalette, 2022 - Pessac-Léognan A 0,00 € → 19,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : L'Orangerie du Tertre, 2023 - Margaux AO 0,00 € → 19,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Bleu de Mer Rouge, Bernard Magrez, 2024  0,00 € → 5,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Les Vignes Du Vent, Esprit , 2023 - Côte 0,00 € → 5,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Sébastien Condemine Vigneron, 2025 - Côt 0,00 € → 7,80 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château chanteclerc , 2025 - Montagne-Sa 0,00 € → 5,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine René Monier, 2023 - Beaune 1er C 0,00 € → 36,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : D'artigana, 2025 - Côtes du Rhône AOP -  0,00 € → 3,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Les Hauts de Larrivet Haut Brion, 2023 - 0,00 € → 21,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Mouton Cadet Séléction, 2022 - Côtes de  0,00 € → 12,39 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Les Fiefs d'Aupenac, 2023 - Saint-Chinia 0,00 € → 9,20 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château La Gaffeliere, 2024 - Saint-Emil 0,00 € → 49,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Malescot Saint Exupéry, 2023 - M 0,00 € → 45,00 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Clos La Gaffeliere, 2024 - Saint-Emilion 0,00 € → 19,69 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine De Rabusas, 2025 - Côtes du Rhôn 0,00 € → 6,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine Bousquet BIO, 2024, Argentine -  0,00 € → 11,85 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Bonpas, 2024 - Côtes du Rhône AOP - Roug 0,00 € → 3,47 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Carbonnieux, 2024 - Pessac-Léognan AOP - 0,00 € → 28,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Bleu de Mer - Bernard Magrez - Pays d'Oc 0,00 € → 15,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Albert Vanel, 2024 - Côte-Rotie AOP - Ro 0,00 € → 43,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Pape Clément , 2018 - Pessac-Léo 0,00 € → 88,00 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Lagrange, 2024 - Saint-Julien AOP - Roug 0,00 € → 19,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Chateau Balac BIO, 2023 - Haut-Médoc AOP 0,00 € → 8,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Lalande, 2024 - Saint-Julien AOP 0,00 € → 17,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Terroir Daronton Les Grès, 2025 - Beaume 0,00 € → 5,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Bel Air, 2024 - Pomerol AOP - Ro 0,00 € → 24,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : La Croix Bouquie, 2025 - Touraine AOP -  0,00 € → 4,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : De bourran, 2023 - Pauillac AOP - Rouge  0,00 € → 12,25 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Chasse spleen, 2024 - Moulis ou Moulis-e 0,00 € → 24,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château La Tour De Mons, 2024 - Margaux  0,00 € → 17,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Romain Duvernay, 2023 - Vacqueyras AOP - 0,00 € → 13,00 €
+info  catalogue [01/12 22:42:32] 📈 Prix : El chivo, 2025, CHILI - Rouge - 75 cl 0,00 € → 4,48 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Soutenons Nos Vignerons - Buzet AOP - Ro 0,00 € → 11,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château La Dominique, 2022 - Saint-Emili 0,00 € → 52,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Lorgeril Terroir D'Altitude, 202 0,00 € → 9,47 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Capitoul, 2024 - La Clape AOP - Rouge -  0,00 € → 6,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Chateau les grands chenes, 2023 - Médoc  0,00 € → 13,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Le Grand Prebois, 2024 - Châteauneuf-du- 0,00 € → 23,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Puech Haut Première, 2022 - Languedoc AO 0,00 € → 11,40 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Closerie Des Pointeaux, 2025 - Santenay  0,00 € → 27,75 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Famille ournac, 2024 - Minervois la Livi 0,00 € → 8,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Madame de Beaucaillou, 2023 - Haut-Médoc 0,00 € → 18,05 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Marc Romain, 2025 - Côtes du Rhône Villa 0,00 € → 5,40 €
+info  catalogue [01/12 22:42:32] 📈 Prix : La Petite Cour BIO, 2025 - Côtes du Rhôn 0,00 € → 5,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Terroirs de Tilhet, 2019 - Madiran AOP - 0,00 € → 5,49 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Les Hauts de Larrivet Haut Brion, 2024 - 0,00 € → 17,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine D'Aigues, 2025 - Luberon AOP - R 0,00 € → 3,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château La Gaffelière, 2023 - Saint-Emil 0,00 € → 64,00 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Devois Des Agneaux d'Aumelas BIO, 2023 - 0,00 € → 7,73 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Famille Marc Romain, 2025 - Saint-Joseph 0,00 € → 12,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine Brunely 2022 - Châteauneuf-du-Pa 0,00 € → 25,21 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Black Wolf - Devois de Cécélès, 2022 - L 0,00 € → 9,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Laroze, 2024 - Saint-Emilion Grand Cru A 0,00 € → 19,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château La Voulte Gasparets, - Corbières 0,00 € → 6,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Les Grands Chênes, 2022 - Médoc  0,00 € → 13,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château La Dominique, 2023 - Saint-Emili 0,00 € → 55,00 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château de La Soujeole Cuvée des Chênes  0,00 € → 10,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Tutiac, 2023 - Côtes de Bourg AOP - Roug 0,00 € → 3,53 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Famille Raymond - Nos Racines BIO, 2023  0,00 € → 6,61 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Chemin St-Jacques, 2022 - Fronton AOP -  0,00 € → 6,17 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Grand Puy Lacoste, 2022 - Pauill 0,00 € → 96,52 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Branaire ducru, 2020 - Saint-Julien AOP  0,00 € → 30,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Grand-Puy Ducasse, 2022 - Pauill 0,00 € → 45,00 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine brunely, 2023 - Vacqueyras AOP - 0,00 € → 13,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Etienne foillard vigneron, 2025 - Régnié 0,00 € → 6,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château La Pointe, 2022 - Pomerol AOP -  0,00 € → 44,00 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Dassault, 2022 - Saint-Emilion G 0,00 € → 54,24 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine vincent paris, 2023 - Cornas AOP 0,00 € → 27,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine Brunely, 2023 - Côtes du Rhône A 0,00 € → 8,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Puech haut, 2022 - Pic-Saint-Loup IGP -  0,00 € → 15,55 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Domaine gille, 2023 - Nuits Saint George 0,00 € → 42,90 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Quinta Da Plansel, 2024 Vin de l'union E 0,00 € → 6,50 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Château Lynch Moussas, 2022 - Pauillac A 0,00 € → 45,00 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Confidences de Prieuré Lichine, 2016 - M 0,00 € → 29,95 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Holden, 2022 - Haut-Médoc AOP - Rouge -  0,00 € → 8,79 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Courant libre, 2025 - Bordeaux AOP - Rou 0,00 € → 5,60 €
+info  catalogue [01/12 22:42:32] 📈 Prix : Promenons nous dans les bois, 2024 - Pay 0,00 € → 9,80 €
+ok    catalogue [01/12 22:42:32] ✅ Catalogue à jour : 234 en rayon · 380 indisponibles · 9 nouveaux · 10 retirés · 1 revenus · 217 prix modifiés
+info  catalogue [01/12 22:42:32] ⏱️ Terminé en 22 s
