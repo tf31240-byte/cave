@@ -1147,3 +1147,28 @@ warn  vivino    [01/12 23:18:32] 🔍 [122/250] ChÃ¢teau Cambon La PelouseÂ ,
 warn  vivino    [01/12 23:19:12] ⚠️ [123/250] Le Pioch, Jean Claude Mas, 2025 - Pays d'Oc  — correspondance peu sûre, à vérifier : ★ 3.8 · 3 178 avis · confiance 50% · millésime ✓ (Vivino 2025, Leclerc 2025) · 179.6 s
 warn  vivino    [01/12 23:19:15] 🔍 [124/250] La Croix de Cantereau, 2024 - Pomerol AOP -  — introuvable sur Vivino · 163.7 s
 warn  vivino    [01/12 23:21:42] 🔍 [125/250] Mr Pinot, 2025 - Vin de France - Rouge - 75  — introuvable sur Vivino · 190.1 s
+warn  vivino    [01/12 23:23:53] 🔍 [126/250] Monsieur de Cyrano, 2025 - Bergerac AOP - Ro — introuvable sur Vivino · 277.9 s
+warn  vivino    [01/12 23:26:12] 🔍 [127/250] Chateau De Ruth, 2025 - Côtes du Rhône Villa — introuvable sur Vivino · 418.9 s
+warn  vivino    [01/12 23:26:15] 🔍 [128/250] VIGNOBLE OLIVIER DECELLE, 2024 - Saint-Josep — introuvable sur Vivino · 272.5 s
+warn  vivino    [01/12 23:26:40] 🔍 [129/250] Domaine des raynières, 2025 - Saumur-Champig — introuvable sur Vivino · 167.8 s
+warn  vivino    [01/12 23:27:22] 🔍 [130/250] Château d’Arsac, 2024 - Margaux AOP - Rouge  — introuvable sur Vivino · 67.4 s
+ok    vivino    [01/12 23:28:19] ✅ [131/250] Chateau gloria BIO, 2024 - Saint-Julien AOP  — ★ 4.1 · 132 avis · confiance 62% · millésime ≠ (Vivino 2023, Leclerc 2024) · 127.5 s
+warn  vivino    [01/12 23:28:23] 🔍 [132/250] Domaine caslot pontonnier BIO, 2025 - Bourgu — introuvable sur Vivino · 102.8 s
+warn  vivino    [01/12 23:30:45] 🔍 [133/250] Marc Rougeot Dupin, 2023 - Aloxe Corton AOP  — introuvable sur Vivino · 203.3 s
+warn  vivino    [01/12 23:30:49] ⚠️ [134/250] Château Citran, 2023 - Haut-Médoc AOP - Roug — correspondance peu sûre, à vérifier : ★ 3.8 · 229 avis · confiance 56% · millésime ≠ (Vivino 2020, Leclerc 2023) · 149.7 s
+warn  vivino    [01/12 23:30:51] 🔍 [135/250] La vieille eglise reserve, 2023 - Côtes du M — introuvable sur Vivino · 147.5 s
+warn  vivino    [01/12 23:31:51] 🔍 [136/250] Chateau Lacroix martillac , 2024 AOP, FRANCE — introuvable sur Vivino · 65.8 s
+warn  vivino    [01/12 23:32:24] 🔍 [137/250] Château De Fieuzal, 2024 - Pessac-Léognan AO — introuvable sur Vivino · 95.9 s
+warn  vivino    [01/12 23:32:26] 🔍 [138/250] Aetos Reserva Privada Carmenere, 2024, CHILI — introuvable sur Vivino · 94.7 s
+warn  vivino    [01/12 23:32:36] 🔍 [139/250] Patrick Hudelot, 2025 - Nuits Saint Georges  — introuvable sur Vivino · 44.6 s
+warn  vivino    [01/12 23:34:16] 🔍 [140/250] Heritages, 2025 - Côtes du Rhône AOP - Rouge — introuvable sur Vivino · 110.6 s
+warn  vivino    [01/12 23:34:19] 🔍 [141/250] Dourthe La Grande Cuvée, 2023 - Bordeaux AOP — introuvable sur Vivino · 114.6 s
+warn  vivino    [01/12 23:34:26] 🔍 [142/250] Château Bellevue la Forêt Caprice, 2024 - Fr — introuvable sur Vivino · 6.9 s
+warn  vivino    [01/12 23:34:29] 🔍 [143/250] Chateau haut baraillot, 2023 - Entre-Deux-Me — introuvable sur Vivino · 12.6 s
+warn  vivino    [01/12 23:34:32] 🔍 [144/250] Vinescence, 2025 - Chiroubles AOP - Rouge -  — introuvable sur Vivino · 116.8 s
+warn  vivino    [01/12 23:36:14] 🔍 [145/250] Maison petitclot, 2025 - Bourgogne Pinot Noi — introuvable sur Vivino · 108.2 s
+warn  vivino    [01/12 23:37:42] ⚠️ [146/250] Gérard Bertrand, 2024 - Terrasses du Larzac  — correspondance peu sûre, à vérifier : ★ 3.9 · 462 avis · confiance 49% · millésime ≠ (Vivino 2025, Leclerc 2024) · 193.9 s
+warn  vivino    [01/12 23:37:44] 🔍 [147/250] Château marion d'audren, 2025 - Lussac-Saint — introuvable sur Vivino · 191.0 s
+warn  vivino    [01/12 23:38:32] 🔍 [148/250] Apéro'nautes 2024 - Madiran AOP - Rouge - 75 — introuvable sur Vivino · 49.2 s
+warn  vivino    [01/12 23:38:37] 🔍 [149/250] Brunel De La Gardine, 2024 - Lirac AOP - Rou — introuvable sur Vivino · 142.6 s
+warn  vivino    [01/12 23:38:38] 🔍 [150/250] Clare, 2025 - Graves AOP - Rouge - 75 cl — introuvable sur Vivino · 54.6 s
