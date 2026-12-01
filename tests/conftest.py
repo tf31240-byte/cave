@@ -61,7 +61,7 @@ def ns():
     import importlib
     merged = {}
     for name in ("config", "regions", "storage", "vivino", "browser", "leclerc", "scoring",
-                 "activity", "jobs", "render"):
+                 "activity", "remote_log", "jobs", "render"):
         merged.update(vars(importlib.import_module(f"cave.{name}")))
     assert "compute_score" in merged
     return merged

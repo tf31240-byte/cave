@@ -4,13 +4,14 @@ import time
 import threading
 # AUTO-IMPORTS
 from .storage import _JOB_FLUSH_INTERVAL, _invalidate_mem_cache, _job_lock, _read_json_cached, ckpt_create, ckpt_finish, ckpt_load, ckpt_tick, get_rejected_urls, is_hard_to_match, load_leclerc_cache, load_price_history, load_vivino_cache, load_vivino_rejections, save_leclerc_cache, save_vivino_cache, update_price_history
-from .browser import make_driver
-from .config import JOB_LOG_PATH, JOB_STATE_PATH, VIVINO_CACHE_TTL_DAYS, VIVINO_LOW_CONFIDENCE, _VIVINO_SEL_WORKERS
 from .scoring import _merge_vivino, fmt_age, fmt_count
-from .vivino import _vivino_is_blocked, build_query, fetch_vivino, fetch_vivino_via_api
-from .regions import extract_region
+from .config import JOB_LOG_PATH, JOB_STATE_PATH, VIVINO_CACHE_TTL_DAYS, VIVINO_LOW_CONFIDENCE, _VIVINO_SEL_WORKERS
 from .leclerc import check_availability, fetch_catalogue_cards, scrape_leclerc_full
+from .browser import make_driver
+from .vivino import _vivino_is_blocked, build_query, fetch_vivino, fetch_vivino_via_api
 from .activity import add_event, make_log, new_run, save_report
+from .remote_log import publish_logs_async
+from .regions import extract_region
 # END-AUTO
 
 # Buffer du job state : n'écrit sur disque qu'1×/seconde max (état propre à ce module).
@@ -99,11 +100,13 @@ def _background_job(slug: str, mode: str) -> None:
         n_rated = sum(1 for w in raw if w.get("rating"))
         add_event("vivino", f"🏁 Passage terminé · {n_rated}/{len(raw)} vins notés", "ok")
         _set_job_state(status="done", message=f"✅ Terminé · {n_rated} vins notés", finished_at=time.time())
+        publish_logs_async("fin du passage Vivino")
     except Exception as e:
         import traceback
         add_event("vivino", f"❌ Le scraping s'est arrêté sur une erreur : {type(e).__name__}: {e}", "error",
                   trace=traceback.format_exc()[-1500:])
         _set_job_state(status="error", error=str(e), message=f"❌ {e}", finished_at=time.time())
+        publish_logs_async("erreur du passage Vivino")
 
 
 def start_background_job(slug: str, mode: str) -> bool:
@@ -162,6 +165,7 @@ def run_check_stock(slug: str, log=None) -> list:
     report["secs"] = round(time.time() - t0, 1)
     save_report("catalogue", report)
     log(f"⏱️ Terminé en {report['secs']:.0f} s")
+    publish_logs_async("catalogue mis à jour")
     return _merge_vivino(wines, vc, load_price_history())
 
 
@@ -395,6 +399,8 @@ def _scrape_vivino_list(slug, wines, todo, vc, log):
                      "count": vd.get("ratings_count"), "conf": round(conf, 2) if conf else None,
                      "vintage_match": vd.get("vintage_match"), "vivino_year": vd.get("vivino_year"),
                      "url": vd.get("vivino_url", ""), "secs": secs, "error": err})
+        if done_count % 25 == 0:
+            publish_logs_async(f"Vivino en cours ({done_count}/{len(wines)})")   # trace même si l'app est coupée
         el = time.time() - _t0
         eta = int(el / len(_processed) * (_total - len(_processed))) if _processed else None
         _set_job_state(stats=dict(stats), eta_s=eta, per_wine_s=round(el / max(len(_processed), 1), 1))
