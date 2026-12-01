@@ -1122,3 +1122,28 @@ warn  vivino    [01/12 23:02:34] 🔍 [97/250] Le Prince Château de la Rivière
 warn  vivino    [01/12 23:02:37] 🔍 [98/250] Perle de schistes, 2025 - Crozes-Hermitage A — introuvable sur Vivino · 14.3 s
 warn  vivino    [01/12 23:03:12] 🔍 [99/250] Château Portal, 2024 - Haut-Médoc AOC - Roug — introuvable sur Vivino · 34.9 s
 warn  vivino    [01/12 23:03:12] 🔍 [100/250] Château La Voulte-Gasparets, 2023 - Corbière — introuvable sur Vivino · 38.7 s
+warn  vivino    [01/12 23:03:17] 🔍 [101/250] Chemin du nonce, 2025 - Châteauneuf-du-Pape  — introuvable sur Vivino · 42.9 s
+ok    vivino    [01/12 23:06:22] ✅ [102/250] La Vieille Ferme, 2025 - Vin de France - Rou — ★ 3.7 · 501 avis · confiance 114% · millésime ✓ (Vivino 2025, Leclerc 2025) · 189.9 s
+warn  vivino    [01/12 23:06:24] 🔍 [103/250] Vinescence, 2025 - Brouilly AOP - Rouge - 75 — introuvable sur Vivino · 191.6 s
+ok    vivino    [01/12 23:06:42] ✅ [104/250] Gérard Bertrand Heresie, 2022 - Corbières AO — ★ 3.8 · 1 247 avis · confiance 73% · millésime ≠ (Vivino 2020, Leclerc 2022) · 204.2 s
+warn  vivino    [01/12 23:08:02] 🔍 [105/250] Domaine Barreau, 2025 - Gaillac AOP - Rouge  — introuvable sur Vivino · 100.1 s
+warn  vivino    [01/12 23:08:06] 🔍 [106/250] Vignoble Olivier Decelle, 2025 - Saint-Josep — introuvable sur Vivino · 101.6 s
+warn  vivino    [01/12 23:09:04] 🔍 [107/250] Château roc de montpezat, 2025 - Côtes de Bo — introuvable sur Vivino · 142.3 s
+warn  vivino    [01/12 23:09:11] 🔍 [108/250] Aurèle Leduc, 2025 - Bourgogne Hautes-Côtes  — introuvable sur Vivino · 65.9 s
+warn  vivino    [01/12 23:09:13] 🔍 [109/250] Domaine Des Champs Fleuris, 2025 - Saumur-Ch — introuvable sur Vivino · 70.5 s
+warn  vivino    [01/12 23:10:33] 🔍 [110/250] Vermont Reserve, 2025 - Bordeaux Supérieur A — introuvable sur Vivino · 82.0 s
+warn  vivino    [01/12 23:11:03] 🔍 [111/250] Grand Vin De Reignac, 2024 - Bordeaux Supéri — introuvable sur Vivino · 109.8 s
+warn  vivino    [01/12 23:11:07] ⚠️ [112/250] L'Enclos de Carbonnieux, 2024 - Pessac-Léogn — correspondance peu sûre, à vérifier : ★ 4.0 · 109 avis · confiance 50% · millésime ✓ (Vivino 2024, Leclerc 2024) · 123.2 s
+warn  vivino    [01/12 23:11:36] 🔍 [113/250] Château Vaugelas, 2023 - Corbières AOP - Rou — introuvable sur Vivino · 63.1 s
+warn  vivino    [01/12 23:12:34] 🔍 [114/250] Closerie Des Pointeaux, 2025 - Bourgogne Hau — introuvable sur Vivino · 91.2 s
+warn  vivino    [01/12 23:14:49] 🔍 [115/250] Domaine Le Peage, 2025 - Gigondas AOP - Roug — introuvable sur Vivino · 222.2 s
+warn  vivino    [01/12 23:15:06] ⚠️ [116/250] Les charmes, 2025 - Morgon AOP - Rouge - 75  — correspondance peu sûre, à vérifier : ★ 3.8 · 144 716 avis · confiance 50% · millésime ≠ (Vivino 2024, Leclerc 2025) · 208.8 s
+warn  vivino    [01/12 23:15:11] 🔍 [117/250] L'Angelot de Seguin, 2024 - Pessac-Léognan A — introuvable sur Vivino · 157.3 s
+ok    vivino    [01/12 23:16:09] ✅ [118/250] Piccini Chianti, 2022, Italie - Rouge - 75 c — ★ 3.7 · 1 215 avis · confiance 78% · millésime ≠ (Vivino 2023, Leclerc 2022) · 63.6 s
+warn  vivino    [01/12 23:16:11] ⚠️ [119/250] André Brunel Cuvée Orion, 2025 - Côtes du Rh — correspondance peu sûre, à vérifier : ★ 4.0 · 40 avis · confiance 52% · millésime ≠ (Vivino 2024, Leclerc 2025) · 81.6 s
+warn  vivino    [01/12 23:16:13] 🔍 [120/250] Patrick Hudelot, 2025 - Côte de Nuits Villag — introuvable sur Vivino · 61.7 s
+warn  vivino    [01/12 23:16:31] 🔍 [121/250] Ch poujeaux, 2024 - Moulis ou Moulis-en-Médo — introuvable sur Vivino · 22.0 s
+warn  vivino    [01/12 23:18:32] 🔍 [122/250] ChÃ¢teau Cambon La PelouseÂ , 2023 - Haut-MÃ — introuvable sur Vivino · 141.3 s
+warn  vivino    [01/12 23:19:12] ⚠️ [123/250] Le Pioch, Jean Claude Mas, 2025 - Pays d'Oc  — correspondance peu sûre, à vérifier : ★ 3.8 · 3 178 avis · confiance 50% · millésime ✓ (Vivino 2025, Leclerc 2025) · 179.6 s
+warn  vivino    [01/12 23:19:15] 🔍 [124/250] La Croix de Cantereau, 2024 - Pomerol AOP -  — introuvable sur Vivino · 163.7 s
+warn  vivino    [01/12 23:21:42] 🔍 [125/250] Mr Pinot, 2025 - Vin de France - Rouge - 75  — introuvable sur Vivino · 190.1 s
