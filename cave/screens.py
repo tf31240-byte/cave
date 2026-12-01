@@ -5,14 +5,15 @@ from datetime import datetime
 import pandas as pd
 import streamlit as st
 # AUTO-IMPORTS
-from .config import CACHE_DIR, CARDS_PER_PAGE, REJECTION_LOG_PATH, SORTS, VIVINO_CACHE_TTL_DAYS, WINE_TYPES
-from .storage import REJECTION_REASONS, _gist_can_restore, _gist_is_configured, _invalidate_mem_cache, _lec_path, _price_hist_path, _viv_path, ckpt_finish, ckpt_load, gist_push, load_leclerc_cache, load_price_history, load_vivino_cache, load_vivino_rejections, restore_from_gist, save_vivino_cache, save_vivino_rejection
 from .jobs import get_price_drops, load_job_state, load_wines_from_cache, repair_zero_prices, run_check_stock, save_job_state, start_background_job
+from .storage import REJECTION_REASONS, _gist_can_restore, _gist_is_configured, _invalidate_mem_cache, _lec_path, _price_hist_path, _viv_path, ckpt_finish, ckpt_load, gist_push, load_leclerc_cache, load_price_history, load_vivino_cache, load_vivino_rejections, restore_from_gist, save_vivino_cache, save_vivino_rejection
+from .config import CACHE_DIR, CARDS_PER_PAGE, REJECTION_LOG_PATH, SORTS, VIVINO_CACHE_TTL_DAYS, WINE_TYPES
 from .regions import _fuzzy_match, extract_region
-from .activity import KINDS, LEVELS, format_event, load_report, read_events
 from .scoring import fmt_age, fmt_count, vivino_cache_type
-from .vivino import _PROGRESS_RE, build_query
+from .remote_log import publish_logs, remote_logs_configured, remote_logs_status
+from .activity import KINDS, LEVELS, format_event, load_report, read_events
 from .render import _DF_COL_CONFIG, _make_logger, _make_wines_df, wine_card_html
+from .vivino import _PROGRESS_RE, build_query
 # END-AUTO
 
 
@@ -983,10 +984,32 @@ def _cache_section(slug: str) -> None:
         "Confiance": st.column_config.NumberColumn(format="%.2f")})
 
 
+def _remote_logs_section() -> None:
+    """Publie le journal sur GitHub pour que l'assistant puisse le lire sans copier-coller."""
+    st.caption("Le journal, les rapports et les pages de diagnostic sont envoyés sur la branche `app-logs` du dépôt "
+               "(automatiquement après chaque mise à jour). Le dépôt étant public, ils le sont aussi : ils ne "
+               "contiennent ni mot de passe ni cookie.")
+    if not remote_logs_configured():
+        st.info("Pas encore activé. Dans Streamlit Cloud → Settings → Secrets, ajoutez :\n\n"
+                "```toml\n[logs]\ngithub_token = \"github_pat_…\"\n```\n"
+                "Le jeton (GitHub → Settings → Developer settings → Fine-grained tokens) ne doit avoir accès "
+                "qu'au dépôt `cave`, avec la permission **Contents : Read and write**.")
+        return
+    stt = remote_logs_status()
+    st.caption(f"Dernière publication : {fmt_age(stt['t']) if stt['t'] else 'aucune'} — {stt['msg']}")
+    if st.button("📤 Publier les journaux maintenant", key="pub_logs"):
+        with st.spinner("Publication…"):
+            ok, msg = publish_logs("demande manuelle")
+        (st.success if ok else st.error)(msg)
+
+
 def screen_settings(slug: str) -> None:
     wines = get_wines(slug)
     st.markdown('<div class="tab-section">☁️ Sauvegarde des données</div>', unsafe_allow_html=True)
     _backup_section()
+    st.divider()
+    st.markdown('<div class="tab-section">📡 Journaux à distance</div>', unsafe_allow_html=True)
+    _remote_logs_section()
     st.divider()
     st.markdown('<div class="tab-section">✏️ Corriger une note Vivino</div>', unsafe_allow_html=True)
     _manual_section(slug, wines)

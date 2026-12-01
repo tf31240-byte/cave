@@ -133,3 +133,19 @@ L'écran **Mise à jour** montre tout ce que fait l'app :
 - **Journal d'activité complet** : conservé entre les sessions (`.cache/activity.jsonl`), filtrable par type, niveau et texte, téléchargeable.
 - Les erreurs (navigateur qui ne démarre pas, page illisible…) sont désormais écrites dans le journal au lieu d'être silencieuses.
 - Les vins apparus depuis moins de 14 jours portent le badge « 🆕 Nouveau ».
+
+## Journaux lisibles à distance
+
+L'app peut publier son journal, ses rapports et ses pages de diagnostic sur la branche `app-logs` du dépôt
+(après chaque mise à jour, toutes les 25 vins pendant un scraping Vivino, ou via Réglages › « Journaux à distance »).
+L'assistant qui développe l'app les lit alors tout seul (`logs/journal.txt`, `logs/report_*.json`, `logs/meta.json`
+avec la mémoire utilisée et le nombre de processus Chromium, `logs/debug/*.html`).
+
+Activation : dans Streamlit Cloud → Settings → Secrets,
+
+```toml
+[logs]
+github_token = "github_pat_…"   # jeton fine-grained limité au dépôt cave, Contents : Read and write
+```
+
+Le dépôt étant public, ces journaux le sont aussi (aucun cookie ni mot de passe n'y figure).

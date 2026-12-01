@@ -819,3 +819,84 @@ def test_chromium_is_not_started_when_direct_reading_works(ns, monkeypatch):
     out = ns["check_availability"]("vins-rouges", [], log=lambda m: None, report=rep)
     assert [w["name"] for w in out] == ["Vin A"] and rep["ok"] is True
     assert [c["ean"] for c in lc.fetch_catalogue_cards("vins-rouges")] == ["1"]
+
+
+# ═══════════════════════════════════════════════════════════════════════════
+# Journaux à distance (branche app-logs)
+# ═══════════════════════════════════════════════════════════════════════════
+
+class _GH:
+    """Faux GitHub : mémorise les fichiers écrits et les branches."""
+    def __init__(self, existing=None, branch_exists=True):
+        self.files, self.puts, self.refs, self.branch_exists = dict(existing or {}), [], [], branch_exists
+        self.headers = {}
+
+    def _r(self, status, data=None):
+        return type("R", (), {"status_code": status, "text": "", "json": lambda s: data})()
+
+    def get(self, url, timeout=0):
+        if "/git/ref/heads/app-logs" in url:
+            return self._r(200 if self.branch_exists else 404, {})
+        if "/git/ref/heads/main" in url:
+            return self._r(200, {"object": {"sha": "abc"}})
+        if "/git/trees/" in url:
+            return self._r(200, {"tree": [{"path": p, "sha": sha, "type": "blob"} for p, sha in self.files.items()]})
+        return self._r(200, {"default_branch": "main"})
+
+    def post(self, url, json=None, timeout=0):
+        self.refs.append(json); self.branch_exists = True
+        return self._r(201, {})
+
+    def put(self, url, json=None, timeout=0):
+        self.puts.append((url.split("/contents/")[1], json)); return self._r(201, {})
+
+
+def test_remote_logs_not_configured_does_nothing(ns, monkeypatch):
+    import cave.remote_log as rl
+    monkeypatch.setattr(rl, "_conf", lambda: {"github_token": "", "repo": "a/b", "branch": "app-logs"})
+    ok, msg = rl.publish_logs("test")
+    assert not ok and "non configuré" in msg
+    rl.publish_logs_async("test")            # ne doit ni lever ni lancer de thread
+
+
+def test_remote_logs_publish_creates_branch_and_pushes_only_changes(ns, monkeypatch):
+    import base64, requests
+    import cave.remote_log as rl
+    monkeypatch.setattr(rl, "_conf", lambda: {"github_token": "t", "repo": "a/b", "branch": "app-logs"})
+    ns["add_event"]("vivino", "✅ évènement de test")
+    gh = _GH(branch_exists=False)
+    monkeypatch.setattr(requests, "Session", lambda: gh)
+    ok, msg = rl.publish_logs("essai")
+    assert ok, msg
+    assert gh.refs and gh.refs[0]["ref"] == "refs/heads/app-logs"
+    pushed = {p: b for p, b in gh.puts}
+    assert "logs/journal.txt" in pushed and "logs/meta.json" in pushed
+    assert "évènement de test" in base64.b64decode(pushed["logs/journal.txt"]["content"]).decode()
+    assert pushed["logs/journal.txt"]["branch"] == "app-logs"
+    # 2e publication à contenu identique : rien à pousser
+    files = rl.collect_files("essai")
+    gh2 = _GH(existing={p: rl._blob_sha(t) for p, t in files.items()})
+    monkeypatch.setattr(requests, "Session", lambda: gh2)
+    ok, msg = rl.publish_logs("essai")
+    assert ok and gh2.puts == [] and msg.startswith("0 fichier")
+
+
+def test_remote_logs_failure_is_reported_not_raised(ns, monkeypatch):
+    import requests
+    import cave.remote_log as rl
+    monkeypatch.setattr(rl, "_conf", lambda: {"github_token": "t", "repo": "a/b", "branch": "app-logs"})
+
+    class _Boom:
+        headers = {}
+        def get(self, *a, **k): raise ConnectionError("réseau coupé")
+    monkeypatch.setattr(requests, "Session", lambda: _Boom())
+    ok, msg = rl.publish_logs("x")
+    assert not ok and "réseau coupé" in msg and rl.status()["ok"] is False
+
+
+def test_settings_screen_explains_how_to_enable_remote_logs(app_test):
+    at = app_test
+    _go(at, SCREENS[2])
+    _assert_ok(at)
+    assert any("Journaux à distance" in m.value for m in at.markdown)
+    assert any("github_token" in i.value for i in at.info)
