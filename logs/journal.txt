@@ -767,3 +767,255 @@ info  catalogue [01/12 22:44:46] 📈 Prix : Léo by Léo, 2023 - Bordeaux Blanc
 info  catalogue [01/12 22:44:46] 📈 Prix : Domaine de La Croix Bouquie, 2023 - Tour 0,00 € → 6,17 €
 ok    catalogue [01/12 22:44:46] ✅ Catalogue à jour : 143 en rayon · 368 indisponibles · 90 nouveaux · 368 retirés · 0 revenus · 46 prix modifiés
 info  catalogue [01/12 22:44:46] ⏱️ Terminé en 13 s
+info  catalogue [01/12 22:44:55] ▶️ Début : catalogue Leclerc (vins-roses)
+info  catalogue [01/12 22:44:55] 📦 Catalogue en cache : 159 vins (il y a 263 j)
+info  catalogue [01/12 22:44:55] 🌐 Lecture du rayon Leclerc (vins-roses)…
+info  catalogue [01/12 22:44:55] 🌐 Lecture directe du rayon Leclerc (sans navigateur)…
+info  catalogue [01/12 22:44:57] 📄 [Chrome] page 1 : +39 vins (total 39)
+info  catalogue [01/12 22:44:58] 📄 [Chrome] page 2 : +6 vins (total 45)
+ok    catalogue [01/12 22:45:00] ✅ Lecture directe réussie avec l'identité « Chrome » : 45 vins
+info  catalogue [01/12 22:45:00] 📦 45 fiches lues sur le site (45 avec code-barres)
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Studio By Miraval, 2025 - Méditerranée IGP - Ros — 9,60 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Bleu de Mer, 2025 - Pays d'Oc IGP - Rosé - 75 cl — 5,51 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Perle d'azur, 2025 - Méditerranée IGP - Rosé - 7 — 4,45 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Château Reillanne, 2025 - Côtes de Provence AOP  — 7,43 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : La Vieille Ferme, 2025 - Vin de France - Rosé -  — 4,86 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Mouton Cadet, 2025 - Bordeaux AOP - Rosé - 75 cl — 5,40 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Dsh Diffusion, 2025 - Côtes de Provence AOP - Ro — 6,40 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Estandon Lumière, 2025 - Coteaux Varois en prove — 6,71 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Saint-Roch Corbarol, 2025 - Côtes-du-Roussillon  — 4,70 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Saint michel, 2025 - Gaillac AOP - Rosé - 75 cl — 4,75 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Mouton Cadet BIO, 2025 - Bordeaux AOP - Rosé - 7 — 7,16 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : La Vicomté, 2025 - Pays d'Oc IGP - Rosé - 75 cl — 3,50 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Charles de villeneuve, 2024 - Cabernet d'Anjou A — 4,90 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Elia 9%, 2025 - Côtes de Gascogne IGP - Rosé - 7 — 5,49 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : LYV - Pays d'Oc IGP - Rosé - 75 cl — 5,14 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Bleu de Mer - Méditerranée IGP - Rosé - 75 cl — 7,95 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : M, Jean Claude Mas - Terres du Midi IGP - Rosé - — 5,56 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Sable de Camargue Pink Flamingo Gris BIO, 2024 - — 6,06 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Bouchard Ainé & Fils Grand Conseiller Rosé de Pi — 3,93 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Fleurs de Prairie, 2025 - Côtes de Provence AOP  — 8,25 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Gérard Bertrand Hérésie, 2025 - Corbières AOP -  — 7,87 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Sieur d'Arques Scarlette - Pays d'Oc IGP - Rosé  — 5,95 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Marquis De Seillan, 2024 - Saint-Mont AOP - Rosé — 3,73 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : So'vive BIO, 2025 - Pays d'Oc IGP - Rosé - 75 cl — 7,95 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Château Sainte Roseline Prestige, 2024 - Côtes d — 14,80 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Dom casa - Île de Beauté IGP - Rosé - 75 cl — 3,90 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Grain de corail - Côtes de Provence AOP - Rosé - — 4,80 €
+ok    catalogue [01/12 22:45:00] ➕ Nouveau : Dourthe La Grande Cuvée , 2024 - Bordeaux Rosé A — 7,74 €
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Dourthe La Grande Cuvée , 2022 - Bordeaux AOP -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Gérard bertrand, 2025 - Languedoc AOP - Rosé - 7
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Réserve de l'Herré, 2024 - Côtes de Gascogne IGP
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Tessellae Grand Rosé, 2023 - Côtes-du-Roussillon
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château Reillanne Noblesse, 2024 - Côtes de Prov
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Peyrassol le secret des templiers  BIO, 2025 - C
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Leo By Leo, 2023 - Bordeaux Rosé AOP - Rosé - 75
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Faute de Merles "Je ne bois que ça" - Comté Tolo
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Peyrassol la croix BIO, 2025 - Méditerranée IGP
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Cave de berlou, 2022 - Saint-Chinian AOP - Rosé
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Vignobles Vellas, 2024 - Pic-Saint-Loup AOP - Ro
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : B.Dutheil, 2023 - Chinon AOP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Laurent Brotte "Les Brottiers", 2024 - Côtes du
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Secret des diablesses 666 - Saint-Chinian AOP -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Michel Tissot & Fils, 2024 - Arbois AOP - Rosé -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Saperlipompette , 2022 - Comté Tolosan IGP - Ros
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : French Bouledogue, 2024 - Pays d'Oc IGP - Rosé -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Magnum LYV  - Pays d'Oc IGP - Rosé - 1.5 L
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : M de Minuty, 2024 - Côtes de Provence AOP - Rosé
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Domaine Ott  Château de Selle, 2024 - Côtes de P
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Puech haut, 2025 - Pays d'Oc IGP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Bb rose, 2025 - Méditerranée IGP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Miraval, 2025 - Côtes de Provence AOP - Rosé - 7
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Wines and brands, 2025 - Pays d'Oc IGP - Rosé -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Petit dahut, 2025 - Pays d'Oc IGP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Dumnacus Origines, 2024 - Cabernet d'Anjou AOC -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Douce vie Bleu de mer, 2025 - Côtes de Provence
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Clos Mireille, 2024 - Côtes de Provence AOP - Ro
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Domaine du Préclos, 2023 - Val de Loire AOP - Ro
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Elia, 2024 - Côtes de Gascogne IGP - Rosé - 75 c
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Magnum Manon, 2025 - Côtes de Provence AOP - Ros
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château peyrassol, 2025 - Côtes de Provence AOP
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Estandon, 2025 - Côtes de Provence AOP - Rosé -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Costeval, 2025 - Coteaux d'Aix en Provence AOP -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Les brottiers, 2025 - Côtes du Rhône AOP - Rosé
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Magnum Puech haut , 2025 - Pays d'Oc IGP - Rosé
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Les vignerons de grimaud, 2025 - Côtes de Proven
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Brigitte Bardot, 2025 - Côtes de Provence IGP -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Estandon Farniente - Méditerranée IGP - Rosé - 7
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château La Coste Rosé d'une Nuit BIO, 2024 - Cot
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Peyrassol les commandeurs, 2025 - Côtes de Prove
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Dumnacus vignerons, 2025 - Rosé d'Anjou AOP - Ro
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Jardin de roses, 2025 - Languedoc AOP - Rosé - 7
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : A Boar Syrah, 2024 - Côtes de Gascogne IGP - Ros
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château Romassan, 2024 - Bandol AOP - Rosé - 75
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Jéroboam Berne Grande récolte , 2024 - Côtes de
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Domaine la martine BIO - Var IGP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Tour de l'horloge, 2025 - Côtes de Provence AOP
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Domaine du château de calavon  BIO, 2025 - Cotea
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Sélection, Saint Maur 2025 - Côtes de Provence A
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Vignes de nicole, 2024 - Pays d'Oc IGP - Rosé -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : The brothers, 2025 - Bordeaux Rosé AOP - Rosé -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Famille Raymond Nos Racines BIO, 2023 - Bordeaux
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château La Gordonne Tête de Cuvée BIO, 2024 - Cô
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Estandon BIO, 2023 - Coteaux Varois en provence
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Tessellae Grenache, 2025 - Côtes Catalanes IGP -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château Saint-Maur Cru Classé Cuvée La Citadelle
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Estandon Terres de Saint-Louis - Coteaux Varois
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Daladel Tête de cuvée BIO, 2023 - Sable de Camar
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Bleu de Mer, 2024 - Pays d'Oc IGP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : The brothers , 2025 - Bordeaux Clairet AOP - Ros
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Puech Arnet, Fonjoya 2025 - Pays d'Herault IGP -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château Pey Neuf, 2025 - Bandol AOP - Rosé - 75
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Romain Duvernay, 2023 - Costières de Nîmes AOP -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Chateau d'esclans, 2025 - Côtes de Provence AOP
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Jéroboam Studio By Miraval, 2024 - Méditerranée
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : La Roveria, Amédée BIO, 2025 - Luberon AOP - Ros
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Gérard Bertrand - Autrement Grenache BIO, 2022 -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Gérard Bertrand - Autrement Syrah BIO, 2022 - Pa
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Villa Victorine Villa Victorine BIO, 2025 - Côte
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château de Crouseilles Carte d'Or, 2024 - Béarn
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Villa Moncigale Cicada la Légende, 2023 - Coteau
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Villa Moncigale Cicada L'Eveil, 2023 - Côtes de
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Bleu de Mer - Pays d'Oc IGP - Rosé - Bag in Box
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Rosé Piscine - Vinovalie - Les Vignerons d'Ovali
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Malesan, 2023 - Bordeaux Rosé AOP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Berne - Méditerranée  IGP - Rosé -  Bag in Box,
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Miss Anaïs - Pays d'Oc IGP - Rosé -  Bag in Box,
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Gérard Bertrand Naturae, 2023 - Pays d'Oc IGP -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Cuvée Hortense Bordeaux Clairet , 2022 - Bordeau
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Soupçon de Fruit, 2019 - Rosé d'Anjou AOP - Rosé
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : La Félicité BIO, 2023 - Vin de France - Rosé - 7
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Maison Parsat - Var IGP - Rosé - Bag in Box - 5
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château Sainte Roseline Cuvée des Chevaliers, 20
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Magnum Bleu de Mer, 2023 - Pays d'Oc IGP - Rosé
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Minuty Prestige, 2019 - Côtes de Provence AOP -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Terroir Daronton, 2024 - Ventoux AOP - Rosé - 75
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Réserve du Président, 2024 - Île de Beauté IGP -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Estandon, 2022 - Bandol AOP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château des Muraires Douce Vie, 2023 - Côtes de
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Sainte roseline BIO, 2024 - Côtes de Provence AO
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Honoré de Berticot - Atlantique IGP - Rosé - Bag
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Madame, 2023 - Côtes de Provence AOP - Rosé - 75
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : La Vieille Eglise, 2023 - Côtes du Marmandais AO
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : ESTANDON, 2023 - Coteaux d'Aix en Provence AOP -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château de Jau BIO, 2022 - Côtes-du-Roussillon A
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Poison rose, 2022 - Pays d'Oc IGP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Un petit air de Rosé - Méditerranée  IGP - Rosé
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Les Embruns BIO - Pays d'Oc IGP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Domaine La Grande Bauquiere Fauvette, 2023 - Côt
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Bleu de Mer, 2023 - Pays d'Oc IGP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Kéké des plages - Pays d'Oc IGP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château Minuty Rosé et Or, 2020 - Côtes de Prove
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château des Cossé - Cabernet d'Anjou AOP - Rosé
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Pink Flamingo BIO - Sable de Camargue IGP - Rosé
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Magnum Cote des Roses, 2023 - Languedoc AOP - Ro
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Cap au large, 2023 - Méditerranée IGP - Rosé - 7
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Rivage Bleu, 2023 - Bandol AOP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Le Jaja de Jau - Ben, 2022 - Pays d'Oc IGP - Ros
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Les Vignobles Foncalieu Puy Cheri, 2022 - Minerv
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château Roubine - Cru classé - Réserve, 2018 - C
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : DOMAINE DE CASENEUVE, 2023 - Côtes de Provence A
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Des cosse, 2023 - Cabernet d'Anjou AOP - Rosé -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château de viaut, 2023 - Bordeaux Rosé AOP - Ros
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Héritages Tavel, 2018 - Tavel AOP - Rosé -  75 c
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Domaine des trois chênes , 2023 - Côtes de Prove
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Aimé Roquesante, 2024 - Côtes de Provence AOP -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Magnum Mouton Cadet, 2023 - Bordeaux Rosé AOP -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Château Paradis - Cuvée des Anges, 2015 - Côtes
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Villa Moncigale Cicada L'Envol, 2023 - Côtes de
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : A Catena, 2024 - Île de Beauté IGP - Rosé - 75 c
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : La Vieille Eglise - Côtes du Marmandais AOP - Ro
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : ESTANDON - Côtes de Provence AOP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Domaine C.Bousquet La Cabane de Charly, 2023 - P
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Ô, 2021 - Ventoux AOP - Rosé -  75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : HILHA, 2023 - Saint-Mont AOP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Cuvée Jean Baptiste - Vin de France - Rosé - Bag
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Nos racines BIO, 2021 - Bordeaux AOP - Rosé - 75
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : TERRES D'ESTANDON - Coteaux Varois en provence A
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Sangre de Toro - Rosé, 2019, Espagne - Rosé -  7
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Gold, 2020 - Côtes de Provence AOP - Rosé -  75
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : ESTANDON - Côtes de Provence AOP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Crémant de Loire AOP Château Des Cossé, 2018 - 7
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Conscience BIO, 2021 - Côtes de Provence AOP - R
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : DOMAINE DE LA MORANDIERE, 2023 - Chinon AOP - Ro
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Gérard BERTRAND BIO, 2023 - Cévennes IGP - Rosé
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Berne BIO, 2023 - Côtes de Provence AOP - Rosé -
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Gérard BERTRAND BIO, 2022 - Languedoc AOP - Rosé
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Estandon BIO, 2023 - Côtes de Provence AOP - Ros
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : ESTANDON - Coteaux Varois en provence AOP - Rosé
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : CITRAN, 2023 - Bordeaux Rosé AOP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] ➖ Plus en rayon : Gérard BERTRAND - Pays d'Oc IGP - Rosé - 75 cl
+info  catalogue [01/12 22:45:00] 📈 Prix : Les Vignes du Vent, L'Esprit, 2024 - Côt 3,68 € → 4,50 €
+info  catalogue [01/12 22:45:00] 📈 Prix : Villa Louise Cuvée Saline, 2024 - Côtes  5,75 € → 5,95 €
+info  catalogue [01/12 22:45:00] 📉 Prix : Villa des Dunes , 2024 - Bordeaux Rosé A 6,40 € → 5,90 €
+info  catalogue [01/12 22:45:00] 📈 Prix : Puech-Haut Argali, 2024 - Pays d'Oc AOP  0,00 € → 10,90 €
+info  catalogue [01/12 22:45:00] 📉 Prix : Manon, 2025 - Côtes de Provence AOP - Ro 7,92 € → 7,57 €
+info  catalogue [01/12 22:45:00] 📈 Prix : Miss Anaïs - Pays d'Oc IGP - Rosé -  75  0,00 € → 5,71 €
+info  catalogue [01/12 22:45:00] 📈 Prix : Bleu de mer - Pays d'Oc IGP - Rosé - Bag 16,70 € → 16,73 €
+info  catalogue [01/12 22:45:00] 📈 Prix : Les Béliers d'OC, 2024 - Pays d'Oc IGP - 0,00 € → 5,95 €
+info  catalogue [01/12 22:45:00] 📈 Prix : Château Cavalier, 2025 - Côtes de Proven 7,74 € → 7,76 €
+info  catalogue [01/12 22:45:00] 📈 Prix : Gio BIO, 2024 - Pays d'Oc IGP - Rosé - 7 0,00 € → 5,92 €
+info  catalogue [01/12 22:45:00] 📈 Prix : Very, ESPAGNE - Rosé -  Bag in Box,  3 L 0,00 € → 9,21 €
+info  catalogue [01/12 22:45:00] 📈 Prix : Very, ESPAGNE - Rosé -  Bag in Box,  3 L 0,00 € → 9,30 €
+info  catalogue [01/12 22:45:00] 📉 Prix : Sous Les Cerisiers, Amédée, 2025 - Vento 4,50 € → 4,20 €
+info  catalogue [01/12 22:45:00] 📈 Prix : Les 3 Terroirs, 2024 - Cabernet d'Anjou  0,00 € → 3,94 €
+info  catalogue [01/12 22:45:00] 📈 Prix : LaCheteau Soupçon de Fruit, 2022 - Caber 0,00 € → 3,42 €
+info  catalogue [01/12 22:45:00] 📈 Prix : Milelli Prestige, 2023 - Vin de Corse ou 0,00 € → 6,90 €
+info  catalogue [01/12 22:45:00] 📈 Prix : Château Reillanne Conscience - Côtes de  0,00 € → 6,90 €
+ok    catalogue [01/12 22:45:00] ✅ Catalogue à jour : 45 en rayon · 142 indisponibles · 28 nouveaux · 142 retirés · 0 revenus · 17 prix modifiés
+info  catalogue [01/12 22:45:00] ⏱️ Terminé en 5 s
+info  catalogue [01/12 22:45:06] ▶️ Début : catalogue Leclerc (vins-mousseux-et-petillants)
+info  catalogue [01/12 22:45:06] 📦 Catalogue en cache : 25 vins (il y a 264 j)
+info  catalogue [01/12 22:45:06] 🌐 Lecture du rayon Leclerc (vins-mousseux-et-petillants)…
+info  catalogue [01/12 22:45:06] 🌐 Lecture directe du rayon Leclerc (sans navigateur)…
+warn  catalogue [01/12 22:45:07] ⚠️ [Chrome] aucun vin dans le HTML : titre « E.Leclerc » · 2 ko · 0 liens produit
+warn  catalogue [01/12 22:45:07] ⚠️ [Googlebot] page 1 : HTTP 403 (0 ko)
+warn  catalogue [01/12 22:45:17] ⚠️ [Bingbot] page 1 : HTTP 404 (5555 ko)
+warn  catalogue [01/12 22:45:18] ⚠️ [Chrome mobile] aucun vin dans le HTML : titre « E.Leclerc » · 2 ko · 0 liens produit
+warn  catalogue [01/12 22:45:18] ⚠️ [Sans cookies] aucun vin dans le HTML : titre « E.Leclerc » · 2 ko · 0 liens produit
+info  catalogue [01/12 22:45:18] ↪️ Lecture directe sans résultat : bascule sur le navigateur…
+info  catalogue [01/12 22:45:22] 📄 Page 1/1…
+ok    catalogue [01/12 22:45:32] ✅ Page 1 : +15 cartes (total 15)
+info  catalogue [01/12 22:45:32] 📦 15 fiches lues sur le site (15 avec code-barres)
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : Pack WOODSTOCK Bois bûche 30cm ballot 2000 dm3 + — 399,00 €
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : Radiateur électrique à inertie sèche céramique 1 — 87,16 €
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : radiateur électrique bestherm irina 2000w blanc — 119,00 €
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : 02ssam321 - Radiateur Sèche-serviettes Lames Pla — 179,99 €
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : WOODSTOCK BOIS GRANULES - Palette de 66 Sacs de  — 449,00 €
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : Convecteur aluminium,Noir, 1500W OCE-F01-1500 — 239,00 €
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : Radiateur électrique céramique 1000w poas - BAT- — 73,59 €
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : Barbie-Coffret Camping-Car de Rêve-avec plus de  — 76,90 €
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : Vélo enfant - Modèle 10" Pat Patrouille pour enf — 89,95 €
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : Kinderkraft vélo d'équilibre TOVE (beige) — 44,90 €
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : Portique de jeu en métal Kylian - 4 agrès - Vert — 239,00 €
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : Elephanteau 1 2 3 Suis Moi — 29,90 €
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : RCB Moto Électrique pour Enfants - Trois modes d — 249,99 €
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : Croque Carotte — 18,90 €
+ok    catalogue [01/12 22:45:32] ➕ Nouveau : Vélo enfant - Modèle 12" Fille "Pink Bloom"  pou — 89,95 €
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : PACK Samsung Tablette Galaxy Tab S6 Lite 10,4" |
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Apple iPhone 15 128GB 6.1" Black ITA MTP03QL/A
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Champagne Charles de Cazanove - Brut Blanc de No
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : PC Gamer Nitropc Pack Bronze Noir – R5 5655G, Ra
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Monster Hunter Wilds (PS5)
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : EMMA | Matelas Original Lite+ 80x200 cm | Ressor
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Compresseur silencieux 100 litres 3cv 67 dB débi
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Nettoyeur de sols à main sans fil  - FC7BLANC -
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Mercedes-AMG F1 W14 E Performance
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Matelas 1 place avec pompe éléctrique - Sélectio
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Corde à sauter - Sélection d'Experts - Woodsun
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Matelas 2 places - Sélection d'Experts - Woodsun
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Elastique de tonification - Sélection d'Experts
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Matelas 2 places pompe à pied intégrée - Sélecti
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Tapis de sol fitness - Sélection d'Experts - Woo
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Matelas 1 place - Sélection d'Experts- Woodsun
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Lot de 2 haltères 1kg - Sélection d'Experts - Wo
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Elem Technic THE800RH taille-haie électrique 710
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Lot de 4 chaises de jardin empilables, fauteuil
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Composteur Compost'éco Noir 350 L
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Abri de jardin métal "Rosas" - 4,07 M² - Vert
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Barbecue gaz Weber - Spirit II E-210 GBS
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Banc de jardin extérieur pour 2-3 personnes, ban
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Tronçonneuse thermique 58cc - TRT5850CH-2CFR - E
+info  catalogue [01/12 22:45:32] ➖ Plus en rayon : Tondeuse à Gazon Thermique FUXTEC 146 cm³ 46 cm
+ok    catalogue [01/12 22:45:32] ✅ Catalogue à jour : 15 en rayon · 25 indisponibles · 15 nouveaux · 25 retirés · 0 revenus · 0 prix modifiés
+info  catalogue [01/12 22:45:32] ⏱️ Terminé en 26 s
