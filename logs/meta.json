@@ -1,0 +1,20 @@
+{
+ "publie_le": "2026-12-01 22:42:35",
+ "raison": "catalogue mis à jour",
+ "memoire_mo": 241.6,
+ "processus_chromium": 0,
+ "streamlit": "1.68.0",
+ "fichiers_cache": {
+  "leclerc_vins-blancs.json": 211092,
+  "leclerc_vins-mousseux-et-petillants.json": 12294,
+  "leclerc_vins-roses.json": 76325,
+  "leclerc_vins-rouges.json": 309824,
+  "price_history.json": 452983,
+  "report_catalogue.json": 24291,
+  "vivino_rejections.json": 3184,
+  "vivino_vins-blancs.json": 173794,
+  "vivino_vins-mousseux-et-petillants.json": 8148,
+  "vivino_vins-roses.json": 84314,
+  "vivino_vins-rouges.json": 229060
+ }
+}
