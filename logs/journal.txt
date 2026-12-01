@@ -1048,3 +1048,7 @@ warn  vivino    [01/12 22:47:54] 🔍 [23/250] chateau de couches, 2024 - Bourgo
 warn  vivino    [01/12 22:47:55] 🔍 [24/250] L'enlos de carbonnieux rouge - Pessac-Léogna — introuvable sur Vivino · 28.9 s
 warn  vivino    [01/12 22:48:13] 🔍 [25/250] Domaine Desprat Saint Verny Vignoble Volcani — introuvable sur Vivino · 29.0 s
 warn  vivino    [01/12 22:48:13] 🔍 [26/250] Les Garrigues - Jean Claude Mas, 2024 - Pays — introuvable sur Vivino · 19.2 s
+warn  vivino    [01/12 22:48:14] 🔍 [27/250] Estandon, 2024 - Côtes de Provence AOP - Rou — introuvable sur Vivino · 19.2 s
+warn  vivino    [01/12 22:48:33] 🔍 [28/250] Château Terrebert, 2024 - Côtes du Marmandai — introuvable sur Vivino · 19.3 s
+warn  vivino    [01/12 22:48:42] 🔍 [29/250] ELEGANCE DE SCHISTE, 2023 - Saint-Chinian AO — introuvable sur Vivino · 28.9 s
+warn  vivino    [01/12 22:48:43] 🔍 [30/250] Réserve de l'Herré - Malbec, 2022 - Pays d'O — introuvable sur Vivino · 28.9 s
