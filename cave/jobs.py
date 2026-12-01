@@ -4,13 +4,13 @@ import time
 import threading
 # AUTO-IMPORTS
 from .storage import _JOB_FLUSH_INTERVAL, _invalidate_mem_cache, _job_lock, _read_json_cached, ckpt_create, ckpt_finish, ckpt_load, ckpt_tick, get_rejected_urls, is_hard_to_match, load_leclerc_cache, load_price_history, load_vivino_cache, load_vivino_rejections, save_leclerc_cache, save_vivino_cache, update_price_history
+from .browser import make_driver
+from .config import JOB_LOG_PATH, JOB_STATE_PATH, VIVINO_CACHE_TTL_DAYS, VIVINO_LOW_CONFIDENCE, _VIVINO_SEL_WORKERS
 from .scoring import _merge_vivino, fmt_age, fmt_count
 from .vivino import _vivino_is_blocked, build_query, fetch_vivino, fetch_vivino_via_api
-from .leclerc import _scrape_all_leclerc_pages, _set_store_cookie, check_availability, scrape_leclerc_full
-from .config import JOB_LOG_PATH, JOB_STATE_PATH, VIVINO_CACHE_TTL_DAYS, VIVINO_LOW_CONFIDENCE, _VIVINO_SEL_WORKERS
-from .activity import add_event, make_log, new_run, save_report
 from .regions import extract_region
-from .browser import make_driver
+from .leclerc import check_availability, fetch_catalogue_cards, scrape_leclerc_full
+from .activity import add_event, make_log, new_run, save_report
 # END-AUTO
 
 # Buffer du job state : n'écrit sur disque qu'1×/seconde max (état propre à ce module).
@@ -456,12 +456,9 @@ def repair_zero_prices(slug: str, log=None) -> int:
         return 0
 
     if log: log(f"🔧 {len(zero_price)} vins avec prix=0 détectés, rescraping…")
-    driver = None
     fixed = 0
     try:
-        driver = make_driver()
-        _set_store_cookie(driver)
-        fresh_cards = _scrape_all_leclerc_pages(driver, slug, log)
+        fresh_cards = fetch_catalogue_cards(slug, log)
         fresh_by_ean  = {c["ean"]:  c["price"] for c in fresh_cards if c.get("ean") and c.get("price") and c["price"] > 0}
         fresh_by_name = {c["name"]: c["price"] for c in fresh_cards if c.get("price") and c["price"] > 0}
 
@@ -483,10 +480,6 @@ def repair_zero_prices(slug: str, log=None) -> int:
             if log: log(f"⚠️ Aucun prix récupéré — le site n'a peut-être pas chargé les prix")
     except Exception as e:
         if log: log(f"❌ Erreur : {e}")
-    finally:
-        if driver is not None:
-            try: driver.quit()
-            except Exception: pass
     return fixed
 
 
