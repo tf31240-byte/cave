@@ -1,11 +1,11 @@
 {
- "publie_le": "2026-12-01 22:48:47",
- "raison": "demande manuelle",
- "memoire_mo": 286.0,
+ "publie_le": "2026-12-01 22:51:15",
+ "raison": "Vivino en cours (50/250)",
+ "memoire_mo": 313.6,
  "processus_chromium": 39,
  "streamlit": "1.68.0",
  "fichiers_cache": {
-  "job_state.json": 460,
+  "job_state.json": 458,
   "leclerc_vins-blancs.json": 260127,
   "leclerc_vins-mousseux-et-petillants.json": 20256,
   "leclerc_vins-roses.json": 91120,
