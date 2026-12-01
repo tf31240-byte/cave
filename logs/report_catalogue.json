@@ -1,0 +1,1183 @@
+{
+ "slug": "vins-rouges",
+ "ok": true,
+ "total": 614,
+ "available": 234,
+ "new": [
+  {
+   "name": "Le Carron, Patrick Hudelot, 2025 - Gevrey-Chambertin AOP - Rouge - 75 cl",
+   "price": 31.0
+  },
+  {
+   "name": "Bouchard aine & fils, 2024 - Vin de France - Rouge - 75 cl",
+   "price": 3.93
+  },
+  {
+   "name": "Petit Smith Haut Lafitte, 2022 - Pessac-Léognan AOP - Rouge - 75 cl",
+   "price": 34.0
+  },
+  {
+   "name": "Domaine Brunely, 2023 - Gigondas AOP - Rouge - 75 cl",
+   "price": 17.8
+  },
+  {
+   "name": "Château Ormes de Pez, 2022 - Saint-Estèphe AOP - Rouge - 75 cl",
+   "price": 32.0
+  },
+  {
+   "name": "Domaine brunely, 2022 - Cairanne AOP - Rouge - 75 cl",
+   "price": 9.6
+  },
+  {
+   "name": "Mouton Cadet Sélection, 2022 - Graves AOP - Rouge - 75 cl",
+   "price": 12.39
+  },
+  {
+   "name": "Château Latour Martillac, 2023 - Pessac-Léognan AOP - Rouge - 75 cl",
+   "price": 26.9
+  },
+  {
+   "name": "David givaudan, 2024 - Côtes du Rhône AOP - Rouge - Bag in Box - 75 cl",
+   "price": 14.9
+  }
+ ],
+ "removed": [
+  {
+   "name": "Château Graulet, 2025 - Côtes de Bordeaux AOP - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "Château Millegrand, 2023 - Minervois AOP - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "Apéro'nautes 2024 - Madiran AOP - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "La vicomte, 2025 - Pays d'Oc IGP - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "Next Génération, 2023 - Bordeaux AOP - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "Château Malescot Saint-Exupéry, 2022 - Margaux AOP - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "Gérard bertrand, 2024 - Minervois la Livinière AOP - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "Château Gruaud Larose BIO, 2022 - Saint-Julien AOP - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "Cave de Roquebrun Les Grandes Saint-Martin, 2022 - Saint-Chinian AOP - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "Château des 2 rocs BIO, 2022 - Languedoc Cabrières AOP - Rouge - 75 cl",
+   "price": 0.0
+  }
+ ],
+ "back": [
+  {
+   "name": "Giscours, 2023 - Margaux AOP - Rouge - 75 cl",
+   "price": 26.5
+  }
+ ],
+ "price_changes": [
+  {
+   "name": "Château La Sauvageonne Gérard Bertrand BIO, 2023 - Terrasses du Larzac AOP - Rouge - 75 cl",
+   "old": 10.95,
+   "new": 11.55
+  },
+  {
+   "name": "Château L'Hospitalet BIO, 2023 - La Clape AOP - Rouge - 75 cl",
+   "old": 10.9,
+   "new": 10.95
+  },
+  {
+   "name": "Château Tour La Vérité, 2024 - Bordeaux AOP - Rouge - 75 cl",
+   "old": 3.5,
+   "new": 3.19
+  },
+  {
+   "name": "La Part Des Biches, 2023 - Cahors AOP - Rouge - 75 cl",
+   "old": 6.21,
+   "new": 6.25
+  },
+  {
+   "name": "Romain Duvernay, 2023 - Côtes du Rhône Villages Séguret AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.01
+  },
+  {
+   "name": "Le Grand Méchant Loup, 2022 - Pic-Saint-Loup AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 22.9
+  },
+  {
+   "name": "Château Petit Boyer La Passion, 2023 - Blaye Côtes de Bordeaux AOP - Rouge - 75 cl",
+   "old": 6.3,
+   "new": 5.6
+  },
+  {
+   "name": "Château les Estanilles La Chapelle BIO, 2023 - Faugères AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.95
+  },
+  {
+   "name": "Gérard Bertrand L'Indomptable de Cigalus BIO, 2022 - Pays d'Oc IGP - Rouge - 75 cl",
+   "old": 15.5,
+   "new": 15.8
+  },
+  {
+   "name": "Domaine Tessellae Vieilles Vignes, 2023 - Côtes Catalanes IGP - Rouge - 75 cl",
+   "old": 5.57,
+   "new": 4.95
+  },
+  {
+   "name": "Les Clos de Paulilles  Cuvée Jules Pams, 2023 - Collioure AOP - Rouge - 75 cl",
+   "old": 10.5,
+   "new": 11.95
+  },
+  {
+   "name": "La Bonne Ambiance, Domaine Uma, 2024 - Pic-Saint-Loup AOP - Rouge - 75 cl",
+   "old": 7.9,
+   "new": 11.88
+  },
+  {
+   "name": "Domaine du Bois Noel, 2023 - Savigny-lès-Beaune AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 20.71
+  },
+  {
+   "name": "Arnaud aucoeur, 2024 - Morgon AOP - Rouge - 75 cl",
+   "old": 8.5,
+   "new": 7.9
+  },
+  {
+   "name": "Domaine des Damoiselles BIO, 2024 - Saumur-Champigny AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.8
+  },
+  {
+   "name": "Cantelaudette, 2023 - Graves de vayres AOP - Rouge - 75 cl",
+   "old": 7.1,
+   "new": 6.95
+  },
+  {
+   "name": "Château Moulin de Reysson, 2019 - Haut-Médoc AOP - Rouge - 75 cl",
+   "old": 8.04,
+   "new": 7.9
+  },
+  {
+   "name": "Domaine Desprat Saint Verny Vignoble Volcanique \"Le Pinot Noir\", 2024 - Vin de France - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.99
+  },
+  {
+   "name": "Gérard Bertrand Réserve, 2022 - Corbières AOP - Rouge - 75 cl",
+   "old": 7.3,
+   "new": 8.84
+  },
+  {
+   "name": "Haut-Bergey BIO, 2023 - Pessac-Léognan AOP - Rouge - 75 cl",
+   "old": 21.75,
+   "new": 20.75
+  },
+  {
+   "name": "Château Brunely, 2023 - Vacqueyras AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 8.7
+  },
+  {
+   "name": "Minervois Château Remaury , 2023 - Minervois AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.02
+  },
+  {
+   "name": "Chenaie du Tilh, 2019 - Madiran AOP - Rouge - 75 cl",
+   "old": 7.99,
+   "new": 8.62
+  },
+  {
+   "name": "Romain Duvernay, 2023 - Rasteau AOP - Rouge - 75 cl",
+   "old": 9.5,
+   "new": 9.32
+  },
+  {
+   "name": "Domaine La Différence La Racine Carrée, 2024 - Côtes-du-Roussillon-Villages AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 9.95
+  },
+  {
+   "name": "Château Barreyres, 2023 - Haut-Médoc AOP - Rouge -  75 cl",
+   "old": 11.96,
+   "new": 11.51
+  },
+  {
+   "name": "Arsac, 2023 - Margaux AOP - Rouge - 75 cl",
+   "old": 16.95,
+   "new": 19.95
+  },
+  {
+   "name": "Clos Maginiai BIO, 2024 - Pic-Saint-Loup AOP - Rouge - 75 cl",
+   "old": 9.85,
+   "new": 9.95
+  },
+  {
+   "name": "Puy Castéra, 2023 - Saint-Estèphe AOP - Rouge - 75 cl",
+   "old": 12.98,
+   "new": 9.95
+  },
+  {
+   "name": "La Terrasse de La Garde, 2022 - Pessac-Léognan AOP - Rouge - 75 cl",
+   "old": 15.02,
+   "new": 14.15
+  },
+  {
+   "name": "Little fuck, 2023 - Cahors AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 9.01
+  },
+  {
+   "name": "Cote des Roses, 2023 - Pays d'Oc IGP - Rouge - 75 cl",
+   "old": 7.42,
+   "new": 7.15
+  },
+  {
+   "name": "M. Chapoutier, 2024 - Costières de Nîmes AOP - Rouge - 75 cl",
+   "old": 5.35,
+   "new": 5.8
+  },
+  {
+   "name": "Marquis de Seillan, 2019 - Saint-Mont AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 3.73
+  },
+  {
+   "name": "Connétable Talbot, 2022 - Saint-Julien AOP - Rouge - 75 cl",
+   "old": 38.3,
+   "new": 26.9
+  },
+  {
+   "name": "Baron Philippe De Rothschild, 2022 - Haut-Médoc AOP - Rouge - 75 cl",
+   "old": 16.21,
+   "new": 11.12
+  },
+  {
+   "name": "Georges Duboeuf, 2025 - Beaujolais Nouveau AOP - Rouge - 75 cl",
+   "old": 7.5,
+   "new": 7.45
+  },
+  {
+   "name": "Bousquet, 2022 - Côtes de Bourg AOP - Rouge - 75 cl",
+   "old": 8.25,
+   "new": 8.39
+  },
+  {
+   "name": "Giscours, 2023 - Margaux AOP - Rouge - 75 cl",
+   "old": 26.5,
+   "new": 26.95
+  },
+  {
+   "name": "M. Chapoutier BIO, 2023 - Crozes-Hermitage AOP - Rouge - 75 cl",
+   "old": 15.95,
+   "new": 15.39
+  },
+  {
+   "name": "Château Chantalouette - Pomerol AOP - Rouge - 75 cl",
+   "old": 21.95,
+   "new": 23.9
+  },
+  {
+   "name": "Château La Croix de Puybarbe, 2023 - Côtes de Bourg AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 4.5
+  },
+  {
+   "name": "Château Giscours, 2023 - Margaux AOP - Rouge - 75 cl",
+   "old": 57.95,
+   "new": 55.0
+  },
+  {
+   "name": "Chateau tour prignac, 2023 - Médoc AOP - Rouge - 75 cl",
+   "old": 8.95,
+   "new": 8.69
+  },
+  {
+   "name": "Plaimont Les vieilles vignes, 2023 - Saint-Mont AOP - Rouge - 75 cl",
+   "old": 7.95,
+   "new": 6.9
+  },
+  {
+   "name": "Les Fiefs de Lagrange, 2023 - Saint-Julien AOP - Rouge - 75 cl",
+   "old": 21.95,
+   "new": 20.9
+  },
+  {
+   "name": "Terre Métissée, 2024 - Vin de France - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.22
+  },
+  {
+   "name": "Nous Cinq, 2024 - Vin de France - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.99
+  },
+  {
+   "name": "Château La Voulte-Gasparets, 2023 - Corbières AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 9.35
+  },
+  {
+   "name": "Famille Espérandieu Secret de Vignerons, 2025 - Côtes du Rhône AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 4.75
+  },
+  {
+   "name": "Château de Cruzeau, 2023 - Pessac-Léognan AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 10.95
+  },
+  {
+   "name": "Mouton Cadet, 2024 - Bordeaux AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.04
+  },
+  {
+   "name": "La Vieille Ferme, 2025 - Vin de France - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 4.67
+  },
+  {
+   "name": "Domaine De La Morandiere, 2025 - Chinon AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.6
+  },
+  {
+   "name": "Château Bertin Cuvée Prestige, 2025 - Saint-Georges-Saint-Emilion AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 8.99
+  },
+  {
+   "name": "Jean Claude Mas Les Schistes, 2024 - Pays d'Oc IGP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.4
+  },
+  {
+   "name": "Domaine Barreau, 2025 - Gaillac AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.2
+  },
+  {
+   "name": "Les Tribordais De Loire, 2025 - Chinon AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.25
+  },
+  {
+   "name": "Moulin Du Château La Lagune BIO, 2024 - Haut-Médoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 9.95
+  },
+  {
+   "name": "Domaine Des Champs Fleuris, 2025 - Saumur-Champigny AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 8.91
+  },
+  {
+   "name": "diam. by Terre de Vignerons sans sulfites ajoutés BIO, 2022 - Côtes de Duras AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.56
+  },
+  {
+   "name": "Etre Et Renaitre, 2024 - Corbières-Boutenac AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.85
+  },
+  {
+   "name": "Grand Vin De Reignac, 2024 - Bordeaux Supérieur AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 17.95
+  },
+  {
+   "name": "Perle de schistes, 2025 - Crozes-Hermitage AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 9.95
+  },
+  {
+   "name": "Chateau courac, 2024 - Côtes du Rhône Villages Laudun AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.25
+  },
+  {
+   "name": "Closerie Des Pointeaux, 2025 - Bourgogne Hautes-Côtes de Nuits AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 10.95
+  },
+  {
+   "name": "Château Portal, 2024 - Haut-Médoc AOC - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 3.95
+  },
+  {
+   "name": "Les Hauts de Castelmaure, 2023 - Corbières AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.2
+  },
+  {
+   "name": "L'Angelot de Seguin, 2024 - Pessac-Léognan AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 13.9
+  },
+  {
+   "name": "Vinescence, 2025 - Brouilly AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.2
+  },
+  {
+   "name": "Château des trois tours, 2025 - Bordeaux AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 3.6
+  },
+  {
+   "name": "Patrick Hudelot, 2025 - Côte de Nuits Villages AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 17.06
+  },
+  {
+   "name": "Vignoble Olivier Decelle, 2025 - Saint-Joseph AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 15.9
+  },
+  {
+   "name": "La Bonne Ambiance, 2025 - Pic-Saint-Loup AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.95
+  },
+  {
+   "name": "Chateau champs de lalande, 2025 - Lalande de Pomerol AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 9.5
+  },
+  {
+   "name": "Château La Louvière, 2024 - Pessac-Léognan AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 22.6
+  },
+  {
+   "name": "Le Pioch, Jean Claude Mas, 2025 - Pays d'Oc IGP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 4.4
+  },
+  {
+   "name": "Aurèle Leduc, 2025 - Bourgogne Hautes-Côtes de Beaune AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 9.95
+  },
+  {
+   "name": "Le Prince Château de la Rivière, 2024 - Fronsac AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.5
+  },
+  {
+   "name": "Chateau De Ruth, 2025 - Côtes du Rhône Villages Sainte-Cécile AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.94
+  },
+  {
+   "name": "Vermont Reserve, 2025 - Bordeaux Supérieur AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.5
+  },
+  {
+   "name": "Chemin du nonce, 2025 - Châteauneuf-du-Pape AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 14.95
+  },
+  {
+   "name": "Chateau gloria BIO, 2024 - Saint-Julien AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 26.5
+  },
+  {
+   "name": "Château Vaugelas, 2023 - Corbières AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.66
+  },
+  {
+   "name": "Gérard Bertrand Heresie, 2022 - Corbières AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.5
+  },
+  {
+   "name": "Château Citran, 2023 - Haut-Médoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 16.9
+  },
+  {
+   "name": "Les charmes, 2025 - Morgon AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 8.75
+  },
+  {
+   "name": "Gérard Bertrand Réserve, 2022 - Minervois AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 8.5
+  },
+  {
+   "name": "Château roc de montpezat, 2025 - Côtes de Bordeaux AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 3.9
+  },
+  {
+   "name": "Château De Fieuzal, 2024 - Pessac-Léognan AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 24.95
+  },
+  {
+   "name": "Piccini Chianti, 2022, Italie - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.43
+  },
+  {
+   "name": "L'Enclos de Carbonnieux, 2024 - Pessac-Léognan AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 16.95
+  },
+  {
+   "name": "Gérard Bertrand Réserve, 2024 - Fitou AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 8.9
+  },
+  {
+   "name": "Dourthe La Grande Cuvée, 2023 - Bordeaux AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.84
+  },
+  {
+   "name": "Ch poujeaux, 2024 - Moulis ou Moulis-en-Médoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 19.95
+  },
+  {
+   "name": "Domaine Le Peage, 2025 - Gigondas AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 13.45
+  },
+  {
+   "name": "Arnaud aucoeur, 2025 - Juliénas AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.9
+  },
+  {
+   "name": "Château Bellevue la Forêt Caprice, 2024 - Fronton AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.38
+  },
+  {
+   "name": "La Croix de Cantereau, 2024 - Pomerol AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 16.8
+  },
+  {
+   "name": "André Brunel Cuvée Orion, 2025 - Côtes du Rhône Villages AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 4.95
+  },
+  {
+   "name": "Gérard Bertrand Réserve, 2024 - Pic-Saint-Loup AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 10.9
+  },
+  {
+   "name": "Maison petitclot, 2025 - Bourgogne Pinot Noir AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 8.5
+  },
+  {
+   "name": "Monsieur de Cyrano, 2025 - Bergerac AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 4.95
+  },
+  {
+   "name": "ChÃ¢teau Cambon La PelouseÂ , 2023 - Haut-MÃ©doc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 16.6
+  },
+  {
+   "name": "Brunel De La Gardine, 2024 - Lirac AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.8
+  },
+  {
+   "name": "Domaine des raynières, 2025 - Saumur-Champigny AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.95
+  },
+  {
+   "name": "Mr Pinot, 2025 - Vin de France - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 4.2
+  },
+  {
+   "name": "Domaine caslot pontonnier BIO, 2025 - Bourgueil AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.95
+  },
+  {
+   "name": "VIGNOBLE OLIVIER DECELLE, 2024 - Saint-Joseph AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 15.95
+  },
+  {
+   "name": "Château De Pressac, 2024 - Saint-Emilion Grand Cru Classé AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 27.52
+  },
+  {
+   "name": "La vieille eglise reserve, 2023 - Côtes du Marmandais AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 4.48
+  },
+  {
+   "name": "Château Maucaillou, 2024 - Moulis ou Moulis-en-Médoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 18.8
+  },
+  {
+   "name": "Moillard, 2026 - Beaujolais Nouveau AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.3
+  },
+  {
+   "name": "Château d’Arsac, 2024 - Margaux AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 16.9
+  },
+  {
+   "name": "Château Mandagot, 2025 - Terrasses du Larzac AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.14
+  },
+  {
+   "name": "Aetos Reserva Privada Carmenere, 2024, CHILI - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.85
+  },
+  {
+   "name": "Marc Rougeot Dupin, 2023 - Aloxe Corton AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 28.8
+  },
+  {
+   "name": "Château La Lagune BIO, 2024 - Haut-Médoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 28.95
+  },
+  {
+   "name": "Château reignac de tizac, 2025 - Bordeaux Supérieur AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 4.5
+  },
+  {
+   "name": "Heritages, 2025 - Côtes du Rhône AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.49
+  },
+  {
+   "name": "Chateau Lacroix martillac , 2024 AOP, FRANCE - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 15.95
+  },
+  {
+   "name": "Magnum Mouton Cadet, 2024 - Bordeaux AOP - Rouge - 1.5 L",
+   "old": 0.0,
+   "new": 19.9
+  },
+  {
+   "name": "Magnum Castelmaure, 2024 - Corbières AOP - Rouge - 150 cl",
+   "old": 0.0,
+   "new": 12.5
+  },
+  {
+   "name": "Chateau haut baraillot, 2023 - Entre-Deux-Mers AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 8.45
+  },
+  {
+   "name": "Patrick Hudelot, 2025 - Nuits Saint Georges AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 28.65
+  },
+  {
+   "name": "Les Amants de Septembre, 2025 - Vin de France - Rouge - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 4.75
+  },
+  {
+   "name": "Gérard Bertrand, 2024 - Terrasses du Larzac AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 9.89
+  },
+  {
+   "name": "Vinescence, 2025 - Chiroubles AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.25
+  },
+  {
+   "name": "Château Camplazens Bacchus, 2022 - La Clape AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 11.81
+  },
+  {
+   "name": "Château marion d'audren, 2025 - Lussac-Saint-Emilion AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.95
+  },
+  {
+   "name": "Château Haut Marbuzet, 2024 - Saint-Estèphe AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 29.9
+  },
+  {
+   "name": "Alp'vin, 2025 - Savoie AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.95
+  },
+  {
+   "name": "Clare, 2025 - Graves AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.8
+  },
+  {
+   "name": "Château lansade, 2025 - Bordeaux Supérieur AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.95
+  },
+  {
+   "name": "Guillaume manin vigneron, 2025 - Fleurie AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.2
+  },
+  {
+   "name": "Château franc gueyrot, 2025 - Saint-Emilion AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.2
+  },
+  {
+   "name": "Château de Crouseilles Carte d'Or, 2019 - Madiran AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 3.2
+  },
+  {
+   "name": "La croix mazarin, 2023 - Moulis ou Moulis-en-Médoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.75
+  },
+  {
+   "name": "Gérard Bertrand, 2022 - Côtes-du-Roussillon-Villages AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 19.9
+  },
+  {
+   "name": "Chevalier chastellon, 2024 - Côte-Rotie AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 38.95
+  },
+  {
+   "name": "Clos Marsalette, 2022 - Pessac-Léognan AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 19.95
+  },
+  {
+   "name": "L'Orangerie du Tertre, 2023 - Margaux AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 19.95
+  },
+  {
+   "name": "Bleu de Mer Rouge, Bernard Magrez, 2024 - Pays d'Oc IGP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.5
+  },
+  {
+   "name": "Les Vignes Du Vent, Esprit , 2023 - Côtes-du-Roussillon AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.95
+  },
+  {
+   "name": "Sébastien Condemine Vigneron, 2025 - Côte de Brouilly AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.8
+  },
+  {
+   "name": "Château chanteclerc , 2025 - Montagne-Saint-Emilion AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.95
+  },
+  {
+   "name": "Domaine René Monier, 2023 - Beaune 1er Cru AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 36.95
+  },
+  {
+   "name": "D'artigana, 2025 - Côtes du Rhône AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 3.5
+  },
+  {
+   "name": "Les Hauts de Larrivet Haut Brion, 2023 - Pessac-Léognan AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 21.5
+  },
+  {
+   "name": "Mouton Cadet Séléction, 2022 - Côtes de Bordeaux AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 12.39
+  },
+  {
+   "name": "Les Fiefs d'Aupenac, 2023 - Saint-Chinian-Roquebrun AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 9.2
+  },
+  {
+   "name": "Château La Gaffeliere, 2024 - Saint-Emilion Grand Cru AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 49.9
+  },
+  {
+   "name": "Château Malescot Saint Exupéry, 2023 - Margaux AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 45.0
+  },
+  {
+   "name": "Clos La Gaffeliere, 2024 - Saint-Emilion Grand Cru AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 19.69
+  },
+  {
+   "name": "Domaine De Rabusas, 2025 - Côtes du Rhône Villages Chusclan AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.5
+  },
+  {
+   "name": "Domaine Bousquet BIO, 2024, Argentine - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 11.85
+  },
+  {
+   "name": "Bonpas, 2024 - Côtes du Rhône AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 3.47
+  },
+  {
+   "name": "Carbonnieux, 2024 - Pessac-Léognan AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 28.95
+  },
+  {
+   "name": "Bleu de Mer - Bernard Magrez - Pays d'Oc IGP - Rouge - Bag in Box - 3 L",
+   "old": 0.0,
+   "new": 15.95
+  },
+  {
+   "name": "Albert Vanel, 2024 - Côte-Rotie AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 43.95
+  },
+  {
+   "name": "Château Pape Clément , 2018 - Pessac-Léognan A.O.C. - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 88.0
+  },
+  {
+   "name": "Lagrange, 2024 - Saint-Julien AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 19.9
+  },
+  {
+   "name": "Chateau Balac BIO, 2023 - Haut-Médoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 8.95
+  },
+  {
+   "name": "Château Lalande, 2024 - Saint-Julien AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 17.95
+  },
+  {
+   "name": "Terroir Daronton Les Grès, 2025 - Beaumes-de-Venise AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.95
+  },
+  {
+   "name": "Château Bel Air, 2024 - Pomerol AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 24.9
+  },
+  {
+   "name": "La Croix Bouquie, 2025 - Touraine AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 4.95
+  },
+  {
+   "name": "De bourran, 2023 - Pauillac AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 12.25
+  },
+  {
+   "name": "Chasse spleen, 2024 - Moulis ou Moulis-en-Médoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 24.5
+  },
+  {
+   "name": "Château La Tour De Mons, 2024 - Margaux AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 17.95
+  },
+  {
+   "name": "Romain Duvernay, 2023 - Vacqueyras AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 13.0
+  },
+  {
+   "name": "El chivo, 2025, CHILI - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 4.48
+  },
+  {
+   "name": "Soutenons Nos Vignerons - Buzet AOP - Rouge - Bag in Box - 3 L",
+   "old": 0.0,
+   "new": 11.95
+  },
+  {
+   "name": "Château La Dominique, 2022 - Saint-Emilion Grand Cru AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 52.5
+  },
+  {
+   "name": "Château Lorgeril Terroir D'Altitude, 2022 - Cabardès AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 9.47
+  },
+  {
+   "name": "Capitoul, 2024 - La Clape AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.95
+  },
+  {
+   "name": "Chateau les grands chenes, 2023 - Médoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 13.9
+  },
+  {
+   "name": "Le Grand Prebois, 2024 - Châteauneuf-du-Pape AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 23.9
+  },
+  {
+   "name": "Puech Haut Première, 2022 - Languedoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 11.4
+  },
+  {
+   "name": "Closerie Des Pointeaux, 2025 - Santenay 1er Cru AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 27.75
+  },
+  {
+   "name": "Famille ournac, 2024 - Minervois la Livinière IGP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 8.5
+  },
+  {
+   "name": "Madame de Beaucaillou, 2023 - Haut-Médoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 18.05
+  },
+  {
+   "name": "Marc Romain, 2025 - Côtes du Rhône Villages Visan AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.4
+  },
+  {
+   "name": "La Petite Cour BIO, 2025 - Côtes du Rhône Villages Plan de Dieu AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.5
+  },
+  {
+   "name": "Terroirs de Tilhet, 2019 - Madiran AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.49
+  },
+  {
+   "name": "Les Hauts de Larrivet Haut Brion, 2024 - Pessac-Léognan AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 17.5
+  },
+  {
+   "name": "Domaine D'Aigues, 2025 - Luberon AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 3.95
+  },
+  {
+   "name": "Château La Gaffelière, 2023 - Saint-Emilion Grand Cru AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 64.0
+  },
+  {
+   "name": "Devois Des Agneaux d'Aumelas BIO, 2023 - Languedoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.73
+  },
+  {
+   "name": "Famille Marc Romain, 2025 - Saint-Joseph AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 12.9
+  },
+  {
+   "name": "Domaine Brunely 2022 - Châteauneuf-du-Pape AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 25.21
+  },
+  {
+   "name": "Black Wolf - Devois de Cécélès, 2022 - Languedoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 9.95
+  },
+  {
+   "name": "Laroze, 2024 - Saint-Emilion Grand Cru AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 19.9
+  },
+  {
+   "name": "Château La Voulte Gasparets, - Corbières AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.95
+  },
+  {
+   "name": "Château Les Grands Chênes, 2022 - Médoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 13.95
+  },
+  {
+   "name": "Château La Dominique, 2023 - Saint-Emilion Grand Cru AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 55.0
+  },
+  {
+   "name": "Château de La Soujeole Cuvée des Chênes BIO, 2020 - Malepère AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 10.95
+  },
+  {
+   "name": "Tutiac, 2023 - Côtes de Bourg AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 3.53
+  },
+  {
+   "name": "Famille Raymond - Nos Racines BIO, 2023 - Blaye Côtes de Bordeaux AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.61
+  },
+  {
+   "name": "Chemin St-Jacques, 2022 - Fronton AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.17
+  },
+  {
+   "name": "Château Grand Puy Lacoste, 2022 - Pauillac AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 96.52
+  },
+  {
+   "name": "Branaire ducru, 2020 - Saint-Julien AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 30.5
+  },
+  {
+   "name": "Château Grand-Puy Ducasse, 2022 - Pauillac AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 45.0
+  },
+  {
+   "name": "Domaine brunely, 2023 - Vacqueyras AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 13.5
+  },
+  {
+   "name": "Etienne foillard vigneron, 2025 - Régnié AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.9
+  },
+  {
+   "name": "Château La Pointe, 2022 - Pomerol AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 44.0
+  },
+  {
+   "name": "Château Dassault, 2022 - Saint-Emilion Grand Cru AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 54.24
+  },
+  {
+   "name": "Domaine vincent paris, 2023 - Cornas AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 27.9
+  },
+  {
+   "name": "Domaine Brunely, 2023 - Côtes du Rhône AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 8.5
+  },
+  {
+   "name": "Puech haut, 2022 - Pic-Saint-Loup IGP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 15.55
+  },
+  {
+   "name": "Domaine gille, 2023 - Nuits Saint Georges AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 42.9
+  },
+  {
+   "name": "Quinta Da Plansel, 2024 Vin de l'union Européenne, Portugal - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.5
+  },
+  {
+   "name": "Château Lynch Moussas, 2022 - Pauillac AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 45.0
+  },
+  {
+   "name": "Confidences de Prieuré Lichine, 2016 - Margaux AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 29.95
+  },
+  {
+   "name": "Holden, 2022 - Haut-Médoc AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 8.79
+  },
+  {
+   "name": "Courant libre, 2025 - Bordeaux AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.6
+  },
+  {
+   "name": "Promenons nous dans les bois, 2024 - Pays d'Herault AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 9.8
+  }
+ ],
+ "fetched": 234,
+ "secs": 21.9,
+ "saved_at": 1796164952.7494085,
+ "run": "catalogue-20261201-224210"
+}
