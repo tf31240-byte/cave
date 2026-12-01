@@ -9,8 +9,9 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 # AUTO-IMPORTS
-from .config import VIVINO_API_HEADERS, VIVINO_API_TIMEOUT, VIVINO_CANDIDATES_MAX, VIVINO_GOOD_ENOUGH, VIVINO_MAX_SEARCHES, VIVINO_SIMILARITY_MIN, VIVINO_TYPE_IDS
+from .config import CACHE_DIR, VIVINO_API_HEADERS, VIVINO_API_TIMEOUT, VIVINO_CANDIDATES_MAX, VIVINO_GOOD_ENOUGH, VIVINO_MAX_SEARCHES, VIVINO_SIMILARITY_MIN, VIVINO_TYPE_IDS
 from .storage import load_vivino_rejections
+from .activity import add_event
 from .regions import _norm_ascii, extract_region
 # END-AUTO
 
@@ -906,6 +907,50 @@ def _fetch_wine_page(driver, url: str) -> dict:
         return {}
 
 
+
+_SEARCH_DIAG_MAX = 6          # nombre de diagnostics de recherche vide par lancement (évite d'inonder le journal)
+_search_diag_count = [0]
+_search_diag_lock = threading.Lock()
+_BLOCK_HINTS = ("captcha", "just a moment", "access denied", "unusual traffic", "are you a human", "verify you are",
+                "cloudflare", "robot", "forbidden", "too many requests", "pardon our interruption", "attention required")
+
+
+def _diagnose_empty_search(driver, query: str, html: str) -> None:
+    """Recherche Vivino sans aucun candidat : consigne ce que la page contient réellement
+    (blocage anti-robot ? page vide ? sélecteurs obsolètes ?) pour les premiers cas seulement."""
+    with _search_diag_lock:
+        if _search_diag_count[0] >= _SEARCH_DIAG_MAX:
+            return
+        _search_diag_count[0] += 1
+        n = _search_diag_count[0]
+    try:
+        title = (driver.title or "").strip()[:80]
+    except Exception:
+        title = "?"
+    try:
+        url = driver.current_url[:120]
+    except Exception:
+        url = "?"
+    low = (html or "").lower()
+    visible = re.sub(r"<(script|style)\b.*?</\1>|<[^>]+>", " ", html or "", flags=re.S | re.I).lower()
+    hints = sorted({h for h in _BLOCK_HINTS if h in (title.lower() + " " + visible[:2500])})
+    parts = [f"« {query[:50]} »", f"titre « {title} »", f"URL {url}", f"{len(html or '') // 1000} ko",
+             f"{low.count('/w/')} liens /w/", f"{low.count('winecard') + low.count('wine-card')} blocs vin"]
+    if hints:
+        parts.append("🚫 blocage probable : " + ", ".join(hints))
+    try:
+        errs = [e.get("message", "")[:120] for e in driver.get_log("browser") if e.get("level") == "SEVERE"][-2:]
+        if errs:
+            parts.append("console : " + " | ".join(errs))
+    except Exception:
+        pass
+    add_event("vivino", f"🧪 Diagnostic recherche vide n°{n} : " + " · ".join(parts), "warn")
+    try:
+        (CACHE_DIR / f"debug_vivino_search_{n}.html").write_text((html or "")[:250_000], "utf-8")
+    except Exception:
+        pass
+
+
 def fetch_vivino(driver, wine_name: str, vintage, slug: str = "vins-rouges", region: str = "",
                  known_url: str = "") -> dict:
     """
@@ -965,7 +1010,10 @@ def fetch_vivino(driver, wine_name: str, vintage, slug: str = "vins-rouges", reg
                 _sel_waited = True
             except Exception: pass
             time.sleep(0.15 if _sel_waited else 1.2)
-            cands = vivino_candidates_from_search(driver.page_source)
+            _src = driver.page_source
+            cands = vivino_candidates_from_search(_src)
+            if not cands:
+                _diagnose_empty_search(driver, q, _src)
             return choose_best_vivino_candidate(query, vintage, cands, region=region,
                                                 grapes_hint=_gh, slug=slug)
         except Exception:

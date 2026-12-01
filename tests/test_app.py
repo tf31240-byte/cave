@@ -900,3 +900,28 @@ def test_settings_screen_explains_how_to_enable_remote_logs(app_test):
     _assert_ok(at)
     assert any("Journaux à distance" in m.value for m in at.markdown)
     assert any("github_token" in i.value for i in at.info)
+
+
+def test_empty_vivino_search_is_diagnosed(ns, monkeypatch):
+    """Quand Vivino ne renvoie aucun candidat, le journal dit ce que la page contenait (blocage ? page vide ?)."""
+    import cave.vivino as vv
+    import selenium.webdriver.support.ui as ui
+
+    class _W:
+        def __init__(self, *a, **k): pass
+        def until(self, *a, **k): raise TimeoutError()
+    monkeypatch.setattr(ui, "WebDriverWait", _W)
+    monkeypatch.setattr(vv.time, "sleep", lambda *_: None)
+    monkeypatch.setattr(vv, "_search_diag_count", [0])
+
+    class _D:
+        title, current_url = "Just a moment...", "https://www.vivino.com/search/wines?q=x"
+        page_source = "<html><body>Just a moment... verify you are human</body></html>"
+        def get(self, u): pass
+        def get_log(self, kind): return [{"level": "SEVERE", "message": "boom"}]
+    ns["new_run"]("vivino", label="diag")
+    vv.fetch_vivino(_D(), "Château Test, 2022 - Bordeaux - Rouge - 75 cl", 2022)
+    msgs = [e["msg"] for e in ns["read_events"](kinds=["vivino"], run=ns["current_run"]())]
+    diag = [m for m in msgs if "Diagnostic recherche vide" in m]
+    assert diag and "blocage probable" in diag[0] and "Just a moment" in diag[0] and "boom" in diag[0]
+    assert (ns["CACHE_DIR"] / "debug_vivino_search_1.html").exists()
