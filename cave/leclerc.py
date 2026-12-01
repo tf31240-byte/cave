@@ -4,8 +4,8 @@ import time
 from bs4 import BeautifulSoup
 # AUTO-IMPORTS
 from .vivino import _CARD_VINTAGE_RE, _EAN_OFFER_RE, _EAN_URL_RE, _PAGE_NUM_RE, _PRICE_CSS1_RE, _PRICE_CSS2_RE, _PRICE_FALLBACK_RE, extract_grapes_from_name, extract_volume_cl
-from .storage import update_price_history
 from .config import CACHE_DIR, MAX_PAGES, STORE_CODE
+from .storage import update_price_history
 from .browser import make_driver
 # END-AUTO
 

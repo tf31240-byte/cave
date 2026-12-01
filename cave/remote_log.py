@@ -120,7 +120,7 @@ def collect_files(reason: str = "") -> dict:
         "memoire_mo": _rss_mb(), "processus_chromium": _chromium_processes(),
         "streamlit": st_version, "fichiers_cache": sizes}, ensure_ascii=False, indent=1)
     try:
-        for f in sorted(CACHE_DIR.glob("debug_leclerc*.html"))[:6]:
+        for f in (sorted(CACHE_DIR.glob("debug_leclerc*.html")) + sorted(CACHE_DIR.glob("debug_vivino*.html")))[:10]:
             txt = f.read_text("utf-8", "ignore")
             files[f"logs/debug/{f.name}"] = txt[:_MAX_DEBUG_CHARS] + (
                 "\n<!-- tronqué -->" if len(txt) > _MAX_DEBUG_CHARS else "")

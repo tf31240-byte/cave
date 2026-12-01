@@ -4,13 +4,13 @@ import time
 import threading
 # AUTO-IMPORTS
 from .storage import _JOB_FLUSH_INTERVAL, _invalidate_mem_cache, _job_lock, _read_json_cached, ckpt_create, ckpt_finish, ckpt_load, ckpt_tick, get_rejected_urls, is_hard_to_match, load_leclerc_cache, load_price_history, load_vivino_cache, load_vivino_rejections, save_leclerc_cache, save_vivino_cache, update_price_history
-from .scoring import _merge_vivino, fmt_age, fmt_count
-from .config import JOB_LOG_PATH, JOB_STATE_PATH, VIVINO_CACHE_TTL_DAYS, VIVINO_LOW_CONFIDENCE, _VIVINO_SEL_WORKERS
-from .leclerc import check_availability, fetch_catalogue_cards, scrape_leclerc_full
-from .browser import make_driver
-from .vivino import _vivino_is_blocked, build_query, fetch_vivino, fetch_vivino_via_api
 from .activity import add_event, make_log, new_run, save_report
+from .scoring import _merge_vivino, fmt_age, fmt_count
+from .leclerc import check_availability, fetch_catalogue_cards, scrape_leclerc_full
+from .vivino import _vivino_is_blocked, build_query, fetch_vivino, fetch_vivino_via_api
 from .remote_log import publish_logs_async
+from .config import JOB_LOG_PATH, JOB_STATE_PATH, VIVINO_CACHE_TTL_DAYS, VIVINO_LOW_CONFIDENCE, _VIVINO_SEL_WORKERS
+from .browser import make_driver
 from .regions import extract_region
 # END-AUTO
 
@@ -399,7 +399,7 @@ def _scrape_vivino_list(slug, wines, todo, vc, log):
                      "count": vd.get("ratings_count"), "conf": round(conf, 2) if conf else None,
                      "vintage_match": vd.get("vintage_match"), "vivino_year": vd.get("vivino_year"),
                      "url": vd.get("vivino_url", ""), "secs": secs, "error": err})
-        if done_count % 25 == 0:
+        if done_count % 25 == 0 or done_count == 5:
             publish_logs_async(f"Vivino en cours ({done_count}/{len(wines)})")   # trace même si l'app est coupée
         el = time.time() - _t0
         eta = int(el / len(_processed) * (_total - len(_processed))) if _processed else None
