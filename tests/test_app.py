@@ -578,9 +578,12 @@ def test_vivino_scrape_logs_each_wine_and_writes_report(ns, monkeypatch):
 
 
 def test_vivino_scrape_reports_browser_that_cannot_start(ns, monkeypatch):
-    lines, rep = _scrape(ns, monkeypatch, lambda *a, **k: {}, driver_ok=False)
+    def fetch(drv, *a, **k):
+        drv.get("https://x")                     # premier usage du navigateur → démarrage (paresseux)
+        return {}
+    lines, rep = _scrape(ns, monkeypatch, fetch, driver_ok=False)
     text = "\n".join(lines)
-    assert "impossible à démarrer" in text and "chromium introuvable" in text
+    assert "chromium introuvable" in text
     assert rep["stats"]["errors"] == 4          # rien n'est passé sous silence
 
 
@@ -925,3 +928,48 @@ def test_empty_vivino_search_is_diagnosed(ns, monkeypatch):
     diag = [m for m in msgs if "Diagnostic recherche vide" in m]
     assert diag and "blocage probable" in diag[0] and "Just a moment" in diag[0] and "boom" in diag[0]
     assert (ns["CACHE_DIR"] / "debug_vivino_search_1.html").exists()
+
+
+_SSR = (
+    '<div data-ssr-enabled="true" class="explorerPage">{"vintage":{"name":"Mouton Cadet Héritage 2022",'
+    '"statistics":{"status":"Normal","ratings_count":100,"ratings_average":3.9,"labels_count":801}}}'
+    '<a href="/FR/fr/mouton-cadet-heritage-bordeaux/w/1234?year=2022">Mouton Cadet Héritage 2022</a>'
+    '<a href="/FR/fr/mouton-cadet-reserve/w/55?year=2020">Mouton Cadet Réserve Médoc 2020</a></div>'
+).replace('"', "&quot;").replace('data-ssr-enabled=&quot;true&quot; class=&quot;explorerPage&quot;',
+                                 'data-ssr-enabled="true" class="explorerPage"') \
+ .replace('href=&quot;', 'href="').replace('?year=2022&quot;', '?year=2022"').replace('?year=2020&quot;', '?year=2020"')
+
+
+def test_candidates_read_server_rendered_json_entities(ns):
+    c = ns["vivino_candidates_from_search"](_SSR)
+    assert c[0]["rating"] == 3.9 and c[0]["ratings_count"] == 100 and c[0]["year"] == 2022
+    assert c[1]["rating"] is None            # millésime absent du JSON → lu plus tard sur la fiche
+
+
+def test_http_search_returns_candidates_then_falls_back_when_blocked(ns, monkeypatch):
+    import cave.vivino as viv
+
+    class _R:
+        def __init__(self, status, text): self.status_code, self.content = status, text.encode()
+    monkeypatch.setattr(viv, "_http_state", {"n": 0, "fail_streak": 0, "disabled": False})
+    monkeypatch.setattr(viv.time, "sleep", lambda s: None)
+    monkeypatch.setattr(viv.requests, "get", lambda *a, **k: _R(200, _SSR))
+    assert len(viv.vivino_http_search("mouton cadet")) == 2
+    monkeypatch.setattr(viv.requests, "get", lambda *a, **k: _R(202, "challenge"))
+    assert viv.vivino_http_search("x") is None
+    for _ in range(5):
+        viv.vivino_http_search("x")
+    assert viv._http_state["disabled"] is True          # renonce, laisse Chromium prendre le relais
+
+
+def test_lazy_driver_starts_only_when_used(ns):
+    from cave.browser import LazyDriver
+    made = []
+    class _D:
+        def quit(self): made.append("quit")
+        def get(self, u): made.append(u)
+    d = LazyDriver(lambda: (made.append("start"), _D())[1])
+    d.quit()
+    assert made == []
+    d.get("u"); d.quit()
+    assert made == ["start", "u", "quit"]

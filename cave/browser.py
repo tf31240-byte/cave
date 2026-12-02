@@ -46,3 +46,23 @@ def make_driver(fast: bool = False):
         if os.path.exists(d): return webdriver.Chrome(service=Service(d), options=opts)
     return webdriver.Chrome(options=opts)
 
+
+
+class LazyDriver:
+    """Navigateur créé seulement au premier usage : si la lecture HTTP de Vivino suffit,
+    Chromium n'est jamais lancé (gain de mémoire et de temps)."""
+    def __init__(self, factory):
+        self._factory = factory
+        self._d = None
+
+    def __getattr__(self, name):
+        if name.startswith("_"):
+            raise AttributeError(name)
+        if self._d is None:
+            self._d = self._factory()
+        return getattr(self._d, name)
+
+    def quit(self):
+        d, self._d = self._d, None
+        if d is not None:
+            d.quit()

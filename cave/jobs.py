@@ -3,15 +3,15 @@ import json
 import time
 import threading
 # AUTO-IMPORTS
-from .storage import _JOB_FLUSH_INTERVAL, _invalidate_mem_cache, _job_lock, _read_json_cached, ckpt_create, ckpt_finish, ckpt_load, ckpt_tick, get_rejected_urls, is_hard_to_match, load_leclerc_cache, load_price_history, load_vivino_cache, load_vivino_rejections, save_leclerc_cache, save_vivino_cache, update_price_history
-from .activity import add_event, make_log, new_run, save_report
-from .scoring import _merge_vivino, fmt_age, fmt_count
 from .remote_log import publish_logs_async
-from .leclerc import check_availability, fetch_catalogue_cards, scrape_leclerc_full
-from .config import JOB_LOG_PATH, JOB_STATE_PATH, VIVINO_CACHE_TTL_DAYS, VIVINO_LOW_CONFIDENCE, _VIVINO_SEL_WORKERS, _VIVINO_DRIVER_RECYCLE
 from .vivino import _vivino_is_blocked, build_query, fetch_vivino, fetch_vivino_via_api
+from .leclerc import check_availability, fetch_catalogue_cards, scrape_leclerc_full
+from .storage import _JOB_FLUSH_INTERVAL, _invalidate_mem_cache, _job_lock, _read_json_cached, ckpt_create, ckpt_finish, ckpt_load, ckpt_tick, get_rejected_urls, is_hard_to_match, load_leclerc_cache, load_price_history, load_vivino_cache, load_vivino_rejections, save_leclerc_cache, save_vivino_cache, update_price_history
 from .regions import extract_region
-from .browser import make_driver
+from .config import JOB_LOG_PATH, JOB_STATE_PATH, VIVINO_CACHE_TTL_DAYS, VIVINO_LOW_CONFIDENCE, _VIVINO_DRIVER_RECYCLE, _VIVINO_SEL_WORKERS
+from .activity import add_event, make_log, new_run, save_report
+from .browser import LazyDriver, make_driver
+from .scoring import _merge_vivino, fmt_age, fmt_count
 # END-AUTO
 
 # Buffer du job state : n'écrit sur disque qu'1×/seconde max (état propre à ce module).
@@ -294,17 +294,11 @@ def _scrape_vivino_list(slug, wines, todo, vc, log):
         """Un worker scrape son lot avec son propre navigateur. Toute erreur est remontée au journal."""
         _drv = None
         try:
-            try:
-                _drv = make_driver(fast=True)
-            except Exception as e:
-                _ev(f"❌ Navigateur n°{worker_id + 1} impossible à démarrer : {type(e).__name__}: {str(e)[:160]}"
-                    " — vérifiez que Chromium et chromedriver sont installés (packages.txt).")
-                raise
+            _drv = LazyDriver(lambda: make_driver(fast=True))   # Chromium seulement si la lecture HTTP échoue
             for _i, (key, wine, region) in enumerate(chunk):
                 if _i and _i % _VIVINO_DRIVER_RECYCLE == 0:      # libère la mémoire Chromium
                     try: _drv.quit()
                     except Exception: pass
-                    _drv = make_driver(fast=True)
                 t_w = time.time()
                 err = ""
                 try:
