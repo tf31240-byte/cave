@@ -1,7 +1,7 @@
 {
- "publie_le": "2026-12-02 21:15:41",
- "raison": "demande manuelle",
- "memoire_mo": 245.3,
+ "publie_le": "2026-12-02 21:17:12",
+ "raison": "Vivino en cours (25/229)",
+ "memoire_mo": 245.9,
  "processus_chromium": 20,
  "streamlit": "1.68.0",
  "fichiers_cache": {
@@ -11,7 +11,7 @@
   "leclerc_vins-roses.json": 91120,
   "leclerc_vins-rouges.json": 309824,
   "price_history.json": 498842,
-  "vivino_ckpt_vins-rouges.json": 394,
+  "vivino_ckpt_vins-rouges.json": 530,
   "vivino_rejections.json": 3184,
   "vivino_vins-blancs.json": 173794,
   "vivino_vins-mousseux-et-petillants.json": 8148,
