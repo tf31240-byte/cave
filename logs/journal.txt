@@ -57,3 +57,28 @@ warn  vivino    [02/12 19:47:08] ⚠️ [47/229] Laboure roi, 2023 - Nuits Saint
 warn  vivino    [02/12 19:47:09] 🔍 [48/229] Réserve - Domaine D'Aydie, 2021 - Madiran AO — introuvable sur Vivino · 112.2 s
 warn  vivino    [02/12 19:47:11] 🔍 [49/229] The brothers , 2024 - Bordeaux AOP - Rouge - — introuvable sur Vivino · 114.8 s
 warn  vivino    [02/12 19:47:19] 🔍 [50/229] Moillard  Vieilles Vignes, 2023 - Nuits Sain — introuvable sur Vivino · 9.3 s
+warn  vivino    [02/12 19:47:30] 🔍 [51/229] TERRASSES DES ALBERES, 2023 - Côtes du Rouss — introuvable sur Vivino · 22.2 s
+warn  vivino    [02/12 19:47:32] 🔍 [52/229] Héritiers Saint Abel, 2023 - Bourgogne Pinot — introuvable sur Vivino · 20.1 s
+warn  vivino    [02/12 19:47:34] 🔍 [53/229] Vincent Daux, 2023 - Rully AOP - Rouge - 75  — introuvable sur Vivino · 14.7 s
+warn  vivino    [02/12 19:48:02] 🔍 [54/229] Dumnacus Origines, 2024 - Chinon AOP - Rouge — introuvable sur Vivino · 30.6 s
+warn  vivino    [02/12 19:48:05] 🔍 [55/229] Cave du Perreon, 2025 - Beaujolais villages  — introuvable sur Vivino · 34.4 s
+warn  vivino    [02/12 19:48:09] 🔍 [56/229] Château La Tour Montrabech BIO, 2022 - Corbi — introuvable sur Vivino · 6.6 s
+warn  vivino    [02/12 19:48:13] 🔍 [57/229] Domaine du Chapitre, 2025 - Beaujolais villa — introuvable sur Vivino · 8.1 s
+warn  vivino    [02/12 19:48:16] 🔍 [58/229] Ams Tram Gram BIO, 2023 - Pic-Saint-Loup AOP — introuvable sur Vivino · 6.8 s
+warn  vivino    [02/12 19:48:35] 🔍 [59/229] Domaine François Lurton 1+1+1 BIO 2024 - Vin — introuvable sur Vivino · 61.8 s
+warn  vivino    [02/12 19:48:39] 🔍 [60/229] Antonin Rodet, 2022 - Mercurey AOP - Rouge - — introuvable sur Vivino · 24.0 s
+warn  vivino    [02/12 19:48:51] ⚠️ [61/229] Laboure roi, 2022 - Chorey-les-Beaunes AOP - — non trouvé cette fois, ancienne note conservée · 11.8 s
+warn  vivino    [02/12 19:48:56] 🔍 [62/229] Hermanos Lurton "El Buende" BIO, 2021 - Toro — introuvable sur Vivino · 43.4 s
+warn  vivino    [02/12 19:49:05] 🔍 [63/229] Soutenons Nos Vignerons - Corbières AOP - Ro — introuvable sur Vivino · 29.7 s
+warn  vivino    [02/12 19:49:10] 🔍 [64/229] Louis Guillaume, 2023 - Maranges AOP - Rouge — introuvable sur Vivino · 19.0 s
+warn  vivino    [02/12 19:49:15] 🔍 [65/229] Domaine UBY, 2024 - Côtes de Gascogne IGP -  — introuvable sur Vivino · 19.0 s
+warn  vivino    [02/12 19:49:24] 🔍 [66/229] Héritages BIO, 2023 - Rasteau AOP - Rouge -  — introuvable sur Vivino · 19.0 s
+warn  vivino    [02/12 19:49:39] 🔍 [67/229] Soutenons Nos Vignerons - Bordeaux AOP - Rou — introuvable sur Vivino · 28.5 s
+warn  vivino    [02/12 19:49:44] 🔍 [68/229] A Boar Syrah, 2024 - Côtes de Gascogne IGP - — introuvable sur Vivino · 28.6 s
+warn  vivino    [02/12 19:49:52] 🔍 [69/229] Domaine Des Gravennes "Cuvée La Huppe" BIO,  — introuvable sur Vivino · 28.6 s
+warn  vivino    [02/12 19:49:58] 🔍 [70/229] Terre Métissée, 2024 - Vin de France - Rouge — introuvable sur Vivino · 19.0 s
+warn  vivino    [02/12 19:50:03] 🔍 [71/229] Pierre Gruber, 2023 - Marsannay AOP - Rouge  — introuvable sur Vivino · 19.0 s
+warn  vivino    [02/12 19:50:04] 🔍 [72/229] Asteries, 2023 - Vin de France - Rouge - 75  — introuvable sur Vivino · 11.8 s
+warn  vivino    [02/12 19:50:08] 🔍 [73/229] Domaine Aubert, 2024 - Côte du Rhône Village — introuvable sur Vivino · 5.2 s
+warn  vivino    [02/12 19:50:09] 🔍 [74/229] Domaine Labry Cuvée Sainte Catherine, 2023 - — introuvable sur Vivino · 5.2 s
+warn  vivino    [02/12 19:50:13] 🔍 [75/229] Domaine De La Morandiere, 2025 - Chinon AOP  — introuvable sur Vivino · 15.8 s
