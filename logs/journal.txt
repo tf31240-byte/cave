@@ -133,3 +133,27 @@ warn  vivino    [02/12 20:07:13] 🔍 [123/229] Brunel De La Gardine, 2024 - Lir
 warn  vivino    [02/12 20:07:41] 🔍 [124/229] Chateau Lacroix martillac , 2024 AOP, FRANCE — introuvable sur Vivino · 68.3 s
 warn  vivino    [02/12 20:08:53] 🔍 [125/229] Château Millegrand, 2023 - Minervois AOP - R — introuvable sur Vivino · 99.8 s
 warn  vivino    [02/12 20:08:53] 🔍 [126/229] Chateau haut baraillot, 2023 - Entre-Deux-Me — introuvable sur Vivino · 101.0 s
+warn  vivino    [02/12 20:08:54] 🔍 [127/229] Patrick Hudelot, 2025 - Nuits Saint Georges  — introuvable sur Vivino · 73.5 s
+warn  vivino    [02/12 20:09:24] 🔍 [128/229] Château De Pressac, 2024 - Saint-Emilion Gra — introuvable sur Vivino · 31.9 s
+warn  vivino    [02/12 20:09:28] 🔍 [129/229] Vinescence, 2025 - Chiroubles AOP - Rouge -  — introuvable sur Vivino · 34.7 s
+warn  vivino    [02/12 20:09:45] 🔍 [130/229] Château Mandagot, 2025 - Terrasses du Larzac — introuvable sur Vivino · 20.3 s
+warn  vivino    [02/12 20:09:52] 🔍 [131/229] Château Camplazens Bacchus, 2022 - La Clape  — introuvable sur Vivino · 57.6 s
+warn  vivino    [02/12 20:11:38] 🔍 [132/229] Château marion d'audren, 2025 - Lussac-Saint — introuvable sur Vivino · 130.0 s
+warn  vivino    [02/12 20:14:09] 🔍 [133/229] Clare, 2025 - Graves AOP - Rouge - 75 cl — introuvable sur Vivino · 150.6 s
+warn  vivino    [02/12 20:14:29] 🔍 [134/229] Château reignac de tizac, 2025 - Bordeaux Su — introuvable sur Vivino · 284.3 s
+warn  vivino    [02/12 20:15:30] ⚠️ [135/229] Château Haut Marbuzet, 2024 - Saint-Estèphe  — correspondance peu sûre, à vérifier : ★ 4.2 · 698 avis · confiance 58% · millésime ≠ (Vivino 2019, Leclerc 2024) · 338.1 s
+ok    vivino    [02/12 20:15:34] ✅ [136/229] Magnum Castelmaure, 2024 - Corbières AOP - R — ★ 3.8 · 37 881 avis · confiance 66% · millésime ≠ (Vivino 2025, Leclerc 2024) · 65.2 s
+warn  vivino    [02/12 20:15:34] 🔍 [137/229] Château franc gueyrot, 2025 - Saint-Emilion  — introuvable sur Vivino · 85.8 s
+warn  vivino    [02/12 20:15:37] 🔍 [138/229] Château lansade, 2025 - Bordeaux Supérieur A — introuvable sur Vivino · 6.4 s
+warn  vivino    [02/12 20:16:40] 🔍 [139/229] Chevalier chastellon, 2024 - Côte-Rotie AOP  — introuvable sur Vivino · 65.5 s
+warn  vivino    [02/12 20:19:04] 🔍 [140/229] Les Amants de Septembre, 2025 - Vin de Franc — introuvable sur Vivino · 209.8 s
+warn  vivino    [02/12 20:19:13] 🔍 [141/229] Château de Crouseilles Carte d'Or, 2019 - Ma — introuvable sur Vivino · 215.8 s
+warn  vivino    [02/12 20:19:19] ⚠️ [142/229] Les Vignes Du Vent, Esprit , 2023 - Côtes-du — correspondance peu sûre, à vérifier : ★ 3.8 · 44 avis · confiance 54% · millésime ✓ (Vivino 2023, Leclerc 2023) · 158.8 s
+ok    vivino    [02/12 20:19:20] ✅ [143/229] Clos Marsalette, 2022 - Pessac-Léognan AOP - — ★ 4.0 · 4 643 avis · confiance 68% · millésime ≠ (Vivino 2021, Leclerc 2022) · 7.6 s
+warn  vivino    [02/12 20:19:33] 🔍 [144/229] Apéro'nautes 2024 - Madiran AOP - Rouge - 75 — introuvable sur Vivino · 29.2 s
+warn  vivino    [02/12 20:20:15] 🔍 [145/229] Domaine René Monier, 2023 - Beaune 1er Cru A — introuvable sur Vivino · 55.8 s
+warn  vivino    [02/12 20:20:20] 🔍 [146/229] Sébastien Condemine Vigneron, 2025 - Côte de — introuvable sur Vivino · 60.0 s
+ok    vivino    [02/12 20:20:27] ✅ [147/229] Mouton Cadet Séléction, 2022 - Côtes de Bord — ★ 3.9 · 100 avis · confiance 61% · millésime ✓ (Vivino 2022, Leclerc 2022) · 12.2 s
+warn  vivino    [02/12 20:20:36] 🔍 [148/229] Alp'vin, 2025 - Savoie AOP - Rouge - 75 cl — introuvable sur Vivino · 62.6 s
+ok    vivino    [02/12 20:20:37] ✅ [149/229] Château Malescot Saint Exupéry, 2023 - Marga — ★ 4.2 · 122 avis · confiance 72% · millésime ≠ (Vivino 2022, Leclerc 2023) · 9.8 s
+warn  vivino    [02/12 20:20:42] 🔍 [150/229] D'artigana, 2025 - Côtes du Rhône AOP - Roug — introuvable sur Vivino · 21.6 s
