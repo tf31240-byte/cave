@@ -7,3 +7,28 @@ warn  vivino    [02/12 19:41:09] 🔍 [3/229] Hospices de beaujeu, 2024 - Julié
 warn  vivino    [02/12 19:41:11] 🔍 [4/229] Liane Expression, 2024 - Saint Nicolas de Bo — introuvable sur Vivino · 5.4 s
 warn  vivino    [02/12 19:41:14] 🔍 [5/229] FONJOYA, 2024 - Saint-Guilhem le Désert IGP  — introuvable sur Vivino · 3.3 s
 warn  vivino    [02/12 19:41:15] 🔍 [6/229] Château des Fontanelles, 2022 - Cahors AOP - — introuvable sur Vivino · 9.2 s
+warn  vivino    [02/12 19:41:17] 🔍 [7/229] CHATEAU DE RUTH, 2024 - Côtes du Rhône AOP - — introuvable sur Vivino · 8.4 s
+warn  vivino    [02/12 19:41:21] 🔍 [8/229] Les Auzières BIO, 2024 - Côtes du Rhône Vill — introuvable sur Vivino · 5.5 s
+warn  vivino    [02/12 19:41:23] 🔍 [9/229] Laurent Brotte Les Grands Mûriers, 2023 - Cô — introuvable sur Vivino · 6.1 s
+warn  vivino    [02/12 19:41:25] 🧪 Diagnostic recherche vide n°1 : « Signature Chef Sarran 2020 » · titre « Wines, above $0, rated 0 or more » · URL https://www.vivino.com/en/explore?search_term=Signature+Chef+Sarran+2020 · 970 ko · 0 liens /w/ · 0 blocs vin · console : https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:512981 Uncaught Error: Minified React error #418; visit http | https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:587143 Uncaught Error: Minified React error #423; visit http
+warn  vivino    [02/12 19:41:27] 🔍 [10/229] Les Caillottes, 2024 - Saint Nicolas de Bour — introuvable sur Vivino · 5.5 s
+warn  vivino    [02/12 19:41:28] 🔍 [11/229] Vignoble Roy, Petits Rangs, 2023 - Valençay  — introuvable sur Vivino · 4.7 s
+warn  vivino    [02/12 19:41:36] 🧪 Diagnostic recherche vide n°2 : « signature chef sarran 2020 » · titre « Wines, above $0, rated 0 or more » · URL https://www.vivino.com/en/explore?search_term=signature+chef+sarran+2020 · 970 ko · 0 liens /w/ · 0 blocs vin
+warn  vivino    [02/12 19:41:36] 🔍 [12/229] Maison Jean-Marc Ajoux, 2024 - Coteaux Bourg — introuvable sur Vivino · 7.9 s
+warn  vivino    [02/12 19:41:39] 🔍 [13/229] Signature Chef Sarran, 2020 - Minervois AOP  — introuvable sur Vivino · 23.9 s
+warn  vivino    [02/12 19:41:41] 🧪 Diagnostic recherche vide n°3 : « L'enlos de » · titre « Wines, above $0, rated 0 or more » · URL https://www.vivino.com/en/explore?search_term=L%27enlos+de · 970 ko · 0 liens /w/ · 0 blocs vin · console : https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:512981 Uncaught Error: Minified React error #418; visit http | https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:587143 Uncaught Error: Minified React error #423; visit http
+warn  vivino    [02/12 19:41:41] 🔍 [14/229] L'enlos de carbonnieux rouge - Pessac-Léogna — introuvable sur Vivino · 14.3 s
+warn  vivino    [02/12 19:41:42] 🔍 [15/229] Ams Tram Gram, Calmel & Joseph  BIO, 2023 -  — introuvable sur Vivino · 6.2 s
+warn  vivino    [02/12 19:41:44] 🔍 [16/229] Antonin Rodet, 2023 - Givry AOP - Rouge - 75 — introuvable sur Vivino · 5.8 s
+warn  vivino    [02/12 19:41:53] 🧪 Diagnostic recherche vide n°4 : « Domaine Desprat Saint Verny Vignoble Volcanique "L » · titre « Wines, above $0, rated 0 or more » · URL https://www.vivino.com/en/explore?search_term=Domaine+Desprat+Saint+Verny+Vignoble+Volcanique+%22Le+Pinot+Noir%22+2024 · 971 ko · 0 liens /w/ · 0 blocs vin
+warn  vivino    [02/12 19:41:54] 🔍 [17/229] Estandon, 2024 - Côtes de Provence AOP - Rou — introuvable sur Vivino · 13.5 s
+warn  vivino    [02/12 19:42:06] 🔍 [18/229] Le Coq - Vellas, 2024 - Pays d'Oc IGP - Roug — introuvable sur Vivino · 22.1 s
+warn  vivino    [02/12 19:42:10] 🧪 Diagnostic recherche vide n°5 : « domaine desprat saint verny vignoble volcanique "l » · titre « Wines, above $0, rated 0 or more » · URL https://www.vivino.com/en/explore?search_term=domaine+desprat+saint+verny+vignoble+volcanique+%22le+pinot+noir%22+2024 · 970 ko · 0 liens /w/ · 0 blocs vin
+warn  vivino    [02/12 19:42:15] 🧪 Diagnostic recherche vide n°6 : « Réserve de 2022 » · titre «  » · URL https://www.vivino.com/search/wines?q=R%C3%A9serve%20de%202022&language=fr · 0 ko · 0 liens /w/ · 0 blocs vin · console : https://www.vivino.com/search/wines?q=R%C3%A9serve%20de%202022&language=fr - Failed to load resource: the server respond
+warn  vivino    [02/12 19:42:15] 🔍 [19/229] Réserve de l'Herré - Malbec, 2022 - Pays d'O — introuvable sur Vivino · 20.6 s
+warn  vivino    [02/12 19:42:20] 🔍 [20/229] Domaine Desprat Saint Verny Vignoble Volcani — introuvable sur Vivino · 37.5 s
+warn  vivino    [02/12 19:42:26] 🔍 [21/229] Antonin Rodet, 2024 - Coteaux Bourguignons A — introuvable sur Vivino · 19.3 s
+warn  vivino    [02/12 19:42:44] 🔍 [22/229] La Petite Perdrane, 2023 - Saint-Guilhem le  — introuvable sur Vivino · 28.7 s
+warn  vivino    [02/12 19:42:45] 🔍 [23/229] Château Brunely, 2023 - Vacqueyras AOP - Rou — introuvable sur Vivino · 19.1 s
+warn  vivino    [02/12 19:42:48] 🔍 [24/229] ELEGANCE DE SCHISTE, 2023 - Saint-Chinian AO — introuvable sur Vivino · 28.7 s
+warn  vivino    [02/12 19:43:03] 🔍 [25/229] Labouré Roi, 2022 - Gevrey-Chambertin AOP -  — introuvable sur Vivino · 19.2 s
