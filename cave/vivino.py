@@ -9,10 +9,10 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 # AUTO-IMPORTS
-from .config import CACHE_DIR, VIVINO_API_HEADERS, VIVINO_API_TIMEOUT, VIVINO_CANDIDATES_MAX, VIVINO_GOOD_ENOUGH, VIVINO_MAX_SEARCHES, VIVINO_SIMILARITY_MIN, VIVINO_TYPE_IDS
-from .storage import load_vivino_rejections
 from .activity import add_event
 from .regions import _norm_ascii, extract_region
+from .config import CACHE_DIR, VIVINO_API_HEADERS, VIVINO_API_TIMEOUT, VIVINO_CANDIDATES_MAX, VIVINO_GOOD_ENOUGH, VIVINO_MAX_SEARCHES, VIVINO_SIMILARITY_MIN, VIVINO_TYPE_IDS
+from .storage import load_vivino_rejections
 # END-AUTO
 
 def _make_session() -> requests.Session:
@@ -939,12 +939,39 @@ def _diagnose_empty_search(driver, query: str, html: str) -> None:
     if hints:
         parts.append("🚫 blocage probable : " + ", ".join(hints))
     try:
-        errs = [e.get("message", "")[:120] for e in driver.get_log("browser") if e.get("level") == "SEVERE"][-2:]
+        errs = [e.get("message", "")[:260] for e in driver.get_log("browser") if e.get("level") == "SEVERE"][-3:]
         if errs:
             parts.append("console : " + " | ".join(errs))
     except Exception:
         pass
     add_event("vivino", f"🧪 Diagnostic recherche vide n°{n} : " + " · ".join(parts), "warn")
+    if n <= 3 and hasattr(driver, "execute_script"):
+        # 1) La page a-t-elle simplement besoin de plus de temps ?   2) L'API interne répond-elle au navigateur ?
+        try:
+            time.sleep(10)
+            later = driver.page_source
+            add_event("vivino", f"🧪 n°{n} · 10 s plus tard : {later.lower().count('/w/')} liens /w/, "
+                                f"{len(later) // 1000} ko", "warn")
+        except Exception as e:
+            add_event("vivino", f"🧪 n°{n} · relecture impossible ({type(e).__name__})", "warn")
+        try:
+            probe = driver.execute_script("""
+                try {
+                  var x = new XMLHttpRequest();
+                  x.open('GET', '/api/explore/explore?language=fr&country_codes[]=fr&q=chateau+margaux&order_by=ratings_count', false);
+                  x.send();
+                  return [x.status, x.getResponseHeader('content-type'), (x.responseText || '').slice(0, 160)];
+                } catch (e) { return ['erreur', String(e), '']; }""")
+            add_event("vivino", f"🧪 n°{n} · API depuis le navigateur : {probe}", "warn")
+        except Exception as e:
+            add_event("vivino", f"🧪 n°{n} · sonde API impossible ({type(e).__name__})", "warn")
+        try:
+            res = driver.execute_script("""
+                return performance.getEntriesByType('resource').filter(e => /vivino\\.com\\/(api|graphql)/.test(e.name))
+                       .slice(-6).map(e => (e.responseStatus || '?') + ' ' + e.name.slice(0, 110));""")
+            add_event("vivino", f"🧪 n°{n} · appels API de la page : {res}", "warn")
+        except Exception:
+            pass
     try:
         (CACHE_DIR / f"debug_vivino_search_{n}.html").write_text((html or "")[:250_000], "utf-8")
     except Exception:
