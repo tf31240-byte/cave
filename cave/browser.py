@@ -32,6 +32,12 @@ def make_driver(fast: bool = False):
             "profile.managed_default_content_settings.fonts": 2,
         })
         opts.add_argument("--blink-settings=imagesEnabled=false")
+        # Mémoire : un seul processus de rendu, pas d'extensions ni de services d'arrière-plan,
+        # tas JS plafonné (Streamlit Cloud coupe l'app au-delà de ~1 Go).
+        for arg in ["--renderer-process-limit=1", "--disable-extensions", "--disable-background-networking",
+                    "--disable-sync", "--mute-audio", "--no-zygote",
+                    "--js-flags=--max-old-space-size=192"]:
+            opts.add_argument(arg)
     for b in ["/usr/bin/chromium","/usr/bin/chromium-browser",
               "/usr/bin/google-chrome","/usr/bin/google-chrome-stable"]:
         if os.path.exists(b): opts.binary_location = b; break

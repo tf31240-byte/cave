@@ -8,7 +8,7 @@ from .activity import add_event, make_log, new_run, save_report
 from .scoring import _merge_vivino, fmt_age, fmt_count
 from .remote_log import publish_logs_async
 from .leclerc import check_availability, fetch_catalogue_cards, scrape_leclerc_full
-from .config import JOB_LOG_PATH, JOB_STATE_PATH, VIVINO_CACHE_TTL_DAYS, VIVINO_LOW_CONFIDENCE, _VIVINO_SEL_WORKERS
+from .config import JOB_LOG_PATH, JOB_STATE_PATH, VIVINO_CACHE_TTL_DAYS, VIVINO_LOW_CONFIDENCE, _VIVINO_SEL_WORKERS, _VIVINO_DRIVER_RECYCLE
 from .vivino import _vivino_is_blocked, build_query, fetch_vivino, fetch_vivino_via_api
 from .regions import extract_region
 from .browser import make_driver
@@ -300,7 +300,11 @@ def _scrape_vivino_list(slug, wines, todo, vc, log):
                 _ev(f"❌ Navigateur n°{worker_id + 1} impossible à démarrer : {type(e).__name__}: {str(e)[:160]}"
                     " — vérifiez que Chromium et chromedriver sont installés (packages.txt).")
                 raise
-            for key, wine, region in chunk:
+            for _i, (key, wine, region) in enumerate(chunk):
+                if _i and _i % _VIVINO_DRIVER_RECYCLE == 0:      # libère la mémoire Chromium
+                    try: _drv.quit()
+                    except Exception: pass
+                    _drv = make_driver(fast=True)
                 t_w = time.time()
                 err = ""
                 try:

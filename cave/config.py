@@ -7,7 +7,8 @@ from pathlib import Path
 STORE_CODE            = "1431"
 MAX_PAGES             = 15
 _VIVINO_API_WORKERS    = 4     # conservé pour compatibilité (Phase 1 désactivée)
-_VIVINO_SEL_WORKERS    = 3     # drivers Selenium parallèles pour Vivino
+_VIVINO_SEL_WORKERS    = 2     # drivers Selenium parallèles pour Vivino (2 : limite mémoire Streamlit Cloud)
+_VIVINO_DRIVER_RECYCLE = 20    # redémarre le navigateur tous les N vins (libère la mémoire Chromium)
 LECLERC_CACHE_TTL     = 12 * 3600  # conservé pour compatibilité — plus utilisé (cache permanent)
 LECLERC_PAGE_SIZE     = 96
 VIVINO_SIMILARITY_MIN  = 0.45   # relevé : 0.28 acceptait les faux-positifs API non triés
