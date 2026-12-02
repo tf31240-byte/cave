@@ -968,33 +968,6 @@ def _diagnose_empty_search(driver, query: str, html: str) -> None:
     except Exception:
         pass
     add_event("vivino", f"🧪 Diagnostic recherche vide n°{n} : " + " · ".join(parts), "warn")
-    if n <= 3 and hasattr(driver, "execute_script"):
-        # 1) La page a-t-elle simplement besoin de plus de temps ?   2) L'API interne répond-elle au navigateur ?
-        try:
-            time.sleep(10)
-            later = driver.page_source
-            add_event("vivino", f"🧪 n°{n} · 10 s plus tard : {later.lower().count('/w/')} liens /w/, "
-                                f"{len(later) // 1000} ko", "warn")
-        except Exception as e:
-            add_event("vivino", f"🧪 n°{n} · relecture impossible ({type(e).__name__})", "warn")
-        try:
-            probe = driver.execute_script("""
-                try {
-                  var x = new XMLHttpRequest();
-                  x.open('GET', '/api/explore/explore?language=fr&country_codes[]=fr&q=chateau+margaux&order_by=ratings_count', false);
-                  x.send();
-                  return [x.status, x.getResponseHeader('content-type'), (x.responseText || '').slice(0, 160)];
-                } catch (e) { return ['erreur', String(e), '']; }""")
-            add_event("vivino", f"🧪 n°{n} · API depuis le navigateur : {probe}", "warn")
-        except Exception as e:
-            add_event("vivino", f"🧪 n°{n} · sonde API impossible ({type(e).__name__})", "warn")
-        try:
-            res = driver.execute_script("""
-                return performance.getEntriesByType('resource').filter(e => /vivino\\.com\\/(api|graphql)/.test(e.name))
-                       .slice(-6).map(e => (e.responseStatus || '?') + ' ' + e.name.slice(0, 110));""")
-            add_event("vivino", f"🧪 n°{n} · appels API de la page : {res}", "warn")
-        except Exception:
-            pass
     try:
         (CACHE_DIR / f"debug_vivino_search_{n}.html").write_text((html or "")[:250_000], "utf-8")
     except Exception:
@@ -1047,6 +1020,36 @@ def vivino_http_search(q: str):
     return cands
 
 
+_browser_fetch_count = [0]
+
+
+def vivino_browser_fetch_search(driver, q: str):
+    """Recherche Vivino via le navigateur : la page /explore est rendue côté serveur avec les vins, puis React
+    plante à l'hydratation et efface tout (le DOM lu par Selenium est vide). On redemande donc depuis la page
+    le HTML brut du serveur (fetch same-origin : le pare-feu laisse passer le navigateur, pas les requêtes nues).
+    Retourne la liste de candidats, ou None si indisponible (→ lecture classique)."""
+    _browser_fetch_count[0] += 1
+    n = _browser_fetch_count[0]
+    status, text, err = 0, "", ""
+    try:
+        if not (driver.current_url or "").startswith("https://www.vivino.com"):
+            driver.get("https://www.vivino.com/fr/explore?search_term=vin")     # le pare-feu pose son jeton ici
+            time.sleep(1.5)
+        driver.set_script_timeout(25)
+        status, text = driver.execute_async_script("""
+            var done = arguments[arguments.length - 1];
+            fetch('/fr/explore?search_term=' + encodeURIComponent(arguments[0]), {credentials: 'include'})
+              .then(function (r) { return r.text().then(function (t) { done([r.status, t]); }); })
+              .catch(function (e) { done([0, String(e)]); });""", q)
+    except Exception as e:
+        err = f" ({type(e).__name__})"
+    cands = vivino_candidates_from_search(text) if (status == 200 and "explorerPage" in (text or "")) else None
+    if n <= 3 or (cands is None and n <= 8):
+        add_event("vivino", f"🌐 Lecture via navigateur n°{n} « {q[:40]} » : HTTP {status} · {len(text or '') // 1000} ko · "
+                            f"{'?' if cands is None else len(cands)} candidats{err}", "info" if cands else "warn")
+    return cands
+
+
 def fetch_vivino(driver, wine_name: str, vintage, slug: str = "vins-rouges", region: str = "",
                  known_url: str = "") -> dict:
     """
@@ -1095,6 +1098,8 @@ def fetch_vivino(driver, wine_name: str, vintage, slug: str = "vins-rouges", reg
     def _selenium_search(q):
         """Effectue une recherche Selenium et retourne (best, confidence)."""
         _http = vivino_http_search(q)
+        if _http is None:
+            _http = vivino_browser_fetch_search(driver, q)
         if _http is not None:
             return choose_best_vivino_candidate(query, vintage, _http, region=region,
                                                 grapes_hint=_gh, slug=slug)

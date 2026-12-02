@@ -393,6 +393,8 @@ def _run_fetch(monkeypatch, ns, results_by_search):
 
     monkeypatch.setattr(ui, "WebDriverWait", _W)
     monkeypatch.setattr(viv.time, "sleep", lambda *_: None)
+    monkeypatch.setattr(viv, "vivino_http_search", lambda q: None)               # ces tests couvrent la voie Selenium
+    monkeypatch.setattr(viv, "vivino_browser_fetch_search", lambda d, q: None)
     monkeypatch.setattr(viv, "vivino_candidates_from_search", lambda html: [{"x": 1}])
     it = iter(results_by_search)
     monkeypatch.setattr(viv, "choose_best_vivino_candidate", lambda *a, **k: next(it, (None, 0.0)))
@@ -973,3 +975,22 @@ def test_lazy_driver_starts_only_when_used(ns):
     assert made == []
     d.get("u"); d.quit()
     assert made == ["start", "u", "quit"]
+
+
+def test_browser_fetch_reads_raw_server_html(ns, monkeypatch):
+    import cave.vivino as viv
+    monkeypatch.setattr(viv.time, "sleep", lambda s: None)
+
+    class _Drv:
+        current_url = "about:blank"
+        def __init__(self): self.gets = []
+        def get(self, u): self.gets.append(u); self.current_url = u
+        def set_script_timeout(self, t): pass
+        def execute_async_script(self, js, q): return [200, _SSR]
+    d = _Drv()
+    c = viv.vivino_browser_fetch_search(d, "mouton cadet")
+    assert len(c) == 2 and c[0]["rating"] == 3.9
+    viv.vivino_browser_fetch_search(d, "autre")
+    assert len(d.gets) == 1                                  # page chargée une seule fois, ensuite fetch seul
+    d2 = _Drv(); d2.execute_async_script = lambda js, q: [403, ""]
+    assert viv.vivino_browser_fetch_search(d2, "x") is None  # bloqué → retour à la lecture classique
