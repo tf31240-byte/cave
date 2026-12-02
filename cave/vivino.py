@@ -9,9 +9,9 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 # AUTO-IMPORTS
-from .activity import add_event
-from .regions import _norm_ascii, extract_region
 from .config import CACHE_DIR, VIVINO_API_HEADERS, VIVINO_API_TIMEOUT, VIVINO_CANDIDATES_MAX, VIVINO_GOOD_ENOUGH, VIVINO_MAX_SEARCHES, VIVINO_SIMILARITY_MIN, VIVINO_TYPE_IDS
+from .regions import _norm_ascii, extract_region
+from .activity import add_event
 from .storage import load_vivino_rejections
 # END-AUTO
 
@@ -470,6 +470,10 @@ def vivino_candidates_from_search(html: str, max_candidates: int = VIVINO_CANDID
     Retourne plusieurs candidats depuis la page de recherche Vivino.
     Extrait aussi rating/count depuis les JSON embarqués → évite la 2e navigation.
     """
+    # La page rendue côté serveur (lecture HTTP) encode son JSON en entités HTML (&quot;)
+    if "&quot;" in html:
+        import html as _h
+        html = _h.unescape(html)
     # ── Extraire ratings depuis les JSON embarqués ──────────────────────────
     # La page React encode les données de chaque carte dans des blocs JSON.
     # On parse tous les blocs pour construire seo_name→(rating, count, nb_all).
@@ -484,6 +488,23 @@ def vivino_candidates_from_search(html: str, max_candidates: int = VIVINO_CANDID
         seo = m.group(1)
         if seo not in _all_by_seo:
             _all_by_seo[seo] = int(m.group(2))
+
+    # Millésimes : "name":"Mouton Cadet Héritage 2022","statistics":{…"ratings_count":100,"ratings_average":3.9…
+    _by_name: dict[str, tuple] = {}
+    for m in re.finditer(r'"name"\s*:\s*"([^"]{3,140})"\s*,\s*"statistics"\s*:\s*\{([^}]{0,400})\}', html):
+        _avg = re.search(r'"ratings_average"\s*:\s*([\d.]+)', m.group(2))
+        _cnt = re.search(r'"ratings_count"\s*:\s*(\d+)', m.group(2))
+        if _avg and _cnt:
+            _by_name.setdefault(_norm_ascii(m.group(1)), (float(_avg.group(1)), int(_cnt.group(1))))
+
+    def _rating_by_title(title: str, year) -> tuple:
+        t = _norm_ascii(title)
+        best = None
+        for nm, val in _by_name.items():
+            if nm and nm in t and (year is None or nm.endswith(str(year)) or not re.search(r"(19|20)\d{2}$", nm)):
+                if best is None or len(nm) > len(best[0]):
+                    best = (nm, val)
+        return best[1] if best else (None, 0)
 
     soup = BeautifulSoup(html, "html.parser")
     out, seen = [], set()
@@ -500,6 +521,8 @@ def vivino_candidates_from_search(html: str, max_candidates: int = VIVINO_CANDID
         _seo_m = re.search(r"/w(?:ines)?/([^/?&#]+)", href)
         _seo = _seo_m.group(1) if _seo_m else ""
         _rating, _count = _ratings_by_seo.get(_seo, (None, 0))
+        if not _rating:
+            _rating, _count = _rating_by_title(title, _year_from_href(href) or _extract_year(title))
         out.append({
             "url":    url,
             "title":  title,
@@ -978,6 +1001,52 @@ def _diagnose_empty_search(driver, query: str, html: str) -> None:
         pass
 
 
+_HTTP_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                  "Chrome/124.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7",
+}
+_http_state = {"n": 0, "fail_streak": 0, "disabled": False}
+_http_lock = threading.Lock()
+_HTTP_FAIL_MAX = 4            # échecs de suite avant de renoncer à la lecture HTTP (retour au navigateur)
+
+
+def vivino_http_search(q: str):
+    """Recherche Vivino par simple requête HTTP : la page /explore contient déjà les vins (rendu serveur).
+    Retourne la liste des candidats (éventuellement vide si Vivino n'a rien) ou None si la lecture HTTP
+    n'est pas utilisable (blocage anti-robot, page sans résultats rendus) → l'appelant bascule sur Chromium."""
+    with _http_lock:
+        if _http_state["disabled"]:
+            return None
+        _http_state["n"] += 1
+        n = _http_state["n"]
+    status, size, info = "?", 0, ""
+    cands = None
+    try:
+        time.sleep(0.2)
+        r = requests.get("https://www.vivino.com/fr/explore", params={"search_term": q},
+                         headers=_HTTP_HEADERS, timeout=15)
+        status, text = r.status_code, r.content.decode("utf-8", "replace")
+        size = len(text)
+        if r.status_code == 200 and "explorerPage" in text:
+            cands = vivino_candidates_from_search(text)
+        else:
+            info = " (blocage ou page non rendue)"
+    except Exception as e:
+        info = f" ({type(e).__name__})"
+    with _http_lock:
+        _http_state["fail_streak"] = 0 if cands is not None else _http_state["fail_streak"] + 1
+        if _http_state["fail_streak"] >= _HTTP_FAIL_MAX and not _http_state["disabled"]:
+            _http_state["disabled"] = True
+            add_event("vivino", f"🌐 Lecture HTTP de Vivino abandonnée après {_HTTP_FAIL_MAX} échecs → navigateur", "warn")
+    if n <= 3 or (cands is None and n <= 8):
+        add_event("vivino", f"🌐 Lecture HTTP Vivino n°{n} « {q[:40]} » : HTTP {status} · {size // 1000} ko · "
+                            f"{'?' if cands is None else len(cands)} candidats{info}",
+                  "info" if cands else "warn")
+    return cands
+
+
 def fetch_vivino(driver, wine_name: str, vintage, slug: str = "vins-rouges", region: str = "",
                  known_url: str = "") -> dict:
     """
@@ -1025,6 +1094,10 @@ def fetch_vivino(driver, wine_name: str, vintage, slug: str = "vins-rouges", reg
 
     def _selenium_search(q):
         """Effectue une recherche Selenium et retourne (best, confidence)."""
+        _http = vivino_http_search(q)
+        if _http is not None:
+            return choose_best_vivino_candidate(query, vintage, _http, region=region,
+                                                grapes_hint=_gh, slug=slug)
         try:
             driver.get(f"https://www.vivino.com/search/wines"
                        f"?q={requests.utils.quote(q)}&language=fr")
