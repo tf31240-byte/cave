@@ -53,3 +53,7 @@ warn  vivino    [02/12 19:45:09] 🔍 [43/229] La Petite Moussiere, 2021 - Sance
 warn  vivino    [02/12 19:45:13] 🔍 [44/229] Antonin rodet, 2022 - Rully 1er Cru AOP - Ro — introuvable sur Vivino · 5.4 s
 warn  vivino    [02/12 19:45:17] 🔍 [45/229] Clos de los Siete, ARGENTINE - Rouge -  75 c — introuvable sur Vivino · 8.9 s
 warn  vivino    [02/12 19:45:17] 🔍 [46/229] Réserve du Président, 2023 - Vin de Corse ou — introuvable sur Vivino · 9.0 s
+warn  vivino    [02/12 19:47:08] ⚠️ [47/229] Laboure roi, 2023 - Nuits Saint Georges AOP  — correspondance peu sûre, à vérifier : ★ 3.5 · 37 665 avis · confiance 48% · millésime ≠ (Vivino 2024, Leclerc 2023) · 115.3 s
+warn  vivino    [02/12 19:47:09] 🔍 [48/229] Réserve - Domaine D'Aydie, 2021 - Madiran AO — introuvable sur Vivino · 112.2 s
+warn  vivino    [02/12 19:47:11] 🔍 [49/229] The brothers , 2024 - Bordeaux AOP - Rouge - — introuvable sur Vivino · 114.8 s
+warn  vivino    [02/12 19:47:19] 🔍 [50/229] Moillard  Vieilles Vignes, 2023 - Nuits Sain — introuvable sur Vivino · 9.3 s
