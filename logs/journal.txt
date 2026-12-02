@@ -32,3 +32,24 @@ warn  vivino    [02/12 19:42:44] 🔍 [22/229] La Petite Perdrane, 2023 - Saint-
 warn  vivino    [02/12 19:42:45] 🔍 [23/229] Château Brunely, 2023 - Vacqueyras AOP - Rou — introuvable sur Vivino · 19.1 s
 warn  vivino    [02/12 19:42:48] 🔍 [24/229] ELEGANCE DE SCHISTE, 2023 - Saint-Chinian AO — introuvable sur Vivino · 28.7 s
 warn  vivino    [02/12 19:43:03] 🔍 [25/229] Labouré Roi, 2022 - Gevrey-Chambertin AOP -  — introuvable sur Vivino · 19.2 s
+warn  vivino    [02/12 19:43:04] 🔍 [26/229] chateau de couches, 2024 - Bourgogne Hautes- — introuvable sur Vivino · 19.2 s
+warn  vivino    [02/12 19:43:17] 🔍 [27/229] HOMMAGE DU RHONE BIO, 2024 - Côtes du Rhône  — introuvable sur Vivino · 28.9 s
+warn  vivino    [02/12 19:43:23] 🔍 [28/229] Les Garrigues - Jean Claude Mas, 2024 - Pays — introuvable sur Vivino · 19.0 s
+warn  vivino    [02/12 19:43:32] 🔍 [29/229] Domaine Escoffier Le Clos du Roi, 2021 - Cor — introuvable sur Vivino · 28.8 s
+warn  vivino    [02/12 19:43:42] 🔍 [30/229] Château Terrebert, 2024 - Côtes du Marmandai — introuvable sur Vivino · 19.2 s
+warn  vivino    [02/12 19:43:46] 🔍 [31/229] Mas des Mas, Jean Claude Mas, 2024 - Saint-C — introuvable sur Vivino · 28.8 s
+warn  vivino    [02/12 19:43:51] 🔍 [32/229] Domaine Morion, 2023 - Saint-Joseph AOP - Ro — introuvable sur Vivino · 19.1 s
+warn  vivino    [02/12 19:44:05] 🔍 [33/229] Antonin rodet, 2022 - Rully AOP - Rouge - 75 — introuvable sur Vivino · 19.1 s
+warn  vivino    [02/12 19:44:11] 🔍 [34/229] Punta de Flechas, 2023 - Valle de Uco, Argen — introuvable sur Vivino · 28.7 s
+warn  vivino    [02/12 19:44:20] 🔍 [35/229] Château de Mercey, 2022 - Santenay AOP - Rou — introuvable sur Vivino · 28.6 s
+warn  vivino    [02/12 19:44:24] 🔍 [36/229] Nero Marone 2024, Italie - Rouge -  75 cl — introuvable sur Vivino · 19.2 s
+warn  vivino    [02/12 19:44:40] 🔍 [37/229] Soutenons Nos Vignerons - Côtes du Rhône AOP — introuvable sur Vivino · 28.7 s
+warn  vivino    [02/12 19:44:43] 🔍 [38/229] Famille Raymond - Nos Racines BIO, 2022 - Bo — introuvable sur Vivino · 19.0 s
+warn  vivino    [02/12 19:44:48] 🔍 [39/229] Domaine de la Tour Penedesses BIO, 2022 - La — introuvable sur Vivino · 28.8 s
+warn  vivino    [02/12 19:45:02] 🔍 [40/229] Ambrine, 2024 - Pic-Saint-Loup AOP - Rouge - — introuvable sur Vivino · 19.1 s
+warn  vivino    [02/12 19:45:08] 🔍 [41/229] Les Terrasses, Jean-Luc Jamet, 2020 - Côte-R — introuvable sur Vivino · 19.0 s
+warn  vivino    [02/12 19:45:08] 🔍 [42/229] Jean-Philippe Marchand Les Perrières, 2018 - — introuvable sur Vivino · 5.5 s
+warn  vivino    [02/12 19:45:09] 🔍 [43/229] La Petite Moussiere, 2021 - Sancerre AOP - R — introuvable sur Vivino · 28.6 s
+warn  vivino    [02/12 19:45:13] 🔍 [44/229] Antonin rodet, 2022 - Rully 1er Cru AOP - Ro — introuvable sur Vivino · 5.4 s
+warn  vivino    [02/12 19:45:17] 🔍 [45/229] Clos de los Siete, ARGENTINE - Rouge -  75 c — introuvable sur Vivino · 8.9 s
+warn  vivino    [02/12 19:45:17] 🔍 [46/229] Réserve du Président, 2023 - Vin de Corse ou — introuvable sur Vivino · 9.0 s
