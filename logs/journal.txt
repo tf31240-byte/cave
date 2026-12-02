@@ -82,3 +82,28 @@ warn  vivino    [02/12 19:50:04] 🔍 [72/229] Asteries, 2023 - Vin de France - 
 warn  vivino    [02/12 19:50:08] 🔍 [73/229] Domaine Aubert, 2024 - Côte du Rhône Village — introuvable sur Vivino · 5.2 s
 warn  vivino    [02/12 19:50:09] 🔍 [74/229] Domaine Labry Cuvée Sainte Catherine, 2023 - — introuvable sur Vivino · 5.2 s
 warn  vivino    [02/12 19:50:13] 🔍 [75/229] Domaine De La Morandiere, 2025 - Chinon AOP  — introuvable sur Vivino · 15.8 s
+warn  vivino    [02/12 19:50:14] 🔍 [76/229] Dumnacus origines, 2023 - Anjou AOP - Rouge  — introuvable sur Vivino · 5.0 s
+warn  vivino    [02/12 19:50:29] 🔍 [77/229] Les Tribordais De Loire, 2025 - Chinon AOP - — introuvable sur Vivino · 16.0 s
+warn  vivino    [02/12 19:50:31] 🔍 [78/229] Château La Voulte-Gasparets, 2023 - Corbière — introuvable sur Vivino · 16.3 s
+warn  vivino    [02/12 19:50:39] 🔍 [79/229] Famille Amirault-Grosbois La Croix de Saint  — introuvable sur Vivino · 31.0 s
+warn  vivino    [02/12 19:51:55] 🔍 [80/229] Jean Claude Mas Les Schistes, 2024 - Pays d' — introuvable sur Vivino · 83.7 s
+warn  vivino    [02/12 19:51:57] 🔍 [81/229] Etre Et Renaitre, 2024 - Corbières-Boutenac  — introuvable sur Vivino · 87.6 s
+warn  vivino    [02/12 19:51:59] 🔍 [82/229] Famille Espérandieu Secret de Vignerons, 202 — introuvable sur Vivino · 80.3 s
+warn  vivino    [02/12 19:52:10] 🔍 [83/229] Chateau courac, 2024 - Côtes du Rhône Villag — introuvable sur Vivino · 13.0 s
+warn  vivino    [02/12 19:52:15] 🔍 [84/229] Domaine Des Champs Fleuris, 2025 - Saumur-Ch — introuvable sur Vivino · 20.6 s
+warn  vivino    [02/12 19:52:31] 🔍 [85/229] Domaine Barreau, 2025 - Gaillac AOP - Rouge  — introuvable sur Vivino · 32.0 s
+warn  vivino    [02/12 19:52:35] 🔍 [86/229] Grand Vin De Reignac, 2024 - Bordeaux Supéri — introuvable sur Vivino · 19.7 s
+warn  vivino    [02/12 19:52:38] 🔍 [87/229] Les Hauts de Castelmaure, 2023 - Corbières A — introuvable sur Vivino · 27.6 s
+warn  vivino    [02/12 19:52:48] 🔍 [88/229] Closerie Des Pointeaux, 2025 - Bourgogne Hau — introuvable sur Vivino · 13.6 s
+warn  vivino    [02/12 19:52:54] 🔍 [89/229] Château des trois tours, 2025 - Bordeaux AOP — introuvable sur Vivino · 15.9 s
+warn  vivino    [02/12 19:53:11] 🔍 [90/229] diam. by Terre de Vignerons sans sulfites aj — introuvable sur Vivino · 39.4 s
+warn  vivino    [02/12 19:53:15] 🔍 [91/229] L'Angelot de Seguin, 2024 - Pessac-Léognan A — introuvable sur Vivino · 26.8 s
+warn  vivino    [02/12 19:53:33] 🔍 [92/229] Chateau champs de lalande, 2025 - Lalande de — introuvable sur Vivino · 39.1 s
+warn  vivino    [02/12 19:53:35] 🔍 [93/229] Patrick Hudelot, 2025 - Côte de Nuits Villag — introuvable sur Vivino · 19.3 s
+warn  vivino    [02/12 19:53:42] 🔍 [94/229] Perle de schistes, 2025 - Crozes-Hermitage A — introuvable sur Vivino · 31.2 s
+warn  vivino    [02/12 19:53:54] 🔍 [95/229] Aurèle Leduc, 2025 - Bourgogne Hautes-Côtes  — introuvable sur Vivino · 19.0 s
+warn  vivino    [02/12 19:54:01] 🔍 [96/229] Château Portal, 2024 - Haut-Médoc AOC - Roug — introuvable sur Vivino · 19.0 s
+warn  vivino    [02/12 19:54:01] 🔍 [97/229] Chateau De Ruth, 2025 - Côtes du Rhône Villa — introuvable sur Vivino · 28.5 s
+warn  vivino    [02/12 19:54:13] 🔍 [98/229] Vermont Reserve, 2025 - Bordeaux Supérieur A — introuvable sur Vivino · 19.0 s
+warn  vivino    [02/12 19:54:20] 🔍 [99/229] Vinescence, 2025 - Brouilly AOP - Rouge - 75 — introuvable sur Vivino · 19.1 s
+warn  vivino    [02/12 19:54:20] 🔍 [100/229] Château Vaugelas, 2023 - Corbières AOP - Rou — introuvable sur Vivino · 19.1 s
