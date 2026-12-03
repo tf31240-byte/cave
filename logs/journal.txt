@@ -172,3 +172,27 @@ warn  vivino    [03/12 06:23:49] 🔍 [148/229] L'Orangerie du Tertre, 2023 - Ma
 warn  vivino    [03/12 06:23:53] 🔍 [149/229] Château chanteclerc , 2025 - Montagne-Saint- — introuvable sur Vivino · 21.3 s
 warn  vivino    [03/12 06:24:16] 🔍 [150/229] Sébastien Condemine Vigneron, 2025 - Côte de — introuvable sur Vivino · 26.4 s
 warn  vivino    [03/12 06:24:16] 🔍 [151/229] D'artigana, 2025 - Côtes du Rhône AOP - Roug — introuvable sur Vivino · 23.0 s
+warn  vivino    [03/12 06:24:40] ⚠️ [152/229] Mouton Cadet Séléction, 2022 - Côtes de Bord — correspondance peu sûre, à vérifier : ★ 3.9 · 100 avis · confiance 50% · millésime ✓ (Vivino 2022, Leclerc 2022) · 24.4 s
+warn  vivino    [03/12 06:24:47] 🔍 [153/229] Domaine René Monier, 2023 - Beaune 1er Cru A — introuvable sur Vivino · 31.2 s
+warn  vivino    [03/12 06:25:16] ⚠️ [154/229] Château La Gaffeliere, 2024 - Saint-Emilion  — correspondance peu sûre, à vérifier : ★ 4.2 · 80 avis · confiance 54% · millésime ≠ (Vivino 2023, Leclerc 2024) · 35.3 s
+warn  vivino    [03/12 06:25:22] 🔍 [155/229] Les Hauts de Larrivet Haut Brion, 2023 - Pes — introuvable sur Vivino · 35.4 s
+warn  vivino    [03/12 06:25:48] 🔍 [156/229] Les Fiefs d'Aupenac, 2023 - Saint-Chinian-Ro — introuvable sur Vivino · 25.6 s
+warn  vivino    [03/12 06:25:51] 🔍 [157/229] Clos La Gaffeliere, 2024 - Saint-Emilion Gra — introuvable sur Vivino · 35.6 s
+warn  vivino    [03/12 06:26:15] 🔍 [158/229] Domaine Bousquet BIO, 2024, Argentine - Roug — introuvable sur Vivino · 23.5 s
+ok    vivino    [03/12 06:26:17] ✅ [159/229] Château Malescot Saint Exupéry, 2023 - Marga — ★ 4.2 · 122 avis · confiance 71% · millésime ≠ (Vivino 2022, Leclerc 2023) · 29.0 s
+warn  vivino    [03/12 06:26:32] ⚠️ [160/229] Carbonnieux, 2024 - Pessac-Léognan AOP - Rou — correspondance peu sûre, à vérifier : ★ 4.0 · 109 avis · confiance 53% · millésime ✓ (Vivino 2024, Leclerc 2024) · 17.3 s
+warn  vivino    [03/12 06:26:45] 🔍 [161/229] Domaine De Rabusas, 2025 - Côtes du Rhône Vi — introuvable sur Vivino · 28.1 s
+warn  vivino    [03/12 06:26:48] ⚠️ [162/229] Lagrange, 2024 - Saint-Julien AOP - Rouge -  — correspondance peu sûre, à vérifier : ★ 4.0 · 53 avis · confiance 45% · millésime ≠ (Vivino 2023, Leclerc 2024) · 14.9 s
+warn  vivino    [03/12 06:27:00] 🔍 [163/229] Bonpas, 2024 - Côtes du Rhône AOP - Rouge -  — introuvable sur Vivino · 14.0 s
+warn  vivino    [03/12 06:27:01] ⚠️ [164/229] Château Lalande, 2024 - Saint-Julien AOP - R — correspondance peu sûre, à vérifier : ★ 4.2 · 437 avis · confiance 48% · millésime ≠ (Vivino 2018, Leclerc 2024) · 14.0 s
+warn  vivino    [03/12 06:27:13] 🔍 [165/229] Albert Vanel, 2024 - Côte-Rotie AOP - Rouge  — introuvable sur Vivino · 13.6 s
+warn  vivino    [03/12 06:27:26] 🔍 [166/229] Château Bel Air, 2024 - Pomerol AOP - Rouge  — introuvable sur Vivino · 24.1 s
+warn  vivino    [03/12 06:27:33] 🔍 [167/229] Chateau Balac BIO, 2023 - Haut-Médoc AOP - R — introuvable sur Vivino · 19.4 s
+warn  vivino    [03/12 06:27:51] 🔍 [168/229] De bourran, 2023 - Pauillac AOP - Rouge - 75 — introuvable sur Vivino · 25.4 s
+warn  vivino    [03/12 06:27:58] 🔍 [169/229] Terroir Daronton Les Grès, 2025 - Beaumes-de — introuvable sur Vivino · 24.7 s
+warn  vivino    [03/12 06:28:16] 🔍 [170/229] La Croix Bouquie, 2025 - Touraine AOP - Roug — introuvable sur Vivino · 18.4 s
+warn  vivino    [03/12 06:28:29] 🔍 [171/229] Soutenons Nos Vignerons - Buzet AOP - Rouge  — introuvable sur Vivino · 37.9 s
+warn  vivino    [03/12 06:28:37] 🔍 [172/229] El chivo, 2025, CHILI - Rouge - 75 cl — introuvable sur Vivino · 21.4 s
+warn  vivino    [03/12 06:28:46] 🔍 [173/229] Château Lorgeril Terroir D'Altitude, 2022 -  — introuvable sur Vivino · 16.8 s
+warn  vivino    [03/12 06:29:09] 🔍 [174/229] Château La Dominique, 2022 - Saint-Emilion G — introuvable sur Vivino · 31.9 s
+ok    vivino    [03/12 06:29:12] ✅ [175/229] Chateau les grands chenes, 2023 - Médoc AOP  — ★ 3.8 · 780 avis · confiance 72% · millésime ≠ (Vivino 2016, Leclerc 2023) · 26.7 s
