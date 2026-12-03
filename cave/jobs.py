@@ -3,15 +3,15 @@ import json
 import time
 import threading
 # AUTO-IMPORTS
-from .remote_log import publish_logs_async
-from .vivino import _vivino_is_blocked, build_query, fetch_vivino, fetch_vivino_via_api
-from .leclerc import check_availability, fetch_catalogue_cards, scrape_leclerc_full
 from .storage import _JOB_FLUSH_INTERVAL, _invalidate_mem_cache, _job_lock, _read_json_cached, ckpt_create, ckpt_finish, ckpt_load, ckpt_tick, get_rejected_urls, is_hard_to_match, load_leclerc_cache, load_price_history, load_vivino_cache, load_vivino_rejections, save_leclerc_cache, save_vivino_cache, update_price_history
-from .regions import extract_region
+from .vivino import _vivino_is_blocked, build_query, fetch_vivino, fetch_vivino_via_api
 from .config import JOB_LOG_PATH, JOB_STATE_PATH, VIVINO_CACHE_TTL_DAYS, VIVINO_LOW_CONFIDENCE, _VIVINO_DRIVER_RECYCLE, _VIVINO_SEL_WORKERS
-from .activity import add_event, make_log, new_run, save_report
-from .browser import LazyDriver, make_driver
 from .scoring import _merge_vivino, fmt_age, fmt_count
+from .browser import LazyDriver, make_driver
+from .activity import add_event, make_log, new_run, save_report
+from .leclerc import check_availability, fetch_catalogue_cards, scrape_leclerc_full
+from .regions import extract_region
+from .remote_log import publish_logs_async
 # END-AUTO
 
 # Buffer du job state : n'écrit sur disque qu'1×/seconde max (état propre à ce module).

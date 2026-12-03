@@ -973,3 +973,55 @@ def test_lazy_driver_starts_only_when_used(ns):
     assert made == []
     d.get("u"); d.quit()
     assert made == ["start", "u", "quit"]
+
+
+def test_transfer_export_and_import_roundtrip(ns, monkeypatch):
+    import cave.transfer as tr
+    lc = {"wines": [{"name": "Vin A Bordeaux", "ean": "1", "vintage": 2020, "available": True},
+                    {"name": "Vin B Bordeaux", "ean": "2", "available": True},
+                    {"name": "Vin C Bordeaux", "ean": "3", "available": False}]}
+    store = {"vins-rouges": {}}
+    monkeypatch.setattr(tr, "WINE_TYPES", {"Rouge": "vins-rouges"})
+    monkeypatch.setattr(tr, "load_leclerc_cache", lambda slug: lc)
+    monkeypatch.setattr(tr, "load_vivino_cache", lambda slug: store[slug])
+    monkeypatch.setattr(tr, "save_vivino_cache", lambda vc, slug, **k: store.__setitem__(slug, vc))
+    todo = tr.export_todo()
+    assert [w["name"] for w in todo["wines"]] == ["Vin A Bordeaux", "Vin B Bordeaux"]   # C indisponible
+    key_b = tr.build_query("Vin B Bordeaux")
+    store["vins-rouges"][key_b] = {"locked": True, "rating": 4.5}                        # correction manuelle
+    res = {"results": [
+        {"slug": "vins-rouges", "name": "Vin A Bordeaux", "data": {"rating": 4.1, "ratings_count": 90, "vivino_url": "u"}},
+        {"slug": "vins-rouges", "name": "Vin B Bordeaux", "data": {"rating": 2.0}},
+        {"slug": "autre", "name": "X", "data": {}}]}
+    st_ = tr.import_results(res)
+    assert (st_["imported"], st_["skipped"], st_["unknown"]) == (1, 1, 1)
+    assert store["vins-rouges"][tr.build_query("Vin A Bordeaux")]["rating"] == 4.1
+    assert store["vins-rouges"][key_b]["rating"] == 4.5                                   # inchangé
+    assert [w["name"] for w in tr.export_todo()["wines"]] == []                           # plus rien à chercher
+
+
+def test_vivino_local_script_writes_results_and_resumes(ns, monkeypatch, tmp_path):
+    import json, sys, importlib
+    import cave.vivino as viv, cave.browser as br
+    sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent.parent))
+    local = importlib.import_module("vivino_local")
+    calls = []
+    monkeypatch.setattr(viv, "fetch_vivino", lambda drv, name, vintage, **k: calls.append(name) or
+                        {"rating": 4.0 if "A" in name else None, "ratings_count": 10, "vivino_url": ""})
+    monkeypatch.setattr(br, "make_driver", lambda **k: object())
+    todo = tmp_path / "t.json"
+    todo.write_text(json.dumps({"wines": [{"slug": "vins-rouges", "name": f"Vin {c} Bordeaux", "vintage": None}
+                                          for c in "AB"]}), encoding="utf-8")
+    out = tmp_path / "o.json"
+    monkeypatch.setattr(sys, "argv", ["vivino_local.py", str(todo), "-o", str(out)])
+    assert local.main() == 0
+    data = json.loads(out.read_text(encoding="utf-8"))["results"]
+    assert {r["name"] for r in data} == {"Vin A Bordeaux", "Vin B Bordeaux"}
+    calls.clear()
+    assert local.main() == 0 and calls == []              # reprise : rien à refaire
+
+
+def test_settings_screen_has_pc_section(app_test):
+    _go(app_test, SCREENS[2])
+    _assert_ok(app_test)
+    assert "Notes Vivino depuis mon PC" in " ".join(m.value for m in app_test.markdown)

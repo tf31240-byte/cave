@@ -149,3 +149,12 @@ github_token = "github_pat_…"   # jeton fine-grained limité au dépôt cave, 
 ```
 
 Le dépôt étant public, ces journaux le sont aussi (aucun cookie ni mot de passe n'y figure).
+
+## Notes Vivino depuis votre PC
+
+Vivino bloque les serveurs Streamlit Cloud (adresse américaine, robots détectés : HTTP 403, aucun vin affiché). La recherche se fait donc sur votre ordinateur :
+
+1. App → **Réglages → 💻 Notes Vivino depuis mon PC** → télécharger `vivino_a_chercher.json`.
+2. Une fois : installer Python 3.10+ et Google Chrome, récupérer le dépôt (`git clone https://github.com/tf31240-byte/cave` ou « Download ZIP »), puis dans le dossier : `pip install -r requirements.txt`.
+3. Lancer : `python vivino_local.py vivino_a_chercher.json` (ajoutez `--visible` pour voir Chrome, `--workers 2` pour aller plus vite). Ctrl+C puis relance = reprise là où le script s'est arrêté.
+4. App → même section → importer `vivino_resultats.json`. Les corrections manuelles et les notes déjà connues ne sont jamais écrasées par un résultat vide.

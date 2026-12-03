@@ -5,15 +5,16 @@ from datetime import datetime
 import pandas as pd
 import streamlit as st
 # AUTO-IMPORTS
-from .jobs import get_price_drops, load_job_state, load_wines_from_cache, repair_zero_prices, run_check_stock, save_job_state, start_background_job
+from .storage import REJECTION_REASONS, _gist_can_restore, _gist_is_configured, _invalidate_mem_cache, _lec_path, _price_hist_path, _viv_path, ckpt_finish, ckpt_load, gist_push, load_leclerc_cache, load_price_history, load_vivino_cache, load_vivino_rejections, restore_from_gist, save_vivino_cache, save_vivino_rejection
+from .activity import KINDS, LEVELS, add_event, format_event, load_report, read_events
 from .config import CACHE_DIR, CARDS_PER_PAGE, REJECTION_LOG_PATH, SORTS, VIVINO_CACHE_TTL_DAYS, WINE_TYPES
 from .scoring import fmt_age, fmt_count, vivino_cache_type
-from .storage import REJECTION_REASONS, _gist_can_restore, _gist_is_configured, _invalidate_mem_cache, _lec_path, _price_hist_path, _viv_path, ckpt_finish, ckpt_load, gist_push, load_leclerc_cache, load_price_history, load_vivino_cache, load_vivino_rejections, restore_from_gist, save_vivino_cache, save_vivino_rejection
-from .render import _DF_COL_CONFIG, _make_logger, _make_wines_df, wine_card_html
-from .regions import _fuzzy_match, extract_region
-from .activity import KINDS, LEVELS, format_event, load_report, read_events
-from .vivino import _PROGRESS_RE, build_query
+from .jobs import get_price_drops, load_job_state, load_wines_from_cache, repair_zero_prices, run_check_stock, save_job_state, start_background_job
+from .transfer import export_todo, import_results
 from .remote_log import publish_logs, remote_logs_configured, remote_logs_status
+from .render import _DF_COL_CONFIG, _make_logger, _make_wines_df, wine_card_html
+from .vivino import _PROGRESS_RE, build_query
+from .regions import _fuzzy_match, extract_region
 # END-AUTO
 
 
@@ -1003,10 +1004,37 @@ def _remote_logs_section() -> None:
         (st.success if ok else st.error)(msg)
 
 
+def _pc_section() -> None:
+    """Vivino refuse les serveurs Streamlit Cloud : la recherche se fait sur le PC de l'utilisateur."""
+    st.caption("Vivino bloque les serveurs de l'app (adresse américaine, détectés comme robots). La recherche se "
+               "fait donc depuis votre ordinateur avec le script `vivino_local.py` (voir le README), puis vous "
+               "importez le résultat ici.")
+    todo = export_todo()
+    n = len(todo["wines"])
+    st.markdown(f"**1. Vins à chercher : {n}** (disponibles, sans note ni lien Vivino)")
+    st.download_button("📥 Télécharger vivino_a_chercher.json", json.dumps(todo, ensure_ascii=False),
+                       file_name="vivino_a_chercher.json", mime="application/json", disabled=not n, key="dl_todo")
+    st.markdown("**2.** Sur votre PC : `python vivino_local.py vivino_a_chercher.json`")
+    up = st.file_uploader("**3. Importer vivino_resultats.json**", type="json", key="up_res")
+    if up is not None and st.button("📤 Importer les notes", key="imp_res"):
+        try:
+            stats = import_results(json.loads(up.getvalue().decode("utf-8")))
+        except Exception as e:
+            st.error(f"Fichier illisible : {type(e).__name__}: {str(e)[:120]}")
+            return
+        add_event("vivino", f"💻 Import depuis le PC : {stats['imported']} notes, {stats['empty']} introuvables, "
+                            f"{stats['skipped']} ignorés (corrections manuelles ou notes existantes)", "info")
+        st.success(f"{stats['imported']} notes importées · {stats['empty']} introuvables · "
+                   f"{stats['skipped']} ignorés" + (f" · {stats['unknown']} inconnus" if stats["unknown"] else ""))
+
+
 def screen_settings(slug: str) -> None:
     wines = get_wines(slug)
     st.markdown('<div class="tab-section">☁️ Sauvegarde des données</div>', unsafe_allow_html=True)
     _backup_section()
+    st.divider()
+    st.markdown('<div class="tab-section">💻 Notes Vivino depuis mon PC</div>', unsafe_allow_html=True)
+    _pc_section()
     st.divider()
     st.markdown('<div class="tab-section">📡 Journaux à distance</div>', unsafe_allow_html=True)
     _remote_logs_section()
