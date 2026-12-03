@@ -149,3 +149,16 @@ github_token = "github_pat_…"   # jeton fine-grained limité au dépôt cave, 
 ```
 
 Le dépôt étant public, ces journaux le sont aussi (aucun cookie ni mot de passe n'y figure).
+
+## Notes Vivino depuis votre PC
+
+Vivino bloque les serveurs Streamlit Cloud (adresse américaine, robots détectés). La recherche se fait donc sur votre ordinateur (Windows) :
+
+**Une seule fois** : installer [Python](https://www.python.org/downloads/) (cocher « Add python.exe to PATH ») et Google Chrome, puis télécharger le dépôt (bouton vert *Code → Download ZIP*) et le décompresser.
+
+**À chaque mise à jour** :
+1. App → **Réglages → 💻 Notes Vivino depuis mon PC** → télécharger la liste.
+2. Double-cliquer sur **`Lancer_Vivino.bat`** (dans le dossier décompressé) et laisser tourner. Fermer la fenêtre n'est pas grave : relancer reprend où ça s'est arrêté.
+3. App → même section → importer `vivino_resultats.json` (créé dans Téléchargements).
+
+Les corrections manuelles et les notes déjà connues ne sont jamais écrasées par un résultat vide. Options avancées : `python vivino_local.py --visible --workers 3 --limit 5`.

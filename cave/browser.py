@@ -2,7 +2,7 @@
 # END-AUTO
 """Navigateur Chromium headless (Selenium)."""
 
-def make_driver(fast: bool = False):
+def make_driver(fast: bool = False, headless: bool = True):
     """
     ③ CORRIGÉ (indirectement) : les appelants initialisent désormais
     driver = None avant d'appeler make_driver(), ce qui évite le NameError
@@ -13,7 +13,8 @@ def make_driver(fast: bool = False):
     from selenium.webdriver.chrome.options import Options
     import os
     opts = Options()
-    for arg in ["--headless","--no-sandbox","--disable-dev-shm-usage",
+    for arg in (["--headless"] if headless else []) + [
+                "--no-sandbox","--disable-dev-shm-usage",
                 "--disable-gpu","--window-size=1280,900",
                 "--disable-blink-features=AutomationControlled"]:
         opts.add_argument(arg)
