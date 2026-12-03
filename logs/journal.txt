@@ -47,3 +47,27 @@ warn  vivino    [03/12 06:02:20] 🔍 [26/229] Château de Mercey, 2022 - Santen
 warn  vivino    [03/12 06:02:21] 🔍 [27/229] Le Coq - Vellas, 2024 - Pays d'Oc IGP - Roug — introuvable sur Vivino · 6.5 s
 warn  vivino    [03/12 06:02:31] 🧪 Diagnostic recherche vide n°4 : « Soutenons Nos Vignerons » · titre « Wines, above $0, rated 0 or more » · URL https://www.vivino.com/fr/explore?e=eJyzDc4vLUnNy88r1vbLL9YOy0zPSy0C8tSSK23TitSSbV1DgwD6Rg0W&search_term=Soutenons+Nos+V · 987 ko · 0 liens /w/ · 0 blocs vin · console : https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:512981 Uncaught Error: Minified React error #418; visit https://reactjs.o… for full errors and additional helpful warnings. | https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:512981 Uncaught Error: Minified React error #418; visit https://reactjs.o… for full errors and additional helpful warnings. | https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:587143 Uncaught Error: Minified React error #423; visit https://reactjs.o… for full errors and additional helpful warnings.
 warn  vivino    [03/12 06:02:32] 🧪 Diagnostic recherche vide n°5 : « Domaine Desprat Saint Verny Vignoble Volcanique "L » · titre « Wines, above $0, rated 0 or more » · URL https://www.vivino.com/fr/explore?e=eJwNx7EOQDAQBuCnYfkXaazd2ESE6F7NkUvqjqqhb8-3fbbT07MQOnqu5DOWfxmOkhQ4PkS3SHAagxe-X0Jl · 988 ko · 0 liens /w/ · 0 blocs vin · console : https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:512981 Uncaught Error: Minified React error #418; visit https://reactjs.o… for full errors and additional helpful warnings. | https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:512981 Uncaught Error: Minified React error #418; visit https://reactjs.o… for full errors and additional helpful warnings. | https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:587143 Uncaught Error: Minified React error #423; visit https://reactjs.o… for full errors and additional helpful warnings.
+warn  vivino    [03/12 06:02:41] 🧪 Diagnostic recherche vide n°6 : « soutenons nos vignerons » · titre « Wines, above $0, rated 0 or more » · URL https://www.vivino.com/fr/explore?e=eJyzLc4vLUnNy88r1s7LL9Yuy0zPSy0C8tSSK23TitSSbV1DgwAEdQ12&search_term=soutenons+nos+v · 987 ko · 0 liens /w/ · 0 blocs vin
+warn  vivino    [03/12 06:02:45] 🔍 [28/229] Domaine Desprat Saint Verny Vignoble Volcani — introuvable sur Vivino · 24.3 s
+warn  vivino    [03/12 06:02:51] 🔍 [29/229] Soutenons Nos Vignerons - Côtes du Rhône AOP — introuvable sur Vivino · 31.2 s
+warn  vivino    [03/12 06:02:55] 🔍 [30/229] Réserve de l'Herré - Malbec, 2022 - Pays d'O — introuvable sur Vivino · 9.6 s
+warn  vivino    [03/12 06:02:59] 🔍 [31/229] Ambrine, 2024 - Pic-Saint-Loup AOP - Rouge - — introuvable sur Vivino · 7.4 s
+warn  vivino    [03/12 06:03:02] 🔍 [32/229] Château Brunely, 2023 - Vacqueyras AOP - Rou — introuvable sur Vivino · 7.0 s
+warn  vivino    [03/12 06:03:07] 🔍 [33/229] Les Terrasses, Jean-Luc Jamet, 2020 - Côte-R — introuvable sur Vivino · 7.4 s
+warn  vivino    [03/12 06:03:11] 🔍 [34/229] HOMMAGE DU RHONE BIO, 2024 - Côtes du Rhône  — introuvable sur Vivino · 8.8 s
+warn  vivino    [03/12 06:03:15] 🔍 [35/229] Réserve du Président, 2023 - Vin de Corse ou — introuvable sur Vivino · 7.8 s
+warn  vivino    [03/12 06:03:16] 🔍 [36/229] Labouré Roi, 2022 - Gevrey-Chambertin AOP -  — introuvable sur Vivino · 5.6 s
+warn  vivino    [03/12 06:03:23] 🔍 [37/229] Les Garrigues - Jean Claude Mas, 2024 - Pays — introuvable sur Vivino · 7.1 s
+warn  vivino    [03/12 06:03:23] 🔍 [38/229] Clos de los Siete, ARGENTINE - Rouge -  75 c — introuvable sur Vivino · 8.9 s
+warn  vivino    [03/12 06:03:29] ⚠️ [39/229] Laboure roi, 2023 - Nuits Saint Georges AOP  — correspondance peu sûre, à vérifier : ★ 3.9 · 304 avis · confiance 48% · millésime ≠ (Vivino 2024, Leclerc 2023) · 6.1 s
+warn  vivino    [03/12 06:03:30] 🔍 [40/229] Antonin rodet, 2022 - Rully AOP - Rouge - 75 — introuvable sur Vivino · 7.1 s
+warn  vivino    [03/12 06:03:35] 🔍 [41/229] Moillard  Vieilles Vignes, 2023 - Nuits Sain — introuvable sur Vivino · 5.7 s
+warn  vivino    [03/12 06:03:38] 🔍 [42/229] Domaine Morion, 2023 - Saint-Joseph AOP - Ro — introuvable sur Vivino · 7.2 s
+warn  vivino    [03/12 06:03:42] 🔍 [43/229] Héritiers Saint Abel, 2023 - Bourgogne Pinot — introuvable sur Vivino · 6.9 s
+warn  vivino    [03/12 06:03:46] 🔍 [44/229] Punta de Flechas, 2023 - Valle de Uco, Argen — introuvable sur Vivino · 8.2 s
+warn  vivino    [03/12 06:03:53] ⚠️ [45/229] Famille Raymond - Nos Racines BIO, 2022 - Bo — correspondance peu sûre, à vérifier : ★ 3.8 · 188 avis · confiance 50% · millésime ✓ (Vivino 2022, Leclerc 2022) · 7.4 s
+warn  vivino    [03/12 06:03:53] 🔍 [46/229] Cave du Perreon, 2025 - Beaujolais villages  — introuvable sur Vivino · 11.2 s
+warn  vivino    [03/12 06:04:00] 🔍 [47/229] Domaine de la Tour Penedesses BIO, 2022 - La — introuvable sur Vivino · 6.7 s
+warn  vivino    [03/12 06:04:08] 🔍 [48/229] La Petite Moussiere, 2021 - Sancerre AOP - R — introuvable sur Vivino · 8.0 s
+warn  vivino    [03/12 06:04:13] 🔍 [49/229] Jean-Philippe Marchand Les Perrières, 2018 - — introuvable sur Vivino · 4.8 s
+warn  vivino    [03/12 06:04:17] 🔍 [50/229] Domaine François Lurton 1+1+1 BIO 2024 - Vin — introuvable sur Vivino · 23.4 s
