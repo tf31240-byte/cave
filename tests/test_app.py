@@ -1053,3 +1053,26 @@ def test_fetch_vivino_records_search_diagnostics(ns, monkeypatch):
     info = viv.last_search_diag()
     assert info["searches"] and info["searches"][0]["n"] == 1 and info["searches"][0]["src"] == "http"
     assert "chateau portal" in info["searches"][0]["top"][0]
+
+
+def test_wrong_colour_candidates_are_penalised(ns):
+    choose = ns["choose_best_vivino_candidate"]
+    mk = lambda slug_t, **k: {"url": f"https://www.vivino.com/FR/fr/{slug_t.replace(' ', '-')}/w/1", "title": slug_t,
+                              "slug_title": slug_t, "year": 2022, "rating": 4.0, "ratings_count": 10, **k}
+    white, red = mk("chateau exemple blanc"), mk("chateau exemple rouge")
+    best, _ = choose("chateau exemple", 2022, [white, red], slug="vins-rouges")
+    assert best is red
+    best, _ = choose("chateau exemple", 2022, [red, white], slug="vins-blancs")
+    assert best is white
+    # type lu dans la carte (classe wine-type)
+    w2, r2 = mk("domaine truc", type_id=2), mk("domaine truc 2", type_id=1)
+    best, _ = choose("domaine truc", 2022, [w2, r2], slug="vins-rouges")
+    assert best is r2
+    best, sc = choose("domaine truc", 2022, [w2], slug="vins-rouges")     # seul candidat = mauvaise couleur
+    assert best is None
+
+
+def test_card_type_id_is_read_from_markup(ns):
+    html = ('<div class="wineCard__wineCardContent"><div class="bottleShot__wine-type2-3_3Sv wineCard__bottleShot"></div>'
+            '<a href="/FR/fr/x-blanc/w/5?year=2022">X blanc 2022</a></div>')
+    assert ns["vivino_candidates_from_search"](html)[0]["type_id"] == 2

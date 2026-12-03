@@ -465,6 +465,36 @@ def _slug_title(href: str) -> str:
     return m.group(1).replace("-", " ") if m else ""
 
 
+_COLOR_RED_RE   = re.compile(r"\b(rouge|red|rosso|tinto)\b")
+_COLOR_WHITE_RE = re.compile(r"\b(blanc|white|bianco|blanco|weiss)\b")
+
+
+def _card_type_id(a) -> int | None:
+    """Type de vin (1 rouge, 2 blanc, 3 mousseux, 4 rosé…) lu dans la carte HTML : classe « wine-type<N> »."""
+    card = a.find_parent(class_=re.compile(r"wineCard")) or a.parent
+    for _ in range(3):
+        if card is None:
+            break
+        el = card.find(class_=re.compile(r"wine-type\d"))
+        if el is not None:
+            m = re.search(r"wine-type(\d+)", " ".join(el.get("class", [])))
+            if m:
+                return int(m.group(1))
+        card = card.parent
+    return None
+
+
+def _color_conflict(slug: str, query: str, text: str) -> bool:
+    """Candidat d'une autre couleur que le rayon (rouge ↔ blanc) d'après son titre, sauf si le nom Leclerc
+    porte lui-même ce mot (ex. « Château Blanc »)."""
+    q, t = _norm_ascii(query), _norm_ascii(text)
+    if slug == "vins-rouges":
+        return bool(_COLOR_WHITE_RE.search(t)) and not _COLOR_RED_RE.search(t) and not _COLOR_WHITE_RE.search(q)
+    if slug == "vins-blancs":
+        return bool(_COLOR_RED_RE.search(t)) and not _COLOR_WHITE_RE.search(t) and not _COLOR_RED_RE.search(q)
+    return False
+
+
 def vivino_candidates_from_search(html: str, max_candidates: int = VIVINO_CANDIDATES_MAX) -> list[dict]:
     """
     Retourne plusieurs candidats depuis la page de recherche Vivino.
@@ -530,6 +560,7 @@ def vivino_candidates_from_search(html: str, max_candidates: int = VIVINO_CANDID
             "slug_title": _slug_title(href),   # « chateau gazin pomerol » : propre, sans bruit de carte
             "rating": _rating,          # None si absent de la page
             "ratings_count": _count,
+            "type_id": _card_type_id(a),   # None si la carte ne l'indique pas
         })
         if len(out) >= max_candidates:
             break
@@ -639,6 +670,15 @@ def choose_best_vivino_candidate(
                 expected_slug = _VIVINO_TYPE_TO_SLUG.get(viv_type, "")
                 if expected_slug and expected_slug != slug:
                     score -= 0.75
+
+        # ── Couleur incohérente avec le rayon (cartes de page, sans « record » API) ──
+        _ctype = c.get("type_id")
+        if _ctype:
+            _exp = _VIVINO_TYPE_TO_SLUG.get(_ctype, "")
+            if _exp and _exp != slug:
+                score -= 0.75
+        elif _color_conflict(slug, query, f"{c.get('title', '')} {c.get('slug_title', '')}"):
+            score -= 0.50
 
         # ── Boost région Vivino exacte ──────────────────────────────────────
         if region_norm and c.get("record"):
