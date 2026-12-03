@@ -1,176 +1,150 @@
 {
- "slug": "vins-mousseux-et-petillants",
+ "slug": "vins-rouges",
  "ok": true,
- "total": 40,
- "available": 15,
+ "total": 617,
+ "available": 233,
  "new": [
   {
-   "name": "Pack WOODSTOCK Bois bûche 30cm ballot 2000 dm3 + 2 sacs bois d'allumage + 2 boîtes d'allum'express",
-   "price": 399.0
+   "name": "Saumur Champigny Charles de Villeneuve, 2024 - Saumur-Champigny AOP - Rouge - 75 cl",
+   "price": 6.0
   },
   {
-   "name": "Radiateur électrique à inertie sèche céramique 1000w verre glass - BAT-HT10HB - Kalia",
-   "price": 87.16
+   "name": "Château Marquis de Terme, 2024 - Margaux AOP - Rouge - 75 cl",
+   "price": 29.95
   },
   {
-   "name": "radiateur électrique bestherm irina 2000w blanc",
-   "price": 119.0
-  },
-  {
-   "name": "02ssam321 - Radiateur Sèche-serviettes Lames Plates - 750w - Thermostat électronique",
-   "price": 179.99
-  },
-  {
-   "name": "WOODSTOCK BOIS GRANULES - Palette de 66 Sacs de 15 kg",
-   "price": 449.0
-  },
-  {
-   "name": "Convecteur aluminium,Noir, 1500W OCE-F01-1500",
-   "price": 239.0
-  },
-  {
-   "name": "Radiateur électrique céramique 1000w poas - BAT-HT10PZ - Kalia",
-   "price": 73.59
-  },
-  {
-   "name": "Barbie-Coffret Camping-Car de Rêve-avec plus de 60 accessoires",
-   "price": 76.9
-  },
-  {
-   "name": "Vélo enfant - Modèle 10\" Pat Patrouille pour enfant de 75/90 cm avec stabilisateurs - 1 frein - Plaque décorative avant",
-   "price": 89.95
-  },
-  {
-   "name": "Kinderkraft vélo d'équilibre TOVE (beige)",
-   "price": 44.9
-  },
-  {
-   "name": "Portique de jeu en métal Kylian - 4 agrès - Vert",
-   "price": 239.0
-  },
-  {
-   "name": "Elephanteau 1 2 3 Suis Moi",
-   "price": 29.9
-  },
-  {
-   "name": "RCB Moto Électrique pour Enfants - Trois modes de vitesse - Batterie 36V/5.2AH Rouge",
-   "price": 249.99
-  },
-  {
-   "name": "Croque Carotte",
-   "price": 18.9
-  },
-  {
-   "name": "Vélo enfant - Modèle 12\" Fille \"Pink Bloom\"  pour enfant de 3 à 5 ans avec stabilisateurs à molettes - Porte poupée - Panier avant - 1 frein",
-   "price": 89.95
+   "name": "Château Léoville Poyferré, 2023 - Saint-Julien AOP - Rouge - 75 cl",
+   "price": 75.0
   }
  ],
  "removed": [
   {
-   "name": "PACK Samsung Tablette Galaxy Tab S6 Lite 10,4\" | 64Go | 4Go RAM + Enceinte JBL GO 4 noire",
-   "price": 259.0
+   "name": "Aurèle Leduc, 2025 - Bourgogne Hautes-Côtes de Beaune AOP - Rouge - 75 cl",
+   "price": 9.95
   },
   {
-   "name": "Apple iPhone 15 128GB 6.1\" Black ITA MTP03QL/A",
-   "price": 586.99
+   "name": "Château Vaugelas, 2023 - Corbières AOP - Rouge - 75 cl",
+   "price": 5.66
   },
   {
-   "name": "Champagne Charles de Cazanove - Brut Blanc de Noirs - 75 cl",
-   "price": 33.9
+   "name": "La vieille eglise reserve, 2023 - Côtes du Marmandais AOP - Rouge - 75 cl",
+   "price": 4.48
   },
   {
-   "name": "PC Gamer Nitropc Pack Bronze Noir – R5 5655G, Radeon Graphics, 16GB DDR4, 512Go SSD, Win11 PRO, Accessoires+ Nitropc Flare 24\" FullHD 165Hz IPS– Prêt à jouer",
-   "price": 729.99
+   "name": "Château Camplazens Bacchus, 2022 - La Clape AOP - Rouge - 75 cl",
+   "price": 11.81
   },
   {
-   "name": "Monster Hunter Wilds (PS5)",
-   "price": 28.21
+   "name": "Château marion d'audren, 2025 - Lussac-Saint-Emilion AOP - Rouge - 75 cl",
+   "price": 5.95
   },
   {
-   "name": "EMMA | Matelas Original Lite+ 80x200 cm | Ressorts + Mousse à Mémoire de Forme | Housse Plus Respirante| Confort 5 couches 22cm",
-   "price": 232.05
-  },
-  {
-   "name": "Compresseur silencieux 100 litres 3cv 67 dB débit aspiré 370L/min - débit restitué 260 L/min à 7 bar réf SIL1003 PRODIF",
-   "price": 459.0
-  },
-  {
-   "name": "Nettoyeur de sols à main sans fil  - FC7BLANC - karcher",
-   "price": 269.99
-  },
-  {
-   "name": "Mercedes-AMG F1 W14 E Performance",
-   "price": 0.0
-  },
-  {
-   "name": "Matelas 1 place avec pompe éléctrique - Sélection d'Experts- Woodsun",
-   "price": 39.9
-  },
-  {
-   "name": "Corde à sauter - Sélection d'Experts - Woodsun",
-   "price": 0.0
-  },
-  {
-   "name": "Matelas 2 places - Sélection d'Experts - Woodsun",
-   "price": 23.9
-  },
-  {
-   "name": "Elastique de tonification - Sélection d'Experts - Woodsun",
-   "price": 0.0
-  },
-  {
-   "name": "Matelas 2 places pompe à pied intégrée - Sélection d'Experts- Woodsun",
-   "price": 25.9
-  },
-  {
-   "name": "Tapis de sol fitness - Sélection d'Experts - Woodsun",
-   "price": 0.0
-  },
-  {
-   "name": "Matelas 1 place - Sélection d'Experts- Woodsun",
-   "price": 0.0
-  },
-  {
-   "name": "Lot de 2 haltères 1kg - Sélection d'Experts - Woodsun",
-   "price": 0.0
-  },
-  {
-   "name": "Elem Technic THE800RH taille-haie électrique 710 W 5 kg",
-   "price": 39.5
-  },
-  {
-   "name": "Lot de 4 chaises de jardin empilables, fauteuil de terrasse confortable avec accoudoirs dossier (gris,4)",
-   "price": 105.99
-  },
-  {
-   "name": "Composteur Compost'éco Noir 350 L",
+   "name": "Château Haut Marbuzet, 2024 - Saint-Estèphe AOP - Rouge - 75 cl",
    "price": 29.9
   },
   {
-   "name": "Abri de jardin métal \"Rosas\" - 4,07 M² - Vert",
-   "price": 229.0
+   "name": "Les Fiefs d'Aupenac, 2023 - Saint-Chinian-Roquebrun AOP - Rouge - 75 cl",
+   "price": 9.2
   },
   {
-   "name": "Barbecue gaz Weber - Spirit II E-210 GBS",
-   "price": 369.0
+   "name": "Château La Gaffelière, 2023 - Saint-Emilion Grand Cru AOP - Rouge - 75 cl",
+   "price": 64.0
   },
   {
-   "name": "Banc de jardin extérieur pour 2-3 personnes, banquette de parc en métal avec dossier haut noir",
-   "price": 86.99
+   "name": "Château Grand-Puy Ducasse, 2022 - Pauillac AOP - Rouge - 75 cl",
+   "price": 45.0
   },
   {
-   "name": "Tronçonneuse thermique 58cc - TRT5850CH-2CFR - Elem Garden",
-   "price": 90.5
+   "name": "Etienne foillard vigneron, 2025 - Régnié AOP - Rouge - 75 cl",
+   "price": 6.9
   },
   {
-   "name": "Tondeuse à Gazon Thermique FUXTEC 146 cm³ 46 cm – Poussée, Bac 50L – Modèle FX-RM4646ECO 3,5 CV",
-   "price": 229.0
+   "name": "Le Carron, Patrick Hudelot, 2025 - Gevrey-Chambertin AOP - Rouge - 75 cl",
+   "price": 31.0
+  },
+  {
+   "name": "Domaine brunely, 2022 - Cairanne AOP - Rouge - 75 cl",
+   "price": 9.6
   }
  ],
- "back": [],
- "price_changes": [],
- "fetched": 15,
- "secs": 25.8,
- "saved_at": 1796165132.5073564,
- "run": "catalogue-20261201-224506"
+ "back": [
+  {
+   "name": "Les Vignes du Vent Index 38, 2022 - Vin de France - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "Château Trotte Vieille, 2023 - Saint-Emilion Grand Cru AOP - Rouge - 75 cl",
+   "price": 75.95
+  },
+  {
+   "name": "Château Millegrand, 2023 - Minervois AOP - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "Apéro'nautes 2024 - Madiran AOP - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "La vicomte, 2025 - Pays d'Oc IGP - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "Next Génération, 2023 - Bordeaux AOP - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "Château Gruaud Larose BIO, 2022 - Saint-Julien AOP - Rouge - 75 cl",
+   "price": 0.0
+  },
+  {
+   "name": "Cave de Roquebrun Les Grandes Saint-Martin, 2022 - Saint-Chinian AOP - Rouge - 75 cl",
+   "price": 0.0
+  }
+ ],
+ "price_changes": [
+  {
+   "name": "Les Vignes du Vent Index 38, 2022 - Vin de France - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 8.33
+  },
+  {
+   "name": "Château Trotte Vieille, 2023 - Saint-Emilion Grand Cru AOP - Rouge - 75 cl",
+   "old": 75.95,
+   "new": 74.0
+  },
+  {
+   "name": "Château Millegrand, 2023 - Minervois AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 5.95
+  },
+  {
+   "name": "Apéro'nautes 2024 - Madiran AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 6.95
+  },
+  {
+   "name": "La vicomte, 2025 - Pays d'Oc IGP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 3.5
+  },
+  {
+   "name": "Next Génération, 2023 - Bordeaux AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 4.7
+  },
+  {
+   "name": "Château Gruaud Larose BIO, 2022 - Saint-Julien AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 95.0
+  },
+  {
+   "name": "Cave de Roquebrun Les Grandes Saint-Martin, 2022 - Saint-Chinian AOP - Rouge - 75 cl",
+   "old": 0.0,
+   "new": 7.58
+  }
+ ],
+ "fetched": 233,
+ "secs": 21.7,
+ "saved_at": 1796332231.0890527,
+ "run": "catalogue-20261203-211009"
 }
