@@ -221,3 +221,28 @@ warn  vivino    [03/12 06:34:01] ⚠️ [197/229] Famille Raymond - Nos Racines 
 warn  vivino    [03/12 06:34:07] 🔍 [198/229] Tutiac, 2023 - Côtes de Bourg AOP - Rouge -  — introuvable sur Vivino · 22.2 s
 ok    vivino    [03/12 06:34:15] ✅ [199/229] Branaire ducru, 2020 - Saint-Julien AOP - Ro — ★ 4.1 · 180 avis · confiance 69% · millésime ✓ (Vivino 2020, Leclerc 2020) · 14.7 s
 warn  vivino    [03/12 06:34:20] 🔍 [200/229] Chemin St-Jacques, 2022 - Fronton AOP - Roug — introuvable sur Vivino · 12.9 s
+ok    vivino    [03/12 06:34:30] ✅ [201/229] Château Grand-Puy Ducasse, 2022 - Pauillac A — ★ 3.9 · 192 avis · confiance 79% · millésime ≠ (Vivino 2021, Leclerc 2022) · 10.1 s
+warn  vivino    [03/12 06:34:34] 🔍 [202/229] Domaine brunely, 2023 - Vacqueyras AOP - Rou — introuvable sur Vivino · 18.1 s
+warn  vivino    [03/12 06:34:41] 🔍 [203/229] Château Dassault, 2022 - Saint-Emilion Grand — introuvable sur Vivino · 6.9 s
+ok    vivino    [03/12 06:34:46] ✅ [204/229] Château Malescot Saint-Exupéry, 2022 - Marga — ★ 4.2 · 122 avis · confiance 83% · millésime ✓ (Vivino 2022, Leclerc 2022) · 5.4 s
+ok    vivino    [03/12 06:34:50] ✅ [205/229] Domaine vincent paris, 2023 - Cornas AOP - R — ★ 4.0 · 186 avis · confiance 104% · millésime ✓ (Vivino 2023, Leclerc 2023) · 3.7 s
+warn  vivino    [03/12 06:35:03] 🔍 [206/229] Etienne foillard vigneron, 2025 - Régnié AOP — introuvable sur Vivino · 31.9 s
+warn  vivino    [03/12 06:35:06] 🔍 [207/229] Puech haut, 2022 - Pic-Saint-Loup IGP - Roug — introuvable sur Vivino · 16.5 s
+warn  vivino    [03/12 06:35:15] 🔍 [208/229] Next Génération, 2023 - Bordeaux AOP - Rouge — introuvable sur Vivino · 12.7 s
+warn  vivino    [03/12 06:35:37] ⚠️ [209/229] Gérard bertrand, 2024 - Minervois la Liviniè — correspondance peu sûre, à vérifier : ★ 3.9 · 464 avis · confiance 49% · millésime ≠ (Vivino 2025, Leclerc 2024) · 21.8 s
+warn  vivino    [03/12 06:35:39] 🔍 [210/229] Quinta Da Plansel, 2024 Vin de l'union Europ — introuvable sur Vivino · 32.8 s
+warn  vivino    [03/12 06:35:56] ⚠️ [211/229] Domaine Brunely, 2023 - Côtes du Rhône AOP - — non trouvé cette fois, ancienne note conservée · 18.7 s
+ok    vivino    [03/12 06:36:16] ✅ [212/229] Château Gruaud Larose BIO, 2022 - Saint-Juli — ★ 4.3 · 118 avis · confiance 72% · millésime ✓ (Vivino 2022, Leclerc 2022) · 36.9 s
+warn  vivino    [03/12 06:36:17] 🔍 [213/229] Domaine gille, 2023 - Nuits Saint Georges AO — introuvable sur Vivino · 21.3 s
+ok    vivino    [03/12 06:36:39] ✅ [214/229] Château Lynch Moussas, 2022 - Pauillac AOP - — ★ 4.0 · 104 avis · confiance 68% · millésime ✓ (Vivino 2022, Leclerc 2022) · 22.1 s
+ok    vivino    [03/12 06:36:51] ✅ [215/229] Confidences de Prieuré Lichine, 2016 - Marga — ★ 4.0 · 1 160 avis · confiance 92% · millésime ✓ (Vivino 2016, Leclerc 2016) · 12.1 s
+warn  vivino    [03/12 06:36:52] 🔍 [216/229] Cave de Roquebrun Les Grandes Saint-Martin,  — introuvable sur Vivino · 35.8 s
+warn  vivino    [03/12 06:37:08] 🔍 [217/229] Holden, 2022 - Haut-Médoc AOP - Rouge - 75 c — introuvable sur Vivino · 17.5 s
+warn  vivino    [03/12 06:37:13] 🔍 [218/229] Château des 2 rocs BIO, 2022 - Languedoc Cab — introuvable sur Vivino · 20.8 s
+warn  vivino    [03/12 06:37:29] 🔍 [219/229] Courant libre, 2025 - Bordeaux AOP - Rouge - — introuvable sur Vivino · 20.7 s
+warn  vivino    [03/12 06:37:35] 🔍 [220/229] Promenons nous dans les bois, 2024 - Pays d' — introuvable sur Vivino · 21.9 s
+ok    vivino    [03/12 06:37:48] ✅ [221/229] Bouchard aine & fils, 2024 - Vin de France - — ★ 3.7 · 107 avis · confiance 79% · millésime ✓ (Vivino 2024, Leclerc 2024) · 13.3 s
+warn  vivino    [03/12 06:37:50] 🔍 [222/229] Le Carron, Patrick Hudelot, 2025 - Gevrey-Ch — introuvable sur Vivino · 20.2 s
+ok    vivino    [03/12 06:38:00] ✅ [223/229] Petit Smith Haut Lafitte, 2022 - Pessac-Léog — ★ 4.0 · 441 avis · confiance 75% · millésime ≠ (Vivino 2021, Leclerc 2022) · 10.6 s
+warn  vivino    [03/12 06:38:05] ⚠️ [224/229] Domaine Brunely, 2023 - Gigondas AOP - Rouge — non trouvé cette fois, ancienne note conservée · 16.6 s
+warn  vivino    [03/12 06:38:33] 🔍 [225/229] Domaine brunely, 2022 - Cairanne AOP - Rouge — introuvable sur Vivino · 28.5 s
