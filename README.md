@@ -152,9 +152,13 @@ Le dépôt étant public, ces journaux le sont aussi (aucun cookie ni mot de pas
 
 ## Notes Vivino depuis votre PC
 
-Vivino bloque les serveurs Streamlit Cloud (adresse américaine, robots détectés : HTTP 403, aucun vin affiché). La recherche se fait donc sur votre ordinateur :
+Vivino bloque les serveurs Streamlit Cloud (adresse américaine, robots détectés). La recherche se fait donc sur votre ordinateur (Windows) :
 
-1. App → **Réglages → 💻 Notes Vivino depuis mon PC** → télécharger `vivino_a_chercher.json`.
-2. Une fois : installer Python 3.10+ et Google Chrome, récupérer le dépôt (`git clone https://github.com/tf31240-byte/cave` ou « Download ZIP »), puis dans le dossier : `pip install -r requirements.txt`.
-3. Lancer : `python vivino_local.py vivino_a_chercher.json` (ajoutez `--visible` pour voir Chrome, `--workers 2` pour aller plus vite). Ctrl+C puis relance = reprise là où le script s'est arrêté.
-4. App → même section → importer `vivino_resultats.json`. Les corrections manuelles et les notes déjà connues ne sont jamais écrasées par un résultat vide.
+**Une seule fois** : installer [Python](https://www.python.org/downloads/) (cocher « Add python.exe to PATH ») et Google Chrome, puis télécharger le dépôt (bouton vert *Code → Download ZIP*) et le décompresser.
+
+**À chaque mise à jour** :
+1. App → **Réglages → 💻 Notes Vivino depuis mon PC** → télécharger la liste.
+2. Double-cliquer sur **`Lancer_Vivino.bat`** (dans le dossier décompressé) et laisser tourner. Fermer la fenêtre n'est pas grave : relancer reprend où ça s'est arrêté.
+3. App → même section → importer `vivino_resultats.json` (créé dans Téléchargements).
+
+Les corrections manuelles et les notes déjà connues ne sont jamais écrasées par un résultat vide. Options avancées : `python vivino_local.py --visible --workers 3 --limit 5`.

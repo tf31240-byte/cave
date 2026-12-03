@@ -1025,3 +1025,19 @@ def test_settings_screen_has_pc_section(app_test):
     _go(app_test, SCREENS[2])
     _assert_ok(app_test)
     assert "Notes Vivino depuis mon PC" in " ".join(m.value for m in app_test.markdown)
+
+
+def test_vivino_local_finds_list_in_downloads(ns, monkeypatch, tmp_path):
+    import json, sys, importlib, pathlib
+    import cave.vivino as viv, cave.browser as br
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+    local = importlib.import_module("vivino_local")
+    dl = tmp_path / "Downloads"; dl.mkdir()
+    (dl / "vivino_a_chercher.json").write_text(json.dumps(
+        {"wines": [{"slug": "vins-rouges", "name": "Vin Z Bordeaux", "vintage": None}]}), encoding="utf-8")
+    monkeypatch.setattr(pathlib.Path, "home", classmethod(lambda cls: tmp_path))
+    monkeypatch.setattr(viv, "fetch_vivino", lambda *a, **k: {"rating": 3.5, "ratings_count": 5, "vivino_url": ""})
+    monkeypatch.setattr(br, "make_driver", lambda **k: object())
+    monkeypatch.setattr(sys, "argv", ["vivino_local.py"])
+    assert local.main() == 0
+    assert (dl / "vivino_resultats.json").exists()

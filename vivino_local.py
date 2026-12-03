@@ -3,14 +3,14 @@
 
 Pourquoi : depuis les serveurs Streamlit Cloud, Vivino répond 403 / n'affiche aucun vin.
 
-Utilisation :
-  1. Dans l'app : Réglages → « Notes Vivino depuis mon PC » → télécharger  vivino_a_chercher.json
-  2. Installer une fois :  pip install -r requirements.txt     (Python 3.10+ et Google Chrome requis)
-  3. Lancer :              python vivino_local.py vivino_a_chercher.json
-     (option --visible pour voir la fenêtre Chrome ; --workers 2 pour aller plus vite)
-  4. Dans l'app : Réglages → « Notes Vivino depuis mon PC » → importer  vivino_resultats.json
+En 3 gestes (Windows) :
+  1. App → Réglages → « Notes Vivino depuis mon PC » → télécharger la liste.
+  2. Double-cliquer sur  Lancer_Vivino.bat  (il installe ce qu'il faut et trouve tout seul la liste
+     dans Téléchargements ; il crée  vivino_resultats.json  au même endroit).
+  3. App → même section → importer  vivino_resultats.json.
 
-Le script peut être interrompu (Ctrl+C) et relancé : il reprend là où il s'est arrêté.
+Ligne de commande : python vivino_local.py [liste.json] [--visible] [--workers 2] [--limit N]
+Le script peut être interrompu (Ctrl+C / fenêtre fermée) et relancé : il reprend où il s'est arrêté.
 """
 import argparse
 import json
@@ -31,9 +31,9 @@ def _save(path: Path, results: list) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("todo", help="vivino_a_chercher.json téléchargé depuis l'app")
-    ap.add_argument("-o", "--output", default="vivino_resultats.json")
-    ap.add_argument("--workers", type=int, default=1, help="navigateurs en parallèle (1 à 3)")
+    ap.add_argument("todo", nargs="?", help="vivino_a_chercher.json (par défaut : le plus récent de Téléchargements)")
+    ap.add_argument("-o", "--output", help="défaut : vivino_resultats.json à côté de la liste")
+    ap.add_argument("--workers", type=int, default=2, help="navigateurs en parallèle (1 à 3)")
     ap.add_argument("--visible", action="store_true", help="afficher la fenêtre Chrome")
     ap.add_argument("--limit", type=int, default=0, help="ne traiter que N vins (test)")
     args = ap.parse_args()
@@ -41,8 +41,18 @@ def main() -> int:
     from cave.browser import LazyDriver, make_driver
     from cave.vivino import build_query, extract_region, fetch_vivino
 
-    todo = json.loads(Path(args.todo).read_text(encoding="utf-8"))["wines"]
-    out = Path(args.output)
+    if args.todo:
+        todo_path = Path(args.todo)
+    else:
+        found = sorted((Path.home() / "Downloads").glob("vivino_a_chercher*.json"), key=lambda p: p.stat().st_mtime)
+        if not found:
+            print("Aucune liste trouvée dans Téléchargements : téléchargez d'abord « vivino_a_chercher.json » "
+                  "depuis l'app (Réglages → Notes Vivino depuis mon PC).")
+            return 1
+        todo_path = found[-1]
+    print(f"Liste : {todo_path}", flush=True)
+    todo = json.loads(todo_path.read_text(encoding="utf-8"))["wines"]
+    out = Path(args.output) if args.output else todo_path.with_name("vivino_resultats.json")
     results: list = []
     if out.exists():
         results = json.loads(out.read_text(encoding="utf-8")).get("results", [])

@@ -1014,7 +1014,8 @@ def _pc_section() -> None:
     st.markdown(f"**1. Vins à chercher : {n}** (disponibles, sans note ni lien Vivino)")
     st.download_button("📥 Télécharger vivino_a_chercher.json", json.dumps(todo, ensure_ascii=False),
                        file_name="vivino_a_chercher.json", mime="application/json", disabled=not n, key="dl_todo")
-    st.markdown("**2.** Sur votre PC : `python vivino_local.py vivino_a_chercher.json`")
+    st.markdown("**2.** Sur votre PC : double-cliquez sur `Lancer_Vivino.bat` (dossier du dépôt, voir le README). "
+                "Il trouve la liste tout seul dans Téléchargements.")
     up = st.file_uploader("**3. Importer vivino_resultats.json**", type="json", key="up_res")
     if up is not None and st.button("📤 Importer les notes", key="imp_res"):
         try:
