@@ -1,11 +1,11 @@
 {
- "publie_le": "2026-12-03 06:34:20",
- "raison": "Vivino en cours (200/229)",
- "memoire_mo": 296.7,
- "processus_chromium": 13,
+ "publie_le": "2026-12-03 06:38:34",
+ "raison": "Vivino en cours (225/229)",
+ "memoire_mo": 318.6,
+ "processus_chromium": 20,
  "streamlit": "1.68.0",
  "fichiers_cache": {
-  "job_state.json": 460,
+  "job_state.json": 461,
   "leclerc_vins-blancs.json": 260127,
   "leclerc_vins-mousseux-et-petillants.json": 20256,
   "leclerc_vins-roses.json": 91120,
@@ -15,6 +15,6 @@
   "vivino_vins-blancs.json": 173794,
   "vivino_vins-mousseux-et-petillants.json": 8148,
   "vivino_vins-roses.json": 84314,
-  "vivino_vins-rouges.json": 252115
+  "vivino_vins-rouges.json": 280835
  }
 }
