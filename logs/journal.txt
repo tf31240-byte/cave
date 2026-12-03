@@ -1,123 +1,13 @@
-info  vivino    [02/12 21:12:31] ▶️ Début : notes Vivino — compléter les manquants
-info  vivino    [02/12 21:12:31] 🔍 229/614 vins sans données Vivino…
-info  vivino    [02/12 21:12:31] 🌐 Selenium ×2 workers — 229 vins…
-warn  vivino    [02/12 21:12:32] 🌐 Lecture HTTP Vivino n°1 « Hospices de beaujeu 2024 » : HTTP 403 · 0 ko · ? candidats (blocage ou page non rendue)
-warn  vivino    [02/12 21:12:32] 🌐 Lecture HTTP Vivino n°2 « Terroir daronton 2024 » : HTTP 403 · 0 ko · ? candidats (blocage ou page non rendue)
-warn  vivino    [02/12 21:12:41] 🌐 Lecture HTTP Vivino n°3 « hospices de beaujeu 2024 » : HTTP 403 · 0 ko · ? candidats (blocage ou page non rendue)
-warn  vivino    [02/12 21:12:43] 🌐 Lecture HTTP de Vivino abandonnée après 4 échecs → navigateur
-warn  vivino    [02/12 21:12:43] 🌐 Lecture HTTP Vivino n°4 « terroir daronton 2024 » : HTTP 403 · 0 ko · ? candidats (blocage ou page non rendue)
-warn  vivino    [02/12 21:12:47] 🔍 [1/229] Terroir daronton, 2024 - Ventoux AOP - Rouge — introuvable sur Vivino · 15.5 s
-warn  vivino    [02/12 21:12:49] 🔍 [2/229] Hospices de beaujeu, 2024 - Juliénas AOP - R — introuvable sur Vivino · 17.3 s
-warn  vivino    [02/12 21:13:06] 🔍 [3/229] Les 3 terroirs, 2023 - Bourgueil AOP - Rouge — introuvable sur Vivino · 16.5 s
-warn  vivino    [02/12 21:13:06] 🔍 [4/229] CHATEAU DE RUTH, 2024 - Côtes du Rhône AOP - — introuvable sur Vivino · 18.6 s
-warn  vivino    [02/12 21:13:26] 🔍 [5/229] Liane Expression, 2024 - Saint Nicolas de Bo — introuvable sur Vivino · 20.1 s
-warn  vivino    [02/12 21:13:45] 🔍 [6/229] Château des Fontanelles, 2022 - Cahors AOP - — introuvable sur Vivino · 37.5 s
-warn  vivino    [02/12 21:13:52] 🔍 [7/229] Laurent Brotte Les Grands Mûriers, 2023 - Cô — introuvable sur Vivino · 26.1 s
-warn  vivino    [02/12 21:13:57] 🔍 [8/229] FONJOYA, 2024 - Saint-Guilhem le Désert IGP  — introuvable sur Vivino · 14.0 s
-warn  vivino    [02/12 21:14:13] 🔍 [9/229] Les Auzières BIO, 2024 - Côtes du Rhône Vill — introuvable sur Vivino · 21.3 s
-warn  vivino    [02/12 21:14:20] 🔍 [10/229] Vignoble Roy, Petits Rangs, 2023 - Valençay  — introuvable sur Vivino · 21.6 s
-warn  vivino    [02/12 21:14:25] 🧪 Diagnostic recherche vide n°1 : « Signature Chef Sarran 2020 » · titre « Wines, above $0, rated 0 or more » · URL https://www.vivino.com/en/explore?search_term=Signature+Chef+Sarran+2020 · 970 ko · 0 liens /w/ · 0 blocs vin · console : https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:512981 Uncaught Error: Minified React error #418; visit https://reactjs.o… for full errors and additional helpful warnings. | https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:512981 Uncaught Error: Minified React error #418; visit https://reactjs.o… for full errors and additional helpful warnings. | https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:587143 Uncaught Error: Minified React error #423; visit https://reactjs.o… for full errors and additional helpful warnings.
-warn  vivino    [02/12 21:14:35] 🔍 [11/229] Les Caillottes, 2024 - Saint Nicolas de Bour — introuvable sur Vivino · 15.4 s
-warn  vivino    [02/12 21:14:36] 🧪 n°1 · 10 s plus tard : 0 liens /w/, 970 ko
-warn  vivino    [02/12 21:14:37] 🧪 n°1 · API depuis le navigateur : [200, 'application/json; charset=utf-8', '{"explore_vintage":{"market":{"country":"us","state":"Oregon","currency":{"code":"USD","name":"US Dollars","prefix":"$","suffix":null}},"records_matched":34434,']
-warn  vivino    [02/12 21:14:37] 🧪 n°1 · appels API de la page : ['200 https://www.vivino.com/api/regions?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language=en', '200 https://www.vivino.com/api/wine_styles?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language', '200 https://www.vivino.com/api/countries?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language=e', '200 https://www.vivino.com/api/grapes?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language=en', '200 https://www.vivino.com/api/volumes?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language=en', '200 https://www.vivino.com/api/explore/explore?language=fr&country_codes[]=fr&q=chateau+margaux&order_by=ratings_c']
-warn  vivino    [02/12 21:14:48] 🔍 [12/229] Antonin Rodet, 2023 - Givry AOP - Rouge - 75 — introuvable sur Vivino · 13.2 s
-warn  vivino    [02/12 21:14:48] 🧪 Diagnostic recherche vide n°2 : « signature chef sarran 2020 » · titre « Wines, above $0, rated 0 or more » · URL https://www.vivino.com/en/explore?search_term=signature+chef+sarran+2020 · 970 ko · 0 liens /w/ · 0 blocs vin
-warn  vivino    [02/12 21:14:58] 🧪 n°2 · 10 s plus tard : 0 liens /w/, 970 ko
-warn  vivino    [02/12 21:14:59] 🧪 n°2 · API depuis le navigateur : [200, 'application/json; charset=utf-8', '{"explore_vintage":{"market":{"country":"us","state":"Oregon","currency":{"code":"USD","name":"US Dollars","prefix":"$","suffix":null}},"records_matched":34434,']
-warn  vivino    [02/12 21:14:59] 🧪 n°2 · appels API de la page : ['200 https://www.vivino.com/api/regions?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language=en', '200 https://www.vivino.com/api/wine_styles?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language', '200 https://www.vivino.com/api/countries?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language=e', '200 https://www.vivino.com/api/grapes?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language=en', '200 https://www.vivino.com/api/volumes?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language=en', '200 https://www.vivino.com/api/explore/explore?language=fr&country_codes[]=fr&q=chateau+margaux&order_by=ratings_c']
-warn  vivino    [02/12 21:15:00] 🔍 [13/229] Ams Tram Gram, Calmel & Joseph  BIO, 2023 -  — introuvable sur Vivino · 12.2 s
-warn  vivino    [02/12 21:15:05] 🔍 [14/229] Signature Chef Sarran, 2020 - Minervois AOP  — introuvable sur Vivino · 52.0 s
-warn  vivino    [02/12 21:15:14] 🔍 [15/229] Estandon, 2024 - Côtes de Provence AOP - Rou — introuvable sur Vivino · 13.8 s
-warn  vivino    [02/12 21:15:24] 🔍 [16/229] Maison Jean-Marc Ajoux, 2024 - Coteaux Bourg — introuvable sur Vivino · 19.7 s
-warn  vivino    [02/12 21:15:32] 🔍 [17/229] Antonin Rodet, 2024 - Coteaux Bourguignons A — introuvable sur Vivino · 18.6 s
-warn  vivino    [02/12 21:15:48] 🧪 Diagnostic recherche vide n°3 : « L'enlos de » · titre « Wines, above $0, rated 0 or more » · URL https://www.vivino.com/en/explore?search_term=L%27enlos+de · 970 ko · 0 liens /w/ · 0 blocs vin
-warn  vivino    [02/12 21:15:50] 🔍 [18/229] ELEGANCE DE SCHISTE, 2023 - Saint-Chinian AO — introuvable sur Vivino · 17.9 s
-warn  vivino    [02/12 21:15:59] 🧪 n°3 · 10 s plus tard : 0 liens /w/, 970 ko
-warn  vivino    [02/12 21:16:00] 🧪 n°3 · API depuis le navigateur : [200, 'application/json; charset=utf-8', '{"explore_vintage":{"market":{"country":"us","state":"Oregon","currency":{"code":"USD","name":"US Dollars","prefix":"$","suffix":null}},"records_matched":34434,']
-warn  vivino    [02/12 21:16:00] 🧪 n°3 · appels API de la page : ['200 https://www.vivino.com/api/regions?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language=en', '200 https://www.vivino.com/api/wine_styles?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language', '200 https://www.vivino.com/api/countries?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language=e', '200 https://www.vivino.com/api/grapes?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language=en', '200 https://www.vivino.com/api/volumes?cache_key=446940327868b531465ec2ab9ecc9c8b751afd365d2c77939f92&language=en', '200 https://www.vivino.com/api/explore/explore?language=fr&country_codes[]=fr&q=chateau+margaux&order_by=ratings_c']
-warn  vivino    [02/12 21:16:00] 🔍 [19/229] L'enlos de carbonnieux rouge - Pessac-Léogna — introuvable sur Vivino · 35.1 s
-warn  vivino    [02/12 21:16:03] 🔍 [20/229] La Petite Perdrane, 2023 - Saint-Guilhem le  — introuvable sur Vivino · 13.1 s
-warn  vivino    [02/12 21:16:16] 🔍 [21/229] Le Coq - Vellas, 2024 - Pays d'Oc IGP - Roug — introuvable sur Vivino · 16.4 s
-warn  vivino    [02/12 21:16:28] 🔍 [22/229] chateau de couches, 2024 - Bourgogne Hautes- — introuvable sur Vivino · 24.5 s
-warn  vivino    [02/12 21:16:28] 🧪 Diagnostic recherche vide n°4 : « Domaine Desprat Saint Verny Vignoble Volcanique "L » · titre « Wines, above $0, rated 0 or more » · URL https://www.vivino.com/en/explore?search_term=Domaine+Desprat+Saint+Verny+Vignoble+Volcanique+%22Le+Pinot+Noir%22+2024 · 970 ko · 0 liens /w/ · 0 blocs vin · console : https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:512981 Uncaught Error: Minified React error #418; visit https://reactjs.o… for full errors and additional helpful warnings. | https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:512981 Uncaught Error: Minified React error #418; visit https://reactjs.o… for full errors and additional helpful warnings. | https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:587143 Uncaught Error: Minified React error #423; visit https://reactjs.o… for full errors and additional helpful warnings.
-warn  vivino    [02/12 21:16:41] 🧪 Diagnostic recherche vide n°5 : « domaine desprat saint verny vignoble volcanique "l » · titre « Wines, above $0, rated 0 or more » · URL https://www.vivino.com/en/explore?search_term=domaine+desprat+saint+verny+vignoble+volcanique+%22le+pinot+noir%22+2024 · 970 ko · 0 liens /w/ · 0 blocs vin
-warn  vivino    [02/12 21:16:46] 🔍 [23/229] Mas des Mas, Jean Claude Mas, 2024 - Saint-C — introuvable sur Vivino · 18.6 s
-warn  vivino    [02/12 21:16:47] 🔍 [24/229] Domaine Desprat Saint Verny Vignoble Volcani — introuvable sur Vivino · 30.3 s
-warn  vivino    [02/12 21:17:11] 🔍 [25/229] Domaine Escoffier Le Clos du Roi, 2021 - Cor — introuvable sur Vivino · 25.4 s
-warn  vivino    [02/12 21:17:12] 🔍 [26/229] Réserve de l'Herré - Malbec, 2022 - Pays d'O — introuvable sur Vivino · 25.5 s
-warn  vivino    [02/12 21:17:29] 🔍 [27/229] Château Brunely, 2023 - Vacqueyras AOP - Rou — introuvable sur Vivino · 16.5 s
-warn  vivino    [02/12 21:17:30] 🔍 [28/229] Château Terrebert, 2024 - Côtes du Marmandai — introuvable sur Vivino · 18.3 s
-warn  vivino    [02/12 21:17:46] 🔍 [29/229] Nero Marone 2024, Italie - Rouge -  75 cl — introuvable sur Vivino · 15.9 s
-warn  vivino    [02/12 21:17:49] 🔍 [30/229] HOMMAGE DU RHONE BIO, 2024 - Côtes du Rhône  — introuvable sur Vivino · 20.3 s
-warn  vivino    [02/12 21:18:03] 🔍 [31/229] Labouré Roi, 2022 - Gevrey-Chambertin AOP -  — introuvable sur Vivino · 13.6 s
-warn  vivino    [02/12 21:18:13] 🔍 [32/229] Château de Mercey, 2022 - Santenay AOP - Rou — introuvable sur Vivino · 27.4 s
-warn  vivino    [02/12 21:18:14] 🔍 [33/229] Les Garrigues - Jean Claude Mas, 2024 - Pays — introuvable sur Vivino · 11.9 s
-warn  vivino    [02/12 21:18:24] 🧪 Diagnostic recherche vide n°6 : « Soutenons Nos Vignerons » · titre « Wines, above $0, rated 0 or more » · URL https://www.vivino.com/en/explore?search_term=Soutenons+Nos+Vignerons · 970 ko · 0 liens /w/ · 0 blocs vin · console : https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:512981 Uncaught Error: Minified React error #418; visit https://reactjs.o… for full errors and additional helpful warnings. | https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:512981 Uncaught Error: Minified React error #418; visit https://reactjs.o… for full errors and additional helpful warnings. | https://www.vivino.com/packs/vendor-cf6eee16087c86e9.js 252:587143 Uncaught Error: Minified React error #423; visit https://reactjs.o… for full errors and additional helpful warnings.
-warn  vivino    [02/12 21:18:29] 🔍 [34/229] Antonin rodet, 2022 - Rully AOP - Rouge - 75 — introuvable sur Vivino · 14.9 s
-warn  vivino    [02/12 21:18:44] 🔍 [35/229] Soutenons Nos Vignerons - Côtes du Rhône AOP — introuvable sur Vivino · 30.4 s
-warn  vivino    [02/12 21:18:49] 🔍 [36/229] Domaine Morion, 2023 - Saint-Joseph AOP - Ro — introuvable sur Vivino · 19.1 s
-warn  vivino    [02/12 21:19:03] 🔍 [37/229] Ambrine, 2024 - Pic-Saint-Loup AOP - Rouge - — introuvable sur Vivino · 18.9 s
-warn  vivino    [02/12 21:19:17] 🔍 [38/229] Punta de Flechas, 2023 - Valle de Uco, Argen — introuvable sur Vivino · 28.8 s
-warn  vivino    [02/12 21:19:23] 🔍 [39/229] Les Terrasses, Jean-Luc Jamet, 2020 - Côte-R — introuvable sur Vivino · 20.0 s
-warn  vivino    [02/12 21:19:36] 🔍 [40/229] Famille Raymond - Nos Racines BIO, 2022 - Bo — introuvable sur Vivino · 18.9 s
-warn  vivino    [02/12 21:19:51] 🔍 [41/229] Réserve du Président, 2023 - Vin de Corse ou — introuvable sur Vivino · 28.5 s
-warn  vivino    [02/12 21:20:05] 🔍 [42/229] Domaine de la Tour Penedesses BIO, 2022 - La — introuvable sur Vivino · 28.6 s
-warn  vivino    [02/12 21:20:10] 🔍 [43/229] Clos de los Siete, ARGENTINE - Rouge -  75 c — introuvable sur Vivino · 19.1 s
-warn  vivino    [02/12 21:20:19] ⚠️ [44/229] Laboure roi, 2023 - Nuits Saint Georges AOP  — correspondance peu sûre, à vérifier : ★ 3.9 · 304 avis · confiance 48% · millésime ≠ (Vivino 2024, Leclerc 2023) · 9.0 s
-warn  vivino    [02/12 21:20:21] 🔍 [45/229] La Petite Moussiere, 2021 - Sancerre AOP - R — introuvable sur Vivino · 16.4 s
-warn  vivino    [02/12 21:20:28] 🔍 [46/229] Moillard  Vieilles Vignes, 2023 - Nuits Sain — introuvable sur Vivino · 9.2 s
-warn  vivino    [02/12 21:20:33] 🔍 [47/229] Jean-Philippe Marchand Les Perrières, 2018 - — introuvable sur Vivino · 11.0 s
-warn  vivino    [02/12 21:20:44] 🔍 [48/229] Héritiers Saint Abel, 2023 - Bourgogne Pinot — introuvable sur Vivino · 15.8 s
-warn  vivino    [02/12 21:20:51] 🔍 [49/229] Antonin rodet, 2022 - Rully 1er Cru AOP - Ro — introuvable sur Vivino · 17.8 s
-warn  vivino    [02/12 21:21:05] 🔍 [50/229] Réserve - Domaine D'Aydie, 2021 - Madiran AO — introuvable sur Vivino · 14.2 s
-warn  vivino    [02/12 21:21:12] 🔍 [51/229] Cave du Perreon, 2025 - Beaujolais villages  — introuvable sur Vivino · 27.5 s
-warn  vivino    [02/12 21:21:27] 🔍 [52/229] The brothers , 2024 - Bordeaux AOP - Rouge - — introuvable sur Vivino · 22.6 s
-warn  vivino    [02/12 21:21:44] 🔍 [53/229] Domaine François Lurton 1+1+1 BIO 2024 - Vin — introuvable sur Vivino · 32.0 s
-warn  vivino    [02/12 21:21:51] 🔍 [54/229] TERRASSES DES ALBERES, 2023 - Côtes du Rouss — introuvable sur Vivino · 23.1 s
-warn  vivino    [02/12 21:22:09] 🔍 [55/229] Château La Tour Montrabech BIO, 2022 - Corbi — introuvable sur Vivino · 25.9 s
-warn  vivino    [02/12 21:22:13] 🔍 [56/229] Vincent Daux, 2023 - Rully AOP - Rouge - 75  — introuvable sur Vivino · 22.3 s
-warn  vivino    [02/12 21:22:27] 🔍 [57/229] Dumnacus Origines, 2024 - Chinon AOP - Rouge — introuvable sur Vivino · 14.3 s
-warn  vivino    [02/12 21:22:42] 🔍 [58/229] Domaine du Chapitre, 2025 - Beaujolais villa — introuvable sur Vivino · 14.8 s
-warn  vivino    [02/12 21:22:43] 🔍 [59/229] Hermanos Lurton "El Buende" BIO, 2021 - Toro — introuvable sur Vivino · 33.6 s
-warn  vivino    [02/12 21:22:56] 🔍 [60/229] Héritages BIO, 2023 - Rasteau AOP - Rouge -  — introuvable sur Vivino · 13.6 s
-warn  vivino    [02/12 21:23:07] 🔍 [61/229] Antonin Rodet, 2022 - Mercurey AOP - Rouge - — introuvable sur Vivino · 10.5 s
-warn  vivino    [02/12 21:23:15] 🔍 [62/229] Soutenons Nos Vignerons - Corbières AOP - Ro — introuvable sur Vivino · 33.7 s
-warn  vivino    [02/12 21:23:36] 🔍 [63/229] A Boar Syrah, 2024 - Côtes de Gascogne IGP - — introuvable sur Vivino · 29.2 s
-warn  vivino    [02/12 21:23:44] 🔍 [64/229] Ams Tram Gram BIO, 2023 - Pic-Saint-Loup AOP — introuvable sur Vivino · 28.5 s
-warn  vivino    [02/12 21:23:55] 🔍 [65/229] Asteries, 2023 - Vin de France - Rouge - 75  — introuvable sur Vivino · 19.0 s
-warn  vivino    [02/12 21:24:03] 🔍 [66/229] Domaine UBY, 2024 - Côtes de Gascogne IGP -  — introuvable sur Vivino · 19.1 s
-warn  vivino    [02/12 21:24:14] 🔍 [67/229] Louis Guillaume, 2023 - Maranges AOP - Rouge — introuvable sur Vivino · 19.0 s
-warn  vivino    [02/12 21:24:31] 🔍 [68/229] Domaine Des Gravennes "Cuvée La Huppe" BIO,  — introuvable sur Vivino · 28.4 s
-warn  vivino    [02/12 21:24:33] 🔍 [69/229] Domaine Aubert, 2024 - Côte du Rhône Village — introuvable sur Vivino · 19.0 s
-warn  vivino    [02/12 21:24:50] ⚠️ [70/229] Laboure roi, 2022 - Chorey-les-Beaunes AOP - — non trouvé cette fois, ancienne note conservée · 19.1 s
-warn  vivino    [02/12 21:24:52] 🔍 [71/229] Dumnacus origines, 2023 - Anjou AOP - Rouge  — introuvable sur Vivino · 19.0 s
-warn  vivino    [02/12 21:25:02] 🔍 [72/229] Pierre Gruber, 2023 - Marsannay AOP - Rouge  — introuvable sur Vivino · 12.0 s
-warn  vivino    [02/12 21:25:14] 🔍 [73/229] Terre Métissée, 2024 - Vin de France - Rouge — introuvable sur Vivino · 21.0 s
-warn  vivino    [02/12 21:25:23] 🔍 [74/229] Domaine Labry Cuvée Sainte Catherine, 2023 - — introuvable sur Vivino · 20.5 s
-warn  vivino    [02/12 21:25:27] 🔍 [75/229] Famille Espérandieu Secret de Vignerons, 202 — introuvable sur Vivino · 13.6 s
-warn  vivino    [02/12 21:25:38] 🔍 [76/229] Jean Claude Mas Les Schistes, 2024 - Pays d' — introuvable sur Vivino · 11.4 s
-warn  vivino    [02/12 21:25:53] 🔍 [77/229] Les Tribordais De Loire, 2025 - Chinon AOP - — introuvable sur Vivino · 14.2 s
-warn  vivino    [02/12 21:25:57] 🔍 [78/229] Soutenons Nos Vignerons - Bordeaux AOP - Rou — introuvable sur Vivino · 33.6 s
-warn  vivino    [02/12 21:26:20] 🔍 [79/229] Famille Amirault-Grosbois La Croix de Saint  — introuvable sur Vivino · 23.7 s
-warn  vivino    [02/12 21:26:25] 🔍 [80/229] diam. by Terre de Vignerons sans sulfites aj — introuvable sur Vivino · 31.6 s
-warn  vivino    [02/12 21:26:45] 🔍 [81/229] Grand Vin De Reignac, 2024 - Bordeaux Supéri — introuvable sur Vivino · 18.9 s
-warn  vivino    [02/12 21:26:45] 🔍 [82/229] Château La Voulte-Gasparets, 2023 - Corbière — introuvable sur Vivino · 25.0 s
-warn  vivino    [02/12 21:26:58] 🔍 [83/229] Chateau courac, 2024 - Côtes du Rhône Villag — introuvable sur Vivino · 14.5 s
-warn  vivino    [02/12 21:27:14] 🔍 [84/229] Domaine De La Morandiere, 2025 - Chinon AOP  — introuvable sur Vivino · 28.7 s
-warn  vivino    [02/12 21:27:16] 🔍 [85/229] Château Portal, 2024 - Haut-Médoc AOC - Roug — introuvable sur Vivino · 17.0 s
-warn  vivino    [02/12 21:27:36] 🔍 [86/229] Domaine Barreau, 2025 - Gaillac AOP - Rouge  — introuvable sur Vivino · 21.4 s
-warn  vivino    [02/12 21:27:37] 🔍 [87/229] L'Angelot de Seguin, 2024 - Pessac-Léognan A — introuvable sur Vivino · 21.3 s
-warn  vivino    [02/12 21:27:54] 🔍 [88/229] Domaine Des Champs Fleuris, 2025 - Saumur-Ch — introuvable sur Vivino · 18.4 s
-warn  vivino    [02/12 21:27:58] 🔍 [89/229] Château des trois tours, 2025 - Bordeaux AOP — introuvable sur Vivino · 21.7 s
-warn  vivino    [02/12 21:28:23] 🔍 [90/229] Etre Et Renaitre, 2024 - Corbières-Boutenac  — introuvable sur Vivino · 29.3 s
-warn  vivino    [02/12 21:28:32] 🔍 [91/229] Vignoble Olivier Decelle, 2025 - Saint-Josep — introuvable sur Vivino · 33.8 s
-warn  vivino    [02/12 21:28:51] 🔍 [92/229] Aurèle Leduc, 2025 - Bourgogne Hautes-Côtes  — introuvable sur Vivino · 19.1 s
-warn  vivino    [02/12 21:28:52] 🔍 [93/229] Perle de schistes, 2025 - Crozes-Hermitage A — introuvable sur Vivino · 28.7 s
-warn  vivino    [02/12 21:29:20] 🔍 [94/229] Chateau De Ruth, 2025 - Côtes du Rhône Villa — introuvable sur Vivino · 28.5 s
-warn  vivino    [02/12 21:29:21] 🔍 [95/229] Closerie Des Pointeaux, 2025 - Bourgogne Hau — introuvable sur Vivino · 28.7 s
-warn  vivino    [02/12 21:29:48] 🔍 [96/229] Chemin du nonce, 2025 - Châteauneuf-du-Pape  — introuvable sur Vivino · 28.7 s
-warn  vivino    [02/12 21:29:49] 🔍 [97/229] Les Hauts de Castelmaure, 2023 - Corbières A — introuvable sur Vivino · 28.5 s
-warn  vivino    [02/12 21:30:08] 🔍 [98/229] Vinescence, 2025 - Brouilly AOP - Rouge - 75 — introuvable sur Vivino · 19.0 s
-warn  vivino    [02/12 21:30:12] 🔍 [99/229] Château roc de montpezat, 2025 - Côtes de Bo — introuvable sur Vivino · 23.2 s
-warn  vivino    [02/12 21:30:25] 🔍 [100/229] Patrick Hudelot, 2025 - Côte de Nuits Villag — introuvable sur Vivino · 16.1 s
+info  vivino    [03/12 06:00:20] ▶️ Début : notes Vivino — compléter les manquants
+info  vivino    [03/12 06:00:20] 🔍 229/614 vins sans données Vivino…
+info  vivino    [03/12 06:00:20] 🌐 Selenium ×2 workers — 229 vins…
+warn  vivino    [03/12 06:00:21] 🌐 Lecture HTTP Vivino n°1 « Hospices de beaujeu 2024 » : HTTP 403 · 0 ko · ? candidats (blocage ou page non rendue)
+warn  vivino    [03/12 06:00:21] 🌐 Lecture HTTP Vivino n°2 « Terroir daronton 2024 » : HTTP 403 · 0 ko · ? candidats (blocage ou page non rendue)
+warn  vivino    [03/12 06:00:24] 🌐 Lecture HTTP Vivino n°3 « terroir daronton 2024 » : HTTP 403 · 0 ko · ? candidats (blocage ou page non rendue)
+warn  vivino    [03/12 06:00:25] 🌐 Lecture HTTP de Vivino abandonnée après 4 échecs → navigateur
+warn  vivino    [03/12 06:00:25] 🌐 Lecture HTTP Vivino n°4 « hospices de beaujeu 2024 » : HTTP 403 · 0 ko · ? candidats (blocage ou page non rendue)
+warn  vivino    [03/12 06:00:28] 🔍 [1/229] Terroir daronton, 2024 - Ventoux AOP - Rouge — introuvable sur Vivino · 7.2 s
+warn  vivino    [03/12 06:00:29] 🔍 [2/229] Hospices de beaujeu, 2024 - Juliénas AOP - R — introuvable sur Vivino · 9.0 s
+warn  vivino    [03/12 06:00:36] 🔍 [3/229] Les 3 terroirs, 2023 - Bourgueil AOP - Rouge — introuvable sur Vivino · 6.3 s
+warn  vivino    [03/12 06:00:36] 🔍 [4/229] CHATEAU DE RUTH, 2024 - Côtes du Rhône AOP - — introuvable sur Vivino · 8.5 s
+warn  vivino    [03/12 06:00:41] 🔍 [5/229] Liane Expression, 2024 - Saint Nicolas de Bo — introuvable sur Vivino · 4.8 s
