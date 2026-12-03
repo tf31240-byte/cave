@@ -1041,3 +1041,15 @@ def test_vivino_local_finds_list_in_downloads(ns, monkeypatch, tmp_path):
     monkeypatch.setattr(sys, "argv", ["vivino_local.py"])
     assert local.main() == 0
     assert (dl / "vivino_resultats.json").exists()
+
+
+def test_fetch_vivino_records_search_diagnostics(ns, monkeypatch):
+    import cave.vivino as viv
+    cands = [{"url": "https://www.vivino.com/FR/fr/chateau-portal-haut-medoc/w/9", "title": "Château Portal 2022",
+              "slug_title": "chateau portal haut medoc", "year": 2022, "rating": None, "ratings_count": 0}]
+    monkeypatch.setattr(viv, "vivino_http_search", lambda q: cands)
+    monkeypatch.setattr(viv, "_fetch_wine_page", lambda d, u: {})
+    viv.fetch_vivino(object(), "Château Portal, 2024 - Haut-Médoc AOC - Rouge - 75 cl", 2024, region="Haut-Médoc")
+    info = viv.last_search_diag()
+    assert info["searches"] and info["searches"][0]["n"] == 1 and info["searches"][0]["src"] == "http"
+    assert "chateau portal" in info["searches"][0]["top"][0]

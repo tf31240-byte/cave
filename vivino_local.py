@@ -39,7 +39,7 @@ def main() -> int:
     args = ap.parse_args()
 
     from cave.browser import LazyDriver, make_driver
-    from cave.vivino import build_query, extract_region, fetch_vivino
+    from cave.vivino import build_query, extract_region, fetch_vivino, last_search_diag
 
     if args.todo:
         todo_path = Path(args.todo)
@@ -73,6 +73,7 @@ def main() -> int:
         drv = LazyDriver(lambda: make_driver(fast=True, headless=not args.visible))
         try:
             for w in chunk:
+                t_w = time.time()
                 try:
                     vd = fetch_vivino(drv, w["name"], w.get("vintage"), slug=w["slug"],
                                       region=extract_region(w["name"]))
@@ -80,15 +81,20 @@ def main() -> int:
                     print(f"  ❌ {w['name'][:50]} — {type(e).__name__}: {str(e)[:100]}", flush=True)
                     continue
                 with lock:
-                    results.append({"slug": w["slug"], "name": w["name"], "key": build_query(w["name"]), "data": vd})
+                    dg = last_search_diag()
+                    secs = round(time.time() - t_w, 1)
+                    results.append({"slug": w["slug"], "name": w["name"], "key": build_query(w["name"]), "data": vd,
+                                    "secs": secs, "diag": dg})
                     counter["n"] += 1
                     ok = bool(vd.get("rating"))
                     counter["found"] += ok
                     el = time.time() - t0
                     eta = el / counter["n"] * (total - counter["n"])
+                    ss = dg.get("searches") or []
+                    why = ("" if ok else " (" + ", ".join(f"{x['n']} résultats, meilleur score {x['score']}" for x in ss[:3]) + ")")
                     print(f"  {'✅' if ok else '🔍'} [{counter['n']}/{total}] {w['name'][:50]} — "
-                          f"{('★ %s · %s avis' % (vd['rating'], vd.get('ratings_count'))) if ok else 'introuvable'}"
-                          f" · reste ~{int(eta // 60)} min", flush=True)
+                          f"{('★ %s · %s avis' % (vd['rating'], vd.get('ratings_count'))) if ok else 'introuvable' + why}"
+                          f" · {secs:.0f} s · reste ~{int(eta // 60)} min", flush=True)
                     if counter["n"] % 10 == 0:
                         _save(out, results)
         finally:

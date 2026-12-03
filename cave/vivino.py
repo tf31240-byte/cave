@@ -1010,6 +1010,14 @@ _HTTP_HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7",
 }
+_DIAG = threading.local()      # trace de la dernière recherche (lue par vivino_local.py)
+
+
+def last_search_diag() -> dict:
+    """Ce que la dernière `fetch_vivino` de ce thread a vu : requêtes, nb de candidats, meilleur score, source."""
+    return getattr(_DIAG, "info", None) or {"searches": []}
+
+
 _http_state = {"n": 0, "fail_streak": 0, "disabled": False}
 _http_lock = threading.Lock()
 _HTTP_FAIL_MAX = 4            # échecs de suite avant de renoncer à la lecture HTTP (retour au navigateur)
@@ -1026,12 +1034,14 @@ def vivino_http_search(q: str):
         n = _http_state["n"]
     status, size, info = "?", 0, ""
     cands = None
+    _DIAG.http = None
     try:
         time.sleep(0.2)
         r = requests.get("https://www.vivino.com/fr/explore", params={"search_term": q},
                          headers=_HTTP_HEADERS, timeout=15)
         status, text = r.status_code, r.content.decode("utf-8", "replace")
         size = len(text)
+        _DIAG.http = status
         if r.status_code == 200 and "explorerPage" in text:
             cands = vivino_candidates_from_search(text)
         else:
@@ -1070,6 +1080,7 @@ def fetch_vivino(driver, wine_name: str, vintage, slug: str = "vins-rouges", reg
              "match_confidence": 0.0}
     query = build_query(wine_name)
     _gh = extract_grapes_from_name(wine_name)
+    _DIAG.info = {"searches": []}
 
     # Selenium : query enrichie avec le millésime pour plus de précision
     # Si zéro candidat, on essaie les requêtes de repli (_fallback_queries)
@@ -1095,12 +1106,23 @@ def fetch_vivino(driver, wine_name: str, vintage, slug: str = "vins-rouges", reg
                     "match_confidence": 0.9}
         # sinon : retomber sur la recherche classique
 
+    def _trace(q, src, cands, score):
+        try:
+            _DIAG.info["searches"].append({
+                "q": q, "src": src, "http": getattr(_DIAG, "http", None), "n": len(cands),
+                "score": round(score, 2),
+                "top": [(c.get("slug_title") or c.get("title") or "")[:60] for c in cands[:3]]})
+        except Exception:
+            pass
+
     def _selenium_search(q):
         """Effectue une recherche Selenium et retourne (best, confidence)."""
         _http = vivino_http_search(q)
         if _http is not None:
-            return choose_best_vivino_candidate(query, vintage, _http, region=region,
-                                                grapes_hint=_gh, slug=slug)
+            _b, _c = choose_best_vivino_candidate(query, vintage, _http, region=region,
+                                                  grapes_hint=_gh, slug=slug)
+            _trace(q, "http", _http, _c)
+            return _b, _c
         try:
             # Marché France demandé explicitement : sans ça, Vivino déduit le pays de l'IP du serveur
             # (États-Unis) et ne liste que les vins vendus là-bas → les vins français sont « introuvables ».
@@ -1119,8 +1141,10 @@ def fetch_vivino(driver, wine_name: str, vintage, slug: str = "vins-rouges", reg
             cands = vivino_candidates_from_search(_src)
             if not cands:
                 _diagnose_empty_search(driver, q, _src)
-            return choose_best_vivino_candidate(query, vintage, cands, region=region,
-                                                grapes_hint=_gh, slug=slug)
+            _b, _c = choose_best_vivino_candidate(query, vintage, cands, region=region,
+                                                  grapes_hint=_gh, slug=slug)
+            _trace(q, "chrome", cands, _c)
+            return _b, _c
         except Exception:
             return None, 0.0
 
