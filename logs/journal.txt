@@ -196,3 +196,28 @@ warn  vivino    [03/12 06:28:37] 🔍 [172/229] El chivo, 2025, CHILI - Rouge - 
 warn  vivino    [03/12 06:28:46] 🔍 [173/229] Château Lorgeril Terroir D'Altitude, 2022 -  — introuvable sur Vivino · 16.8 s
 warn  vivino    [03/12 06:29:09] 🔍 [174/229] Château La Dominique, 2022 - Saint-Emilion G — introuvable sur Vivino · 31.9 s
 ok    vivino    [03/12 06:29:12] ✅ [175/229] Chateau les grands chenes, 2023 - Médoc AOP  — ★ 3.8 · 780 avis · confiance 72% · millésime ≠ (Vivino 2016, Leclerc 2023) · 26.7 s
+warn  vivino    [03/12 06:29:24] 🔍 [176/229] Capitoul, 2024 - La Clape AOP - Rouge - 75 c — introuvable sur Vivino · 15.1 s
+warn  vivino    [03/12 06:29:39] ⚠️ [177/229] Puech Haut Première, 2022 - Languedoc AOP -  — correspondance peu sûre, à vérifier : ★ 3.8 · 30 avis · confiance 52% · millésime ✓ (Vivino 2022, Leclerc 2022) · 26.7 s
+warn  vivino    [03/12 06:29:58] ⚠️ [178/229] Le Grand Prebois, 2024 - Châteauneuf-du-Pape — correspondance peu sûre, à vérifier : ★ 4.2 · 1 023 avis · confiance 50% · millésime ✓ (Vivino 2024, Leclerc 2024) · 33.5 s
+warn  vivino    [03/12 06:30:03] 🔍 [179/229] Famille ournac, 2024 - Minervois la Livinièr — introuvable sur Vivino · 23.9 s
+warn  vivino    [03/12 06:30:24] 🔍 [180/229] Closerie Des Pointeaux, 2025 - Santenay 1er  — introuvable sur Vivino · 26.9 s
+warn  vivino    [03/12 06:30:35] 🔍 [181/229] La Petite Cour BIO, 2025 - Côtes du Rhône Vi — introuvable sur Vivino · 32.0 s
+warn  vivino    [03/12 06:30:48] 🔍 [182/229] Marc Romain, 2025 - Côtes du Rhône Villages  — introuvable sur Vivino · 22.8 s
+warn  vivino    [03/12 06:31:06] 🔍 [183/229] Les Hauts de Larrivet Haut Brion, 2024 - Pes — introuvable sur Vivino · 30.6 s
+warn  vivino    [03/12 06:31:10] 🔍 [184/229] Terroirs de Tilhet, 2019 - Madiran AOP - Rou — introuvable sur Vivino · 22.4 s
+warn  vivino    [03/12 06:31:34] 🔍 [185/229] Domaine D'Aigues, 2025 - Luberon AOP - Rouge — introuvable sur Vivino · 28.7 s
+warn  vivino    [03/12 06:31:36] 🔍 [186/229] La vicomte, 2025 - Pays d'Oc IGP - Rouge - 7 — introuvable sur Vivino · 25.9 s
+ok    vivino    [03/12 06:31:55] ✅ [187/229] Château La Gaffelière, 2023 - Saint-Emilion  — ★ 4.2 · 80 avis · confiance 66% · millésime ✓ (Vivino 2023, Leclerc 2023) · 19.4 s
+warn  vivino    [03/12 06:32:04] 🔍 [188/229] Devois Des Agneaux d'Aumelas BIO, 2023 - Lan — introuvable sur Vivino · 30.0 s
+warn  vivino    [03/12 06:32:23] 🔍 [189/229] Famille Marc Romain, 2025 - Saint-Joseph AOP — introuvable sur Vivino · 27.5 s
+warn  vivino    [03/12 06:32:24] ⚠️ [190/229] Domaine Brunely 2022 - Châteauneuf-du-Pape A — correspondance peu sûre, à vérifier : ★ 4.2 · 268 avis · confiance 50% · millésime ✓ (Vivino 2022, Leclerc 2022) · 20.4 s
+warn  vivino    [03/12 06:32:44] 🔍 [191/229] Laroze, 2024 - Saint-Emilion Grand Cru AOP - — introuvable sur Vivino · 19.0 s
+warn  vivino    [03/12 06:32:44] 🔍 [192/229] Black Wolf - Devois de Cécélès, 2022 - Langu — introuvable sur Vivino · 21.1 s
+ok    vivino    [03/12 06:33:10] ✅ [193/229] Château Les Grands Chênes, 2022 - Médoc AOP  — ★ 3.7 · 798 avis · confiance 72% · millésime ≠ (Vivino 2012, Leclerc 2022) · 25.7 s
+warn  vivino    [03/12 06:33:18] 🔍 [194/229] Château La Voulte Gasparets, - Corbières AOP — introuvable sur Vivino · 34.0 s
+warn  vivino    [03/12 06:33:45] 🔍 [195/229] Château La Dominique, 2023 - Saint-Emilion G — introuvable sur Vivino · 26.9 s
+warn  vivino    [03/12 06:33:45] 🔍 [196/229] Château de La Soujeole Cuvée des Chênes BIO, — introuvable sur Vivino · 35.5 s
+warn  vivino    [03/12 06:34:01] ⚠️ [197/229] Famille Raymond - Nos Racines BIO, 2023 - Bl — non trouvé cette fois, ancienne note conservée · 15.9 s
+warn  vivino    [03/12 06:34:07] 🔍 [198/229] Tutiac, 2023 - Côtes de Bourg AOP - Rouge -  — introuvable sur Vivino · 22.2 s
+ok    vivino    [03/12 06:34:15] ✅ [199/229] Branaire ducru, 2020 - Saint-Julien AOP - Ro — ★ 4.1 · 180 avis · confiance 69% · millésime ✓ (Vivino 2020, Leclerc 2020) · 14.7 s
+warn  vivino    [03/12 06:34:20] 🔍 [200/229] Chemin St-Jacques, 2022 - Fronton AOP - Roug — introuvable sur Vivino · 12.9 s
