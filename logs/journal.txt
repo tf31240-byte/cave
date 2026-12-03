@@ -246,3 +246,11 @@ warn  vivino    [03/12 06:37:50] 🔍 [222/229] Le Carron, Patrick Hudelot, 2025
 ok    vivino    [03/12 06:38:00] ✅ [223/229] Petit Smith Haut Lafitte, 2022 - Pessac-Léog — ★ 4.0 · 441 avis · confiance 75% · millésime ≠ (Vivino 2021, Leclerc 2022) · 10.6 s
 warn  vivino    [03/12 06:38:05] ⚠️ [224/229] Domaine Brunely, 2023 - Gigondas AOP - Rouge — non trouvé cette fois, ancienne note conservée · 16.6 s
 warn  vivino    [03/12 06:38:33] 🔍 [225/229] Domaine brunely, 2022 - Cairanne AOP - Rouge — introuvable sur Vivino · 28.5 s
+warn  vivino    [03/12 06:38:41] ⚠️ [226/229] Château Ormes de Pez, 2022 - Saint-Estèphe A — correspondance peu sûre, à vérifier : ★ 3.9 · 451 avis · confiance 58% · millésime ≠ (Vivino 2020, Leclerc 2022) · 41.1 s
+ok    vivino    [03/12 06:38:59] ✅ [227/229] Château Latour Martillac, 2023 - Pessac-Léog — ★ 4.0 · 46 avis · confiance 71% · millésime ✓ (Vivino 2023, Leclerc 2023) · 26.3 s
+warn  vivino    [03/12 06:39:00] 🔍 [228/229] Mouton Cadet Sélection, 2022 - Graves AOP -  — introuvable sur Vivino · 18.6 s
+warn  vivino    [03/12 06:39:10] 🔍 [229/229] David givaudan, 2024 - Côtes du Rhône AOP -  — introuvable sur Vivino · 10.4 s
+ok    vivino    [03/12 06:39:10] ✅ Terminé — 30 notes · 524 entrées cache
+info  vivino    [03/12 06:39:10] ⏱️ 2330 s pour 229 vins · 10.2 s/vin (2 navigateurs)
+warn  vivino    [03/12 06:39:10] 📊 Bilan : 16 notés · 14 à vérifier · 0 URL seule · 4 anciennes notes gardées · 195 introuvables · 0 erreurs · 0 verrouillés
+ok    vivino    [03/12 06:39:10] 🏁 Passage terminé · 398/614 vins notés
