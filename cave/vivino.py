@@ -981,9 +981,12 @@ def _diagnose_empty_search(driver, query: str, html: str) -> None:
             probe = driver.execute_script("""
                 try {
                   var x = new XMLHttpRequest();
-                  x.open('GET', '/api/explore/explore?language=fr&country_codes[]=fr&q=chateau+margaux&order_by=ratings_count', false);
+                  x.open('GET', '/api/explore/explore?country_code=FR&currency_code=EUR&language=fr&q=chateau+margaux&order_by=ratings_count', false);
                   x.send();
-                  return [x.status, x.getResponseHeader('content-type'), (x.responseText || '').slice(0, 160)];
+                  var ev = (JSON.parse(x.responseText) || {}).explore_vintage || {};
+                  var mk = ev.market || {};
+                  return [x.status, 'marché ' + mk.country + '/' + mk.state, 'correspondances ' + ev.records_matched,
+                          (ev.matches || []).slice(0, 3).map(function (m) { return (m.vintage || {}).name; })];
                 } catch (e) { return ['erreur', String(e), '']; }""")
             add_event("vivino", f"🧪 n°{n} · API depuis le navigateur : {probe}", "warn")
         except Exception as e:
@@ -1099,8 +1102,10 @@ def fetch_vivino(driver, wine_name: str, vintage, slug: str = "vins-rouges", reg
             return choose_best_vivino_candidate(query, vintage, _http, region=region,
                                                 grapes_hint=_gh, slug=slug)
         try:
-            driver.get(f"https://www.vivino.com/search/wines"
-                       f"?q={requests.utils.quote(q)}&language=fr")
+            # Marché France demandé explicitement : sans ça, Vivino déduit le pays de l'IP du serveur
+            # (États-Unis) et ne liste que les vins vendus là-bas → les vins français sont « introuvables ».
+            driver.get(f"https://www.vivino.com/fr/explore?search_term={requests.utils.quote(q)}"
+                       f"&country_code=fr&currency_code=EUR")
             _sel_waited = False
             try:
                 WebDriverWait(driver, 8).until(

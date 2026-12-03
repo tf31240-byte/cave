@@ -279,7 +279,7 @@ def test_fetch_vivino_known_url_without_rating_falls_back_to_search(ns, monkeypa
     drv = _FakeDriver()
     r = ns["fetch_vivino"](drv, "Château Test Bordeaux", 2019,
                            known_url="https://www.vivino.com/w/1")
-    assert any("/search/wines" in u for u in drv.gets)   # repli sur la recherche classique
+    assert any("/explore?search_term=" in u for u in drv.gets)   # repli sur la recherche classique
     assert r["rating"] is None
 
 
