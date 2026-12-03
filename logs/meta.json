@@ -1,7 +1,7 @@
 {
- "publie_le": "2026-12-03 06:02:29",
+ "publie_le": "2026-12-03 06:02:32",
  "raison": "demande manuelle",
- "memoire_mo": 212.5,
+ "memoire_mo": 228.5,
  "processus_chromium": 20,
  "streamlit": "1.68.0",
  "fichiers_cache": {
